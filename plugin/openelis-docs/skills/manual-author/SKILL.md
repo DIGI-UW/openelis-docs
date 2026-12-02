@@ -113,7 +113,9 @@ tips, no bugs.
 - Taib records a passed review as a text stamp at the top of the page and moves his OGC-1271
   sub-task to Done. Clearing a page means: remove the Work in progress note, normalize the stamp
   to `verified-vX.Y.Z`, set the labels, remove `doc-in-review`, update the provenance status line,
-  drop "In review" from the landing page row. Ask Casey before clearing a batch.
+  drop "In review" from the landing page row. Ask Casey before clearing a batch, unless he
+  already asked for it ("clear the reviewed pages"): a batch Casey names is approval for every
+  page and review task in it, so do them all without asking per page.
 - An overview page is cleared only when every step page it links is cleared.
 
 ## Reader testing

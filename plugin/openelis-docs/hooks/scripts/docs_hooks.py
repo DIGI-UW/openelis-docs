@@ -7,7 +7,8 @@ Subcommands (each reads the hook's JSON from stdin):
                      - deny printing a credential (~/.openelis/*.env, *TOKEN* variables)
                      - deny broad git adds, commit -a and force pushes in the public openelis-docs repo
                      - deny a publish command or its XHTML input that carries an em dash
-                     - ask Casey before any script that writes to Confluence runs
+                     - ask Casey before any script that writes to Confluence runs (no ask when
+                       his last message asked for a batch, e.g. "publish them all")
   payload-guard    PreToolUse on Confluence page/comment tools and file writes:
                      - deny an em dash in a Confluence title, body or comment
                      - deny updateConfluencePage unless contentFormat is "adf"
@@ -186,8 +187,62 @@ def command_gate(data: dict) -> None:
                     return
     names = ", ".join(sorted({n for n, _ in calls}))
     first = calls[0][1]
+    if batch_approved(data):
+        pre_tool("allow", f"openelis-docs: lint and em dash gates passed; covered by Casey's batch ask ({names}).")
+        return
     pre_tool("ask", f"openelis-docs: this writes to Confluence ({names}). Lint clean, no human edits "
                     f"overwritten, dry run checked? Command: {first[:300]}")
+
+
+# ---------------------------------------------------------------- batch approval
+# Casey's standing rule (2 Dec 2026): when he explicitly asks for a batch ("file all the bugs",
+# "assign the review tasks", "publish them all"), that ask approves every item in it. The gate
+# still checks each call; only the per-item "ask" is skipped. Anything else still asks.
+BATCH_VERB = r"(?:file|create|raise|assign|publish|clear|label|promote|approve|go ahead with)"
+BATCH_SET = r"(?:all|every|each|them|these|those|the rest|everything|both|the batch|the lot)"
+BATCH_ASK = [
+    re.compile(r"\b" + BATCH_VERB + r"\b[^.?!\n]{0,60}?\b" + BATCH_SET + r"\b", re.I),
+    re.compile(r"\b(?:yes|ok|okay)\s+to\s+all\b|\ball\s+of\s+(?:them|these|those)\b", re.I),
+]
+BATCH_NO = re.compile(r"\b(?:don'?t|do not|never|not yet|hold off|wait|stop|only (?:one|the first))\b", re.I)
+REMINDER = re.compile(r"<system-reminder>.*?</system-reminder>", re.S)
+
+
+def last_user_text(transcript_path: str) -> str:
+    """Text of the last message Casey typed (tool results and system reminders skipped)."""
+    last = ""
+    try:
+        with open(transcript_path, encoding="utf-8") as f:
+            for line in f:
+                try:
+                    d = json.loads(line)
+                except Exception:
+                    continue
+                if d.get("type") != "user" or d.get("isMeta"):
+                    continue
+                content = (d.get("message") or {}).get("content")
+                if isinstance(content, str):
+                    parts = [content]
+                elif isinstance(content, list):
+                    if any(isinstance(i, dict) and i.get("type") == "tool_result" for i in content):
+                        continue
+                    parts = [i.get("text") or "" for i in content
+                             if isinstance(i, dict) and i.get("type") == "text"]
+                else:
+                    continue
+                text = REMINDER.sub("", "\n".join(parts)).strip()
+                if text:
+                    last = text
+    except Exception:
+        return ""
+    return last
+
+
+def batch_approved(data: dict) -> bool:
+    text = last_user_text(str(data.get("transcript_path") or ""))
+    if not text or BATCH_NO.search(text):
+        return False
+    return any(rx.search(text) for rx in BATCH_ASK)
 
 
 # ---------------------------------------------------------------- payload-guard

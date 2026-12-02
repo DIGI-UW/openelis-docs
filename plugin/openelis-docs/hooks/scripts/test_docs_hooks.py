@@ -150,6 +150,25 @@ expect("session-start prints context", isinstance(out, str) and "bench-sync" in 
 p2 = subprocess.run([sys.executable, HOOK, "command-gate"], input="not json", capture_output=True, text=True)
 expect("bad input exits 0 silently", (p2.returncode, p2.stdout), (0, ""))
 
+# ---------------------------------------------------------------- command-gate: batch approval
+import tempfile as _tf
+def said(text):
+    fd, path = _tf.mkstemp(suffix=".jsonl")
+    with os.fdopen(fd, "w") as f:
+        f.write(json.dumps({"type": "user", "message": {"role": "user", "content": text}}) + "\n")
+    return path
+
+def bash_t(command, text):
+    return decision(run("command-gate", {"tool_name": "Bash", "cwd": "/home/x", "transcript_path": said(text),
+                                         "tool_input": {"command": command}}))
+
+PUB = "python3 confluence-publish.py --page 123 --xhtml a.xhtml --images img"
+expect("batch: publish them all allows", bash_t(PUB, "publish them all"), "allow")
+expect("batch: clear the reviewed pages... all", bash_t("python3 labels.py --page 1 --add doc-verified", "clear all the reviewed pages"), "allow")
+expect("batch: single publish still asks", bash_t(PUB, "publish it"), "ask")
+expect("batch: hold off still asks", bash_t(PUB, "hold off, don't publish them all yet"), "ask")
+expect("batch: em dash still denied", bash_t(f'python3 confluence-publish.py --create --space OG --parent 1 --title "A {EM} B" --xhtml a.xhtml', "publish them all"), "deny")
+
 if FAILS:
     print(f"{len(FAILS)} of {COUNT} hook tests failed:")
     for f in FAILS:
