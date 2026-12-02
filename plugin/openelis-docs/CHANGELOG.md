@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-02)
+
+- Command gate: no per-script prompt for Confluence writes when Casey's last message asked for a
+  batch ("publish them all", "clear the reviewed pages", "assign the review tasks for all of
+  them"). Lint, em dash and credential checks still run on every call.
+- `manual-author`: a batch Casey names approves every page and review task in it.
+
 ## 0.1.1 (2026-11-04)
 
 Fixes from the first trial run (rewriting the Documentation Toolset guide in Confluence with the plugin):

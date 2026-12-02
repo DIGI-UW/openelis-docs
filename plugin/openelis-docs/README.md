@@ -24,7 +24,7 @@ contract, translate, sync the bench.
 |---|---|
 | Agent `page-reviewer` | Runs the review gate on a page cold (re-derive, then diff), so the author is not grading their own page. |
 | Hook: session start | Reminds the session of the one rule, the bench and the credential rule. |
-| Hook: command gate | Asks Casey before any script that writes to Confluence (dry runs pass); refuses printing a credential; refuses `git add -A`, `git add .`, `commit -a`, force pushes and env files in this public repo; refuses a publish command or XHTML input with an em dash. |
+| Hook: command gate | Asks Casey before any script that writes to Confluence (dry runs pass), unless his last message asked for a batch ("publish them all", "clear the reviewed pages"); refuses printing a credential; refuses `git add -A`, `git add .`, `commit -a`, force pushes and env files in this public repo; refuses a publish command or XHTML input with an em dash. |
 | Hook: payload guard | Refuses `updateConfluencePage` unless `contentFormat` is `adf`; refuses an em dash in a Confluence title, body or comment, or written into a `.xhtml` or `.adf.json` payload. Dashes inside `ri:content-title` attributes are allowed (they must match real titles). |
 | Hook: bench reminder | Once per change, asks for a bench sync when a Confluence write, publish, drift run or User Manual project doc happened and the bench was not written. |
 
