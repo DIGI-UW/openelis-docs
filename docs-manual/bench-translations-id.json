@@ -1,648 +1,2171 @@
 {
- "generatedAt": "2026-11-28T09:46:11Z",
+ "generatedAt": "2026-12-12T10:02:31Z",
  "lang": "id",
- "pairs": 18,
- "current": 18,
- "stale": 0,
+ "pairs": 111,
+ "current": 99,
+ "stale": 12,
  "orphan": 0,
  "unknown": 0,
- "missing": 90,
+ "missing": 2,
  "duplicates": 0,
- "staleRows": [],
- "orphanRows": [],
- "missingRows": [
+ "staleRows": [
   {
-   "en": "1046118450",
-   "enTitle": "HOW TO ROUTE ROUTE SAMPLES EXTERNALLY",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047199822",
-   "enTitle": "HOW TO ENTER RESULTS MANUALLY",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047330857",
-   "enTitle": "HOW TO CREATE CHILD SAMPLES",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047330908",
-   "enTitle": "HOW TO ARCHIVE SAMPLES",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047363648",
-   "enTitle": "HOW TO CONDUCT POST ANALYSIS",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047429176",
-   "enTitle": "HOW TO PREPARE ROUTED SAMPLES FOR ANALYSIS",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047527443",
-   "enTitle": "HOW TO RECORD ASSAYS",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047527493",
-   "enTitle": "HOW TO POST COMPILATION",
-   "enVersion": 2,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047560199",
-   "enTitle": "HOW TO PROCESS SAMPLE",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047658526",
-   "enTitle": "HOW TO ROUTE SAMPLES TO STORAGE",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1047986189",
-   "enTitle": "HOW TO ROUTE SAMPLES INTERNALLY",
-   "enVersion": 1,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1160282114",
-   "enTitle": "Admin — Configure the navigation menu",
+   "en": "284688410",
+   "enTitle": "Logging  Out of OpenELIS",
    "enVersion": 5,
+   "tr": "1810628653",
+   "trTitle": "BAGIAN 13: KELUAR DARI OPENELIS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "contract": "menu-configuration"
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
-   "en": "1186365449",
-   "enTitle": "PART 7 B: ANALYZER MANAGEMENT",
-   "enVersion": 5,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1242759175",
-   "enTitle": "Electronic Signatures",
-   "enVersion": 16,
-   "scope": "manual",
-   "contract": "electronic-signatures"
-  },
-  {
-   "en": "1427144728",
-   "enTitle": "Admin — Vector Surveillance Reference Data",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": "admin-vector-reference-data"
-  },
-  {
-   "en": "1427275807",
-   "enTitle": "Enter results & read the compliance evaluation",
-   "enVersion": 11,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1427439642",
-   "enTitle": "Validate & release results",
-   "enVersion": 14,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1427505177",
-   "enTitle": "Generate a compliance certificate or results report",
+   "en": "1439006727",
+   "enTitle": "Admin: Define programs and their questionnaires",
    "enVersion": 10,
+   "tr": "1810595863",
+   "trTitle": "Admin: Menetapkan program dan kuesionernya",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
+   "contract": "programs-v2",
+   "jiraEpic": "OGC-781",
+   "featureDoc": "OGC-1236",
    "scope": "manual",
-   "contract": "laporan-hasil-report"
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "260931593",
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
+   "tr": "1810563139",
+   "trTitle": "BAGIAN 1: NAVIGASI OpenELIS GLOBAL",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1427898372",
    "enTitle": "Enter an environmental order",
-   "enVersion": 10,
+   "enVersion": 14,
+   "tr": "1810563117",
+   "trTitle": "Memasukkan pemesanan lingkungan",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
+   "contract": "environmental-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
    "scope": "manual",
-   "contract": "environmental-surveillance"
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
   },
   {
-   "en": "1427898389",
-   "enTitle": "Enter a vector order",
-   "enVersion": 10,
+   "en": "261259270",
+   "enTitle": "Quick Links",
+   "enVersion": 4,
+   "tr": "1810268216",
+   "trTitle": "BAGIAN 3: TAUTAN CEPAT",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "contract": "vector-surveillance"
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
   },
   {
-   "en": "1427931149",
-   "enTitle": "Admin — Configure compliance standards & holding times",
-   "enVersion": 8,
+   "en": "261423127",
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
+   "tr": "1810104377",
+   "trTitle": "BAGIAN 4: MEMASUKKAN PEMESANAN LABORATORIUM",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "contract": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "283967514",
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
+   "tr": "1809580068",
+   "trTitle": "BAGIAN 12: BANTUAN",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
+  },
+  {
+   "en": "1438842886",
+   "enTitle": "Admin: Define calculated value tests",
+   "enVersion": 10,
+   "tr": "1809448994",
+   "trTitle": "Admin: Mendefinisikan pemeriksaan nilai terkalkulasi",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
+   "contract": "calculated-value-tests",
+   "jiraEpic": "OGC-1587",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "261521410",
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
+   "tr": "1809285151",
+   "trTitle": "BAGIAN 2: PEMECAHAN MASALAH CEPAT",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1661763585",
+   "enTitle": "Triage and release results",
+   "enVersion": 30,
+   "tr": "1733820420",
+   "trTitle": "Melakukan triase dan merilis hasil",
+   "sourceVersion": 26,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
+   "contract": "validation-v4",
+   "jiraEpic": "OGC-817",
+   "featureDoc": "OGC-1229",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "52560162",
+   "enTitle": "OpenELIS Global",
+   "enVersion": 34,
+   "tr": "1733722115",
+   "trTitle": "Beranda OpenELIS Global (Bahasa Indonesia)",
+   "sourceVersion": 32,
+   "method": "claude",
+   "translatedAt": "2026-11-18",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Other languages line: link to the Spanish home"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Other languages line: links to the French and Indonesian homes"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)"
+    ],
+    "addedOrChanged": 1,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1326972929",
+   "enTitle": "📖 User Manual",
+   "enVersion": 37,
+   "tr": "1733492739",
+   "trTitle": "📖 Panduan Pengguna",
+   "sourceVersion": 35,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Inventory",
+     "Orders and samples",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 8,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  }
+ ],
+ "orphanRows": [],
+ "missingRows": [
+  {
+   "en": "1729134594",
+   "enTitle": "Manage inventory items, lots, counts and reorders",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-items"
+  },
+  {
+   "en": "1729167388",
+   "enTitle": "Receive stock and run inventory reports",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-receive-reports"
+  }
+ ],
+ "rows": [
+  {
+   "en": "240320515",
+   "enTitle": "Backup Configuration",
+   "enVersion": 7,
+   "tr": "1810726913",
+   "trTitle": "Konfigurasi pencadangan",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
   },
   {
    "en": "1428094999",
    "enTitle": "Identify vector species & deconvolute a pool",
    "enVersion": 8,
+   "tr": "1810694145",
+   "trTitle": "Mengidentifikasi spesies vektor & mendekonvolusi pool",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "1428258821",
-   "enTitle": "Record Vector Field Survey indices",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1428684802",
-   "enTitle": "Label and store environmental and vector samples",
-   "enVersion": 16,
-   "scope": "manual",
-   "contract": "label-store-shared"
-  },
-  {
-   "en": "1428881409",
-   "enTitle": "The three order domains",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": "domains-concept"
-  },
-  {
-   "en": "1428946945",
-   "enTitle": "Compliance evaluation",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1429012481",
-   "enTitle": "Pooling & deconvolution",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1429176321",
-   "enTitle": "Complete the sample check for an environmental or vector order",
-   "enVersion": 14,
-   "scope": "manual",
-   "contract": "qa-review-shared"
-  },
-  {
-   "en": "1431371782",
-   "enTitle": "Edit a test's Basic Info (domain, AMR, status)",
-   "enVersion": 11,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1431470085",
-   "enTitle": "Find & filter tests in the catalog",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1431666693",
-   "enTitle": "Set test display order within a sample type",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1431928838",
-   "enTitle": "Link methods to a test",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1432059909",
-   "enTitle": "Map a test to terminology codes",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1432256516",
-   "enTitle": "Configure sample storage & disposal",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1432354821",
-   "enTitle": "Set reference & critical ranges",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1432584197",
-   "enTitle": "Configure a test's sample types & result components",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1432649742",
-   "enTitle": "Read-only & cross-link sections",
-   "enVersion": 9,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1433010177",
-   "enTitle": "Add a test to panels",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1433468931",
-   "enTitle": "Manage label presets",
-   "enVersion": 14,
-   "scope": "manual",
-   "contract": "label-presets"
-  },
-  {
-   "en": "1435566088",
-   "enTitle": "Sample Acceptance Checklist",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1437466625",
-   "enTitle": "Environmental Surveillance — workflow overview",
+   "en": "1787002882",
+   "enTitle": "View the Management Dashboard",
    "enVersion": 3,
+   "tr": "1810661421",
+   "trTitle": "Melihat Management Dashboard",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "management-overview",
+   "jiraEpic": "OGC-897",
+   "featureDoc": null,
    "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1437532161",
-   "enTitle": "Vector Surveillance — workflow overview",
-   "enVersion": 3,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1437892659",
-   "enTitle": "Admin: Manage organizations",
-   "enVersion": 14,
-   "scope": "manual",
-   "contract": "organization-management-330"
-  },
-  {
-   "en": "1438842886",
-   "enTitle": "Admin: Define calculated value tests",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": "calculated-value-tests"
-  },
-  {
-   "en": "1438908431",
-   "enTitle": "Admin — Configure logging",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1438973960",
-   "enTitle": "Admin — Rebuild the search index",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1438973976",
-   "enTitle": "Admin — Manage dictionary entries",
-   "enVersion": 9,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439006727",
-   "enTitle": "Admin — Define programs and their questionnaires",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": "programs-v2"
-  },
-  {
-   "en": "1439072261",
-   "enTitle": "Admin — Configure test notifications",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439137808",
-   "enTitle": "Admin — Define reflex testing rules",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439170565",
-   "enTitle": "Admin — Choose the lab number format",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439203334",
-   "enTitle": "Admin — Manage providers",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439334404",
-   "enTitle": "Admin — Manage non-working days",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439367188",
-   "enTitle": "Admin — Edit application properties",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439432709",
-   "enTitle": "Admin: Configure site information",
-   "enVersion": 10,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1439596548",
-   "enTitle": "Admin — Configure result reporting to external systems",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1440350210",
-   "enTitle": "Find an existing order",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1440677908",
-   "enTitle": "Track sample storage and disposal",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1440907275",
-   "enTitle": "Merge Patient Records",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1440940035",
-   "enTitle": "Create aliquots from a sample",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1442414603",
-   "enTitle": "Author the test catalog in CSV files",
-   "enVersion": 6,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1653604361",
-   "enTitle": "Results Entry (legacy screen, before 3.3.0)",
-   "enVersion": 5,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "1666547755",
-   "enTitle": "Import a test catalog from CSV",
-   "enVersion": 11,
-   "scope": "manual",
-   "contract": "catalog-import-csv"
-  },
-  {
-   "en": "1672249349",
-   "enTitle": "OpenELIS Monitoring",
-   "enVersion": 1,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "1681260549",
-   "enTitle": "Report a non-conforming event",
-   "enVersion": 4,
-   "scope": "manual",
-   "contract": "nce-report"
-  },
-  {
-   "en": "1706295354",
-   "enTitle": "Admin: Import and export locations",
-   "enVersion": 7,
-   "scope": "manual",
-   "contract": "locations-import-export"
-  },
-  {
-   "en": "1707704440",
-   "enTitle": "Custom Data Export and My Report Queue",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": "custom-data-export"
-  },
-  {
-   "en": "239632402",
-   "enTitle": "Install OpenELIS Global",
-   "enVersion": 25,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "239632412",
-   "enTitle": "Server and Workstation Technical Requirements For Deployment",
-   "enVersion": 7,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "239730698",
-   "enTitle": "Upgrading OpenELIS 3.x and 2.x",
-   "enVersion": 6,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "239927340",
-   "enTitle": "Implementation Best Practices",
-   "enVersion": 3,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "240320515",
-   "enTitle": "Backup Configuration",
-   "enVersion": 7,
-   "scope": "ops",
-   "contract": null
+   "englishDrift": "drift"
   },
   {
    "en": "240877572",
    "enTitle": "Setup High Availability Fail Over",
    "enVersion": 5,
+   "tr": "1810661399",
+   "trTitle": "Menyiapkan failover untuk ketersediaan tinggi",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "ops",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "245366800",
-   "enTitle": "Troubleshooting",
-   "enVersion": 5,
-   "scope": "ops",
-   "contract": null
-  },
-  {
-   "en": "256966691",
-   "enTitle": "NAVIGATING OpenELIS LIMS",
-   "enVersion": 5,
+   "en": "1439367188",
+   "enTitle": "Admin — Edit application properties",
+   "enVersion": 7,
+   "tr": "1810661377",
+   "trTitle": "Admin: Mengedit properti aplikasi",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "257097754",
-   "enTitle": "ACCESSING THE OpenELIS GLOBAL ADMINISTRATION MODULE",
-   "enVersion": 4,
+   "en": "284688410",
+   "enTitle": "Logging  Out of OpenELIS",
+   "enVersion": 5,
+   "tr": "1810628653",
+   "trTitle": "BAGIAN 13: KELUAR DARI OPENELIS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "contract": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1431371782",
+   "enTitle": "Edit a test's Basic Info (domain, AMR, status)",
+   "enVersion": 11,
+   "tr": "1810628631",
+   "trTitle": "Mengedit Informasi Dasar pemeriksaan (domain, AMR, status)",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439170565",
+   "enTitle": "Admin — Choose the lab number format",
+   "enVersion": 8,
+   "tr": "1810628609",
+   "trTitle": "Admin: Memilih format nomor registrasi",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439006727",
+   "enTitle": "Admin: Define programs and their questionnaires",
+   "enVersion": 10,
+   "tr": "1810595863",
+   "trTitle": "Admin: Menetapkan program dan kuesionernya",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
+   "contract": "programs-v2",
+   "jiraEpic": "OGC-781",
+   "featureDoc": "OGC-1236",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1047330857",
+   "enTitle": "HOW TO CREATE CHILD SAMPLES",
+   "enVersion": 1,
+   "tr": "1810595841",
+   "trTitle": "CARA MEMBUAT SAMPEL TURUNAN",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428684802",
+   "enTitle": "Label and store environmental and vector samples",
+   "enVersion": 16,
+   "tr": "1810563183",
+   "trTitle": "Memberi label dan menyimpan sampel lingkungan dan vektor",
+   "sourceVersion": 16,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "label-store-shared",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
   },
   {
    "en": "257392644",
    "enTitle": "INTRODUCTION",
    "enVersion": 4,
+   "tr": "1810563161",
+   "trTitle": "PENDAHULUAN",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
    "en": "260931593",
-   "enTitle": "PART 1: NAVIGATING OpenELIS GLOBAL",
-   "enVersion": 7,
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
+   "tr": "1810563139",
+   "trTitle": "BAGIAN 1: NAVIGASI OpenELIS GLOBAL",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
    "scope": "manual",
-   "contract": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
-   "en": "261259270",
-   "enTitle": "PART 3: QUICK LINKS",
-   "enVersion": 3,
+   "en": "1427898372",
+   "enTitle": "Enter an environmental order",
+   "enVersion": 14,
+   "tr": "1810563117",
+   "trTitle": "Memasukkan pemesanan lingkungan",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
+   "contract": "environmental-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
    "scope": "manual",
-   "contract": null
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
   },
   {
-   "en": "261423127",
-   "enTitle": "PART 4: ENTERING LABORATORY ORDERS",
-   "enVersion": 8,
-   "scope": "manual",
-   "contract": null
-  },
-  {
-   "en": "261521410",
-   "enTitle": "PART 2: QUICK TROUBLESHOOTING",
+   "en": "1047527493",
+   "enTitle": "HOW TO POST COMPILATION",
    "enVersion": 2,
+   "tr": "1810563095",
+   "trTitle": "CARA MEMPOSTING KOMPILASI",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
+  },
+  {
+   "en": "1653604361",
+   "enTitle": "Results Entry (legacy screen, before 3.3.0)",
+   "enVersion": 5,
+   "tr": "1810563073",
+   "trTitle": "Entri hasil (layar versi lama, sebelum 3.3.0)",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1666547755",
+   "enTitle": "Import a test catalog from CSV",
+   "enVersion": 11,
+   "tr": "1810432031",
+   "trTitle": "Mengimpor katalog pemeriksaan dari CSV",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "catalog-import-csv",
+   "jiraEpic": "OGC-1194",
+   "featureDoc": "OGC-1225",
+   "scope": "manual",
+   "englishDrift": "review"
   },
   {
    "en": "272662541",
    "enTitle": "PART 6: BATCH ORDER ENTRY",
    "enVersion": 4,
+   "tr": "1810432009",
+   "trTitle": "BAGIAN 6: ENTRI PEMESANAN BATCH",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "272760837",
-   "enTitle": "Print a work plan",
-   "enVersion": 8,
+   "en": "1242759175",
+   "enTitle": "Electronic Signatures",
+   "enVersion": 16,
+   "tr": "1810399263",
+   "trTitle": "Tanda tangan elektronik",
+   "sourceVersion": 16,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "electronic-signatures",
+   "jiraEpic": null,
+   "featureDoc": null,
    "scope": "manual",
-   "contract": "workplans"
+   "englishDrift": "review"
+  },
+  {
+   "en": "1681260549",
+   "enTitle": "Report a non-conforming event",
+   "enVersion": 4,
+   "tr": "1810399241",
+   "trTitle": "Melaporkan kejadian tidak sesuai",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "nce-report",
+   "jiraEpic": "OGC-682",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
   },
   {
    "en": "273285123",
    "enTitle": "PART 8: PATHOLOGY",
    "enVersion": 4,
+   "tr": "1810366512",
+   "trTitle": "BAGIAN 8: PATOLOGI",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "278560771",
-   "enTitle": "PART 10: CYTOLOGY",
-   "enVersion": 3,
+   "en": "272760837",
+   "enTitle": "Print a work plan",
+   "enVersion": 8,
+   "tr": "1810366490",
+   "trTitle": "Mencetak rencana kerja",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "workplans",
+   "jiraEpic": null,
+   "featureDoc": null,
    "scope": "manual",
-   "contract": null
+   "englishDrift": "review"
+  },
+  {
+   "en": "1047363648",
+   "enTitle": "HOW TO CONDUCT POST ANALYSIS",
+   "enVersion": 1,
+   "tr": "1810366468",
+   "trTitle": "CARA MELAKUKAN PASCA-ANALISIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1431666693",
+   "enTitle": "Set test display order within a sample type",
+   "enVersion": 6,
+   "tr": "1810333724",
+   "trTitle": "Mengatur urutan tampilan pemeriksaan dalam jenis sampel",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047330908",
+   "enTitle": "HOW TO ARCHIVE SAMPLES",
+   "enVersion": 1,
+   "tr": "1810333702",
+   "trTitle": "CARA MENGARSIPKAN SAMPEL",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1707704440",
+   "enTitle": "Custom Data Export and My Report Queue",
+   "enVersion": 9,
+   "tr": "1810268260",
+   "trTitle": "Ekspor Data Kustom dan Antrian Laporan Saya",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "custom-data-export",
+   "jiraEpic": "",
+   "featureDoc": "OGC-479, OGC-481, OGC-483",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1649082375",
+   "enTitle": "General Configurations reference",
+   "enVersion": 11,
+   "tr": "1810268238",
+   "trTitle": "Referensi Konfigurasi Umum",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "general-configurations",
+   "jiraEpic": "OGC-1364",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
+  },
+  {
+   "en": "261259270",
+   "enTitle": "Quick Links",
+   "enVersion": 4,
+   "tr": "1810268216",
+   "trTitle": "BAGIAN 3: TAUTAN CEPAT",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1186365449",
+   "enTitle": "PART 7 B: ANALYZER MANAGEMENT",
+   "enVersion": 5,
+   "tr": "1810268194",
+   "trTitle": "BAGIAN 7 B: MANAJEMEN ALAT ANALISIS",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047199822",
+   "enTitle": "HOW TO ENTER RESULTS MANUALLY",
+   "enVersion": 1,
+   "tr": "1810268172",
+   "trTitle": "CARA MEMASUKKAN HASIL SECARA MANUAL",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439203334",
+   "enTitle": "Admin — Manage providers",
+   "enVersion": 7,
+   "tr": "1810235425",
+   "trTitle": "Admin: Mengelola penyelenggara",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439596548",
+   "enTitle": "Admin — Configure result reporting to external systems",
+   "enVersion": 7,
+   "tr": "1810235403",
+   "trTitle": "Admin: Mengonfigurasi pelaporan hasil ke sistem eksternal",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
   },
   {
    "en": "279248897",
    "enTitle": "PART 9: IMMUNOCHEMISTRY",
    "enVersion": 2,
+   "tr": "1810202694",
+   "trTitle": "BAGIAN 9: IMUNOKIMIA",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "283967514",
-   "enTitle": "PART 12: HELP",
-   "enVersion": 3,
+   "en": "1437892659",
+   "enTitle": "Admin: Manage organizations",
+   "enVersion": 14,
+   "tr": "1810202672",
+   "trTitle": "Admin: Mengelola organisasi",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "organization-management-330",
+   "jiraEpic": "OGC-1363",
+   "featureDoc": "OGC-1414",
    "scope": "manual",
-   "contract": null
+   "englishDrift": "review"
   },
   {
-   "en": "284688410",
-   "enTitle": "PART 13: LOGGING OUT OF OPENELIS",
+   "en": "1437466625",
+   "enTitle": "Environmental Surveillance — workflow overview",
    "enVersion": 3,
+   "tr": "1810202650",
+   "trTitle": "Surveilans Lingkungan: ikhtisar alur kerja",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
+   "englishDrift": null
   },
   {
-   "en": "951156737",
-   "enTitle": "HOW TO CREATE A LAB NOTEBOOK",
-   "enVersion": 3,
+   "en": "1428881409",
+   "enTitle": "The three order domains",
+   "enVersion": 7,
+   "tr": "1810202628",
+   "trTitle": "Tiga domain pemesanan",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "domains-concept",
+   "jiraEpic": null,
+   "featureDoc": null,
    "scope": "manual",
-   "contract": null
+   "englishDrift": "drift"
+  },
+  {
+   "en": "1790115861",
+   "enTitle": "Run a batch workplan",
+   "enVersion": 3,
+   "tr": "1810169952",
+   "trTitle": "Menjalankan rencana kerja batch",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "batch-workplan",
+   "jiraEpic": "OGC-427",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1432584197",
+   "enTitle": "Configure a test's sample types & result components",
+   "enVersion": 8,
+   "tr": "1810169930",
+   "trTitle": "Mengonfigurasi jenis sampel dan komponen hasil suatu pemeriksaan",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427144728",
+   "enTitle": "Admin — Vector Surveillance Reference Data",
+   "enVersion": 8,
+   "tr": "1810169908",
+   "trTitle": "Admin: Data referensi surveilans vektor",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "admin-vector-reference-data",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1047658526",
+   "enTitle": "HOW TO ROUTE SAMPLES TO STORAGE",
+   "enVersion": 1,
+   "tr": "1810169886",
+   "trTitle": "CARA MERUTEKAN SAMPEL KE PENYIMPANAN",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047429176",
+   "enTitle": "HOW TO PREPARE ROUTED SAMPLES FOR ANALYSIS",
+   "enVersion": 1,
+   "tr": "1810169864",
+   "trTitle": "CARA MENYIAPKAN SAMPEL YANG DIRUTEKAN UNTUK ANALISIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1435566088",
+   "enTitle": "Sample Acceptance Checklist",
+   "enVersion": 7,
+   "tr": "1810137111",
+   "trTitle": "Daftar periksa penerimaan sampel",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "257097754",
+   "enTitle": "ACCESSING THE OpenELIS GLOBAL ADMINISTRATION MODULE",
+   "enVersion": 4,
+   "tr": "1810104399",
+   "trTitle": "MENGAKSES MODUL ADMINISTRASI OpenELIS GLOBAL",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "261423127",
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
+   "tr": "1810104377",
+   "trTitle": "BAGIAN 4: MEMASUKKAN PEMESANAN LABORATORIUM",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1429176321",
+   "enTitle": "Complete the sample check for an environmental or vector order",
+   "enVersion": 14,
+   "tr": "1810104355",
+   "trTitle": "Menyelesaikan pengecekan sampel untuk pemesanan lingkungan atau vektor",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "qa-review-shared",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
   },
   {
    "en": "991821864",
    "enTitle": "Laboratory Notebooks",
    "enVersion": 7,
+   "tr": "1810104333",
+   "trTitle": "Buku catatan laboratorium",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
    "scope": "manual",
-   "contract": null
-  }
- ],
- "rows": [
+   "englishDrift": null
+  },
+  {
+   "en": "1427439642",
+   "enTitle": "Validate & release results",
+   "enVersion": 14,
+   "tr": "1810071596",
+   "trTitle": "Memvalidasi & merilis hasil",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "239632412",
+   "enTitle": "Server and Workstation Technical Requirements For Deployment",
+   "enVersion": 7,
+   "tr": "1810071574",
+   "trTitle": "Persyaratan teknis server dan komputer kerja untuk penerapan",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1706295354",
+   "enTitle": "Admin: Import and export locations",
+   "enVersion": 7,
+   "tr": "1810038834",
+   "trTitle": "Admin: Mengimpor dan mengekspor lokasi",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "locations-import-export",
+   "jiraEpic": "OGC-1363",
+   "featureDoc": "OGC-1414",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1442414603",
+   "enTitle": "Author the test catalog in CSV files",
+   "enVersion": 6,
+   "tr": "1810038812",
+   "trTitle": "Menyusun katalog pemeriksaan dalam file CSV",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428946945",
+   "enTitle": "Compliance evaluation",
+   "enVersion": 6,
+   "tr": "1810038790",
+   "trTitle": "Evaluasi kepatuhan",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1432649742",
+   "enTitle": "Read-only & cross-link sections",
+   "enVersion": 9,
+   "tr": "1809973332",
+   "trTitle": "Bagian hanya-baca & tautan silang",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438973976",
+   "enTitle": "Admin — Manage dictionary entries",
+   "enVersion": 9,
+   "tr": "1809973310",
+   "trTitle": "Admin: Mengelola entri kamus",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1046118450",
+   "enTitle": "HOW TO ROUTE ROUTE SAMPLES EXTERNALLY",
+   "enVersion": 1,
+   "tr": "1809973288",
+   "trTitle": "CARA MERUTEKAN SAMPEL SECARA EKSTERNAL",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440940035",
+   "enTitle": "Create aliquots from a sample",
+   "enVersion": 6,
+   "tr": "1809973266",
+   "trTitle": "Membuat alikuot dari sampel",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438973960",
+   "enTitle": "Admin — Rebuild the search index",
+   "enVersion": 7,
+   "tr": "1809907780",
+   "trTitle": "Admin: Membangun ulang indeks pencarian",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439137808",
+   "enTitle": "Admin — Define reflex testing rules",
+   "enVersion": 7,
+   "tr": "1809907758",
+   "trTitle": "Admin: Menentukan aturan pemeriksaan refleks",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047986189",
+   "enTitle": "HOW TO ROUTE SAMPLES INTERNALLY",
+   "enVersion": 1,
+   "tr": "1809907736",
+   "trTitle": "CARA MERUTEKAN SAMPEL SECARA INTERNAL",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427275807",
+   "enTitle": "Enter results & read the compliance evaluation",
+   "enVersion": 11,
+   "tr": "1809875014",
+   "trTitle": "Memasukkan hasil dan membaca evaluasi kepatuhan",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "256966691",
+   "enTitle": "NAVIGATING OpenELIS LIMS",
+   "enVersion": 5,
+   "tr": "1809874992",
+   "trTitle": "NAVIGASI OpenELIS LIMS",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440677908",
+   "enTitle": "Track sample storage and disposal",
+   "enVersion": 6,
+   "tr": "1809874970",
+   "trTitle": "Melacak penyimpanan dan pemusnahan sampel",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1672249349",
+   "enTitle": "OpenELIS Monitoring",
+   "enVersion": 1,
+   "tr": "1809809517",
+   "trTitle": "Pemantauan OpenELIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1427505177",
+   "enTitle": "Generate a compliance certificate or results report",
+   "enVersion": 10,
+   "tr": "1809809495",
+   "trTitle": "Membuat sertifikat kepatuhan atau laporan hasil",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "laporan-hasil-report",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok"
+  },
+  {
+   "en": "1433010177",
+   "enTitle": "Add a test to panels",
+   "enVersion": 7,
+   "tr": "1809809473",
+   "trTitle": "Menambahkan pemeriksaan ke panel",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439072261",
+   "enTitle": "Admin — Configure test notifications",
+   "enVersion": 7,
+   "tr": "1809809451",
+   "trTitle": "Admin: Mengonfigurasi notifikasi pemeriksaan",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1431470085",
+   "enTitle": "Find & filter tests in the catalog",
+   "enVersion": 7,
+   "tr": "1809743907",
+   "trTitle": "Mencari & memfilter pemeriksaan di katalog",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440907275",
+   "enTitle": "Merge Patient Records",
+   "enVersion": 6,
+   "tr": "1809711196",
+   "trTitle": "Menggabungkan data pasien",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428258821",
+   "enTitle": "Record Vector Field Survey indices",
+   "enVersion": 7,
+   "tr": "1809711174",
+   "trTitle": "Mencatat indeks survei lapangan vektor",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1160282114",
+   "enTitle": "Admin — Configure the navigation menu",
+   "enVersion": 5,
+   "tr": "1809711152",
+   "trTitle": "Admin: Mengonfigurasi menu navigasi",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "menu-configuration",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1429012481",
+   "enTitle": "Pooling & deconvolution",
+   "enVersion": 6,
+   "tr": "1809711130",
+   "trTitle": "Penggabungan sampel (pooling) & dekonvolusi",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "278560771",
+   "enTitle": "PART 10: CYTOLOGY",
+   "enVersion": 3,
+   "tr": "1809678367",
+   "trTitle": "BAGIAN 10: SITOLOGI",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "951156737",
+   "enTitle": "HOW TO CREATE A LAB NOTEBOOK",
+   "enVersion": 3,
+   "tr": "1809678345",
+   "trTitle": "CARA MEMBUAT BUKU CATATAN LABORATORIUM",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440350210",
+   "enTitle": "Find an existing order",
+   "enVersion": 7,
+   "tr": "1809645587",
+   "trTitle": "Mencari pemesanan yang sudah ada",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1432059909",
+   "enTitle": "Map a test to terminology codes",
+   "enVersion": 6,
+   "tr": "1809612852",
+   "trTitle": "Memetakan pemeriksaan ke kode terminologi",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427931149",
+   "enTitle": "Admin — Configure compliance standards & holding times",
+   "enVersion": 8,
+   "tr": "1809612830",
+   "trTitle": "Admin: Mengonfigurasi standar kepatuhan & masa simpan",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "283967514",
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
+   "tr": "1809580068",
+   "trTitle": "BAGIAN 12: BANTUAN",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
+  },
+  {
+   "en": "1432256516",
+   "enTitle": "Configure sample storage & disposal",
+   "enVersion": 8,
+   "tr": "1809580046",
+   "trTitle": "Mengonfigurasi penyimpanan & pemusnahan sampel",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439334404",
+   "enTitle": "Admin — Manage non-working days",
+   "enVersion": 7,
+   "tr": "1809514523",
+   "trTitle": "Admin: Mengelola hari libur",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "239730698",
+   "enTitle": "Upgrading OpenELIS 3.x and 2.x",
+   "enVersion": 6,
+   "tr": "1809481792",
+   "trTitle": "Memperbarui versi OpenELIS 3.x dan 2.x",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1433468931",
+   "enTitle": "Manage label presets",
+   "enVersion": 14,
+   "tr": "1809481770",
+   "trTitle": "Mengelola preset label",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "label-presets",
+   "jiraEpic": "",
+   "featureDoc": "OGC-1217, OGC-1218",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1439432709",
+   "enTitle": "Admin: Configure site information",
+   "enVersion": 10,
+   "tr": "1809481748",
+   "trTitle": "Admin: Mengonfigurasi informasi situs",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438842886",
+   "enTitle": "Admin: Define calculated value tests",
+   "enVersion": 10,
+   "tr": "1809448994",
+   "trTitle": "Admin: Mendefinisikan pemeriksaan nilai terkalkulasi",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
+   "contract": "calculated-value-tests",
+   "jiraEpic": "OGC-1587",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "239632402",
+   "enTitle": "Install OpenELIS Global",
+   "enVersion": 25,
+   "tr": "1809416236",
+   "trTitle": "Menginstal OpenELIS Global",
+   "sourceVersion": 25,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1047560199",
+   "enTitle": "HOW TO PROCESS SAMPLE",
+   "enVersion": 1,
+   "tr": "1809416214",
+   "trTitle": "CARA MEMPROSES SAMPEL",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "245366800",
+   "enTitle": "Troubleshooting",
+   "enVersion": 5,
+   "tr": "1809383523",
+   "trTitle": "Pemecahan masalah",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1427898389",
+   "enTitle": "Enter a vector order",
+   "enVersion": 10,
+   "tr": "1809383501",
+   "trTitle": "Memasukkan pemesanan vektor",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "vector-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1431928838",
+   "enTitle": "Link methods to a test",
+   "enVersion": 8,
+   "tr": "1809383479",
+   "trTitle": "Menautkan metode ke pemeriksaan",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047527443",
+   "enTitle": "HOW TO RECORD ASSAYS",
+   "enVersion": 1,
+   "tr": "1809383457",
+   "trTitle": "CARA MENCATAT ASAI",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1432354821",
+   "enTitle": "Set reference & critical ranges",
+   "enVersion": 7,
+   "tr": "1809317943",
+   "trTitle": "Menetapkan rentang rujukan & nilai kritis",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438908431",
+   "enTitle": "Admin — Configure logging",
+   "enVersion": 8,
+   "tr": "1809317921",
+   "trTitle": "Admin: Mengonfigurasi logging",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "239927340",
+   "enTitle": "Implementation Best Practices",
+   "enVersion": 3,
+   "tr": "1809285173",
+   "trTitle": "Praktik terbaik implementasi",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "261521410",
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
+   "tr": "1809285151",
+   "trTitle": "BAGIAN 2: PEMECAHAN MASALAH CEPAT",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1437532161",
+   "enTitle": "Vector Surveillance — workflow overview",
+   "enVersion": 3,
+   "tr": "1809186831",
+   "trTitle": "Surveilans Vektor: ikhtisar alur kerja",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
   {
    "en": "1702821939",
    "enTitle": "Complete the sample check for a clinical order",
@@ -651,7 +2174,7 @@
    "trTitle": "Menyelesaikan pengecekan sampel untuk pemesanan klinis",
    "sourceVersion": 4,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -669,7 +2192,7 @@
    "trTitle": "Menjalankan laporan",
    "sourceVersion": 6,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -679,20 +2202,55 @@
   {
    "en": "1661763585",
    "enTitle": "Triage and release results",
-   "enVersion": 26,
+   "enVersion": 30,
    "tr": "1733820420",
    "trTitle": "Melakukan triase dan merilis hasil",
    "sourceVersion": 26,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
    "contract": "validation-v4",
    "jiraEpic": "OGC-817",
    "featureDoc": "OGC-1229",
    "scope": "manual",
-   "englishDrift": "review"
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1325727762",
@@ -702,7 +2260,7 @@
    "trTitle": "🧩 Modul & fitur",
    "sourceVersion": 4,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -712,7 +2270,7 @@
   {
    "en": "52560162",
    "enTitle": "OpenELIS Global",
-   "enVersion": 32,
+   "enVersion": 34,
    "tr": "1733722115",
    "trTitle": "Beranda OpenELIS Global (Bahasa Indonesia)",
    "sourceVersion": 32,
@@ -720,9 +2278,31 @@
    "translatedAt": "2026-11-18",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Other languages line: link to the Spanish home"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Other languages line: links to the French and Indonesian homes"
+    }
+   ],
    "scope": "landing",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)"
+    ],
+    "addedOrChanged": 1,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1648787462",
@@ -732,7 +2312,7 @@
    "trTitle": "Memasukkan pemesanan klinis",
    "sourceVersion": 26,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -745,17 +2325,42 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 32,
+   "enVersion": 37,
    "tr": "1733492739",
    "trTitle": "📖 Panduan Pengguna",
-   "sourceVersion": 32,
+   "sourceVersion": 35,
    "method": "claude",
-   "translatedAt": "2026-11-27",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    }
+   ],
    "scope": "landing",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Inventory",
+     "Orders and samples",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 8,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1326252042",
@@ -765,7 +2370,7 @@
    "trTitle": "🚀 Untuk tim implementasi",
    "sourceVersion": 9,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -780,7 +2385,7 @@
    "trTitle": "Admin: Mengelola akun pengguna",
    "sourceVersion": 6,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -795,7 +2400,7 @@
    "trTitle": "Implementasi OpenELIS Global",
    "sourceVersion": 6,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -810,7 +2415,7 @@
    "trTitle": "Mendaftarkan pasien baru",
    "sourceVersion": 10,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -828,7 +2433,7 @@
    "trTitle": "Manajemen pasien",
    "sourceVersion": 8,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -846,7 +2451,7 @@
    "trTitle": "Memasukkan dan menyimpan hasil",
    "sourceVersion": 14,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -864,7 +2469,7 @@
    "trTitle": "🆘 Mendapatkan bantuan",
    "sourceVersion": 2,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -879,7 +2484,7 @@
    "trTitle": "Tentang OpenELIS Global",
    "sourceVersion": 6,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -894,7 +2499,7 @@
    "trTitle": "Memvalidasi dan merilis hasil",
    "sourceVersion": 8,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -909,7 +2514,7 @@
    "trTitle": "⚙️ Untuk administrator sistem dan operator",
    "sourceVersion": 7,
    "method": "claude",
-   "translatedAt": "2026-11-17",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -924,7 +2529,7 @@
    "trTitle": "Manajemen katalog pemeriksaan: gambaran umum alur kerja",
    "sourceVersion": 8,
    "method": "claude",
-   "translatedAt": "2026-10-22",
+   "translatedAt": "2026-12-02",
    "frenchFigures": [],
    "figuresCapturedAt": null,
    "status": "current",
@@ -932,21 +2537,1387 @@
    "englishDrift": null
   }
  ],
- "summary": "Indonesian: 18 pairs, 18 current, 0 stale, 0 orphan/unknown, 90 tracked pages with no Indonesian. 0 pages with Indonesian screenshots, 0 with Indonesian screenshots older than the English. Tree: 34 in place, 0 misplaced, 0 English parents with no Indonesian twin. Labels: 15 pages quote bold text that is not a Indonesian UI string (0 new since baseline).",
+ "summary": "Indonesian: 111 pairs, 99 current, 12 stale, 0 orphan/unknown, 2 tracked pages with no Indonesian. 0 pages with Indonesian screenshots, 0 with Indonesian screenshots older than the English. Tree: 126 in place, 0 misplaced, 1 English parents with no Indonesian twin. Labels: 90 pages quote bold text that is not a Indonesian UI string (0 new since baseline).",
  "frenchFigurePages": 0,
  "figuresStaleRows": [],
- "driftReportAt": "2026-11-28T09:42:03.322Z",
+ "driftReportAt": "2026-12-12T09:47:15.652Z",
  "tree": {
-  "checkedAt": "2026-11-28T09:45:21Z",
-  "inPlace": 34,
+  "checkedAt": "2026-12-12T09:59:07Z",
+  "inPlace": 126,
   "misplaced": [],
-  "unmappedParents": {}
+  "unmappedParents": {
+   "1657864193": {
+    "title": "LEGACY Versions",
+    "kind": "folder",
+    "children": [
+     {
+      "en": "1653604361",
+      "title": "Results Entry (legacy screen, before 3.3.0)",
+      "frParent": "1733918722"
+     }
+    ]
+   }
+  }
  },
  "labels": {
-  "pagesWithUnknownLabels": 15,
+  "pagesWithUnknownLabels": 90,
   "pagesWithNewUnknownLabels": 0,
   "baselineCreated": false,
   "rows": [
+   {
+    "fr": "1810726913",
+    "frTitle": "Konfigurasi pencadangan",
+    "tr": "1810726913",
+    "trTitle": "Konfigurasi pencadangan",
+    "notInUi": [
+     "Dikelola oleh:",
+     "Halaman versi lama.",
+     "Terakhir ditinjau:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810694145",
+    "frTitle": "Mengidentifikasi spesies vektor & mendekonvolusi pool",
+    "tr": "1810694145",
+    "trTitle": "Mengidentifikasi spesies vektor & mendekonvolusi pool",
+    "notInUi": [
+     "Identify"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810661421",
+    "frTitle": "Melihat Management Dashboard",
+    "tr": "1810661421",
+    "trTitle": "Melihat Management Dashboard",
+    "notInUi": [
+     "Amendment inverse",
+     "Amendment rate inverse",
+     "Antibiogram",
+     "Below reorder point",
+     "Composite quality",
+     "Composite quality score weights",
+     "Critical reagents",
+     "Disease surveillance",
+     "EQA performance",
+     "Edit weights",
+     "Equipment activity",
+     "Expiring in 30 days",
+     "HIV",
+     "Inventory module",
+     "Last 30 days",
+     "Last 7 days",
+     "Last 90 days",
+     "Last activity",
+     "Management Dashboard",
+     "NCE inverse",
+     "No activity",
+     "No prior data",
+     "On-time %",
+     "On-time completion",
+     "P90",
+     "Pekerjaan dalam proses.",
+     "QC pass rate",
+     "Quality rollup",
+     "Quarter",
+     "Quiet",
+     "Reorder alerts",
+     "Schedule report",
+     "Stock & inventory",
+     "TAT by section",
+     "Total",
+     "Total samples",
+     "Tuberculosis",
+     "Workload & turnaround time",
+     "Workload by section",
+     "Year-to-date",
+     "vs. prior period"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810661399",
+    "frTitle": "Menyiapkan failover untuk ketersediaan tinggi",
+    "tr": "1810661399",
+    "trTitle": "Menyiapkan failover untuk ketersediaan tinggi",
+    "notInUi": [
+     "Cara pengguna menemukan server utama setelah failover",
+     "HTTPS di server tanpa port 80 publik.",
+     "Notifikasi di snapshot",
+     "Server baru",
+     "Server cadangan (standby)",
+     "Server lama",
+     "Server saat ini",
+     "Server utama",
+     "Setiap server cadangan",
+     "Siapa yang memantau peringatan",
+     "UDP 51820",
+     "bukan pencadangan (backup)",
+     "di server mana pun yang sedang menjadi server utama",
+     "diisolasi",
+     "hanya menjalankan basis data",
+     "identik di setiap server",
+     "mempromosikannya",
+     "salinan snapshot",
+     "server cadangan di lokasi",
+     "server cadangan di luar lokasi",
+     "tag rilis distro yang sama"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810661377",
+    "frTitle": "Admin: Mengedit properti aplikasi",
+    "tr": "1810661377",
+    "trTitle": "Admin: Mengedit properti aplikasi",
+    "notInUi": [
+     "Klik",
+     "di seluruh sistem",
+     "facility.*",
+     "fhir.* / fhirstore.*",
+     "freezermonitoring.*",
+     "mail.* / notification.*",
+     "odoo.*",
+     "paging.*",
+     "remote.*"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810628653",
+    "frTitle": "BAGIAN 13: KELUAR DARI OPENELIS",
+    "tr": "1810628653",
+    "trTitle": "BAGIAN 13: KELUAR DARI OPENELIS",
+    "notInUi": [
+     "Cara keluar (logout) dari sesi OpenELIS Anda"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810628631",
+    "frTitle": "Mengedit Informasi Dasar pemeriksaan (domain, AMR, status)",
+    "tr": "1810628631",
+    "trTitle": "Mengedit Informasi Dasar pemeriksaan (domain, AMR, status)",
+    "notInUi": [
+     "Culture workflow"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810628609",
+    "frTitle": "Admin: Memilih format nomor registrasi",
+    "tr": "1810628609",
+    "trTitle": "Admin: Memilih format nomor registrasi",
+    "notInUi": [
+     "baru dibuat"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810595841",
+    "frTitle": "CARA MEMBUAT SAMPEL TURUNAN",
+    "tr": "1810595841",
+    "trTitle": "CARA MEMBUAT SAMPEL TURUNAN",
+    "notInUi": [
+     "Child Sample Creation",
+     "Child Sample Creation.",
+     "Create Children",
+     "Mark Aliqouting Complete"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563183",
+    "frTitle": "Memberi label dan menyimpan sampel lingkungan dan vektor",
+    "tr": "1810563183",
+    "trTitle": "Memberi label dan menyimpan sampel lingkungan dan vektor",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Label & Store",
+     "OpenELIS 3.3.0.",
+     "Referring Lab",
+     "Save & Next",
+     "Scan barcode or enter lab number",
+     "Skip storage for unassigned samples",
+     "Storage skipped",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563161",
+    "frTitle": "PENDAHULUAN",
+    "tr": "1810563161",
+    "trTitle": "PENDAHULUAN",
+    "notInUi": [
+     "Ikhtisar",
+     "Sasaran Pembaca"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563139",
+    "frTitle": "BAGIAN 1: NAVIGASI OpenELIS GLOBAL",
+    "tr": "1810563139",
+    "trTitle": "BAGIAN 1: NAVIGASI OpenELIS GLOBAL",
+    "notInUi": [
+     "Cara masuk (login) ke OpenELIS",
+     "Cara mengakses menu OpenELIS",
+     "Cara mengubah bahasa di OpenELIS",
+     "Pemberitahuan",
+     "Pendahuluan"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563117",
+    "frTitle": "Memasukkan pemesanan lingkungan",
+    "tr": "1810563117",
+    "trTitle": "Memasukkan pemesanan lingkungan",
+    "notInUi": [
+     "Add Environmental Order",
+     "Memasukkan hasil & membaca evaluasi kepatuhan",
+     "Membuat sertifikat kepatuhan",
+     "Memvalidasi & merilis hasil",
+     "Save & Next"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563095",
+    "frTitle": "CARA MEMPOSTING KOMPILASI",
+    "tr": "1810563095",
+    "trTitle": "CARA MEMPOSTING KOMPILASI",
+    "notInUi": [
+     "Apply Status",
+     "Compilation.",
+     "Flag Selected"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563073",
+    "frTitle": "Entri hasil (layar versi lama, sebelum 3.3.0)",
+    "tr": "1810563073",
+    "trTitle": "Entri hasil (layar versi lama, sebelum 3.3.0)",
+    "notInUi": [
+     "Halaman ini menjelaskan layar Entri Hasil versi lama",
+     "Halaman versi lama.",
+     "Select Test Unit",
+     "false",
+     "true"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810432031",
+    "frTitle": "Mengimpor katalog pemeriksaan dari CSV",
+    "tr": "1810432031",
+    "trTitle": "Mengimpor katalog pemeriksaan dari CSV",
+    "notInUi": [
+     "Area dibaca dari awal nama file.",
+     "Entri kamus dan pilihan hasil tidak dapat diunggah di sini.",
+     "Impor tidak pernah menghapus apa pun.",
+     "Lakukan pratinjau sebelum Terapkan.",
+     "Menerapkan file yang sama lagi aman.",
+     "Nama panel pemeriksaan dibatasi 20 karakter",
+     "Namai file sesuai areanya.",
+     "Simpan sebagai UTF-8 tanpa byte order mark.",
+     "doc-verified",
+     "tanpa",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810432009",
+    "frTitle": "BAGIAN 6: ENTRI PEMESANAN BATCH",
+    "tr": "1810432009",
+    "trTitle": "BAGIAN 6: ENTRI PEMESANAN BATCH",
+    "notInUi": [
+     "Age",
+     "Barcode Method",
+     "Cara mencetak label kode batang",
+     "Current Accession Number",
+     "Current Time",
+     "Facility ID",
+     "Form",
+     "Pre-Print Label",
+     "Previous Accession Numbers",
+     "Reception Time",
+     "Routine Testing",
+     "Sample Specific Fields",
+     "Save & Print",
+     "Search",
+     "Sex (Gender)",
+     "Tanggal Saat Ini, Current Time, Tanggal Diterima"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810399263",
+    "frTitle": "Tanda tangan elektronik",
+    "tr": "1810399263",
+    "trTitle": "Tanda tangan elektronik",
+    "notInUi": [
+     "(To)",
+     "3.3.0-SNAPSHOT",
+     "Accepted by technician",
+     "Certify & Continue",
+     "Halaman ini menjelaskan OpenELIS 3.3.0.",
+     "QMS & Improvement",
+     "Signature Meaning",
+     "Signing as",
+     "electronicSignatureEnabled",
+     "esigSessionTimeoutMinutes"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810399241",
+    "frTitle": "Melaporkan kejadian tidak sesuai",
+    "tr": "1810399241",
+    "trTitle": "Melaporkan kejadian tidak sesuai",
+    "notInUi": [
+     "01 Reporter & Event Context",
+     "03 Rincian",
+     "04 Lampiran",
+     "05 Link to Samples / Results",
+     "Diverifikasi oleh",
+     "Link to Samples / Results",
+     "QMS & Improvement",
+     "Reporter & Event Context",
+     "Versi OpenELIS"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366512",
+    "frTitle": "BAGIAN 8: PATOLOGI",
+    "tr": "1810366512",
+    "trTitle": "BAGIAN 8: PATOLOGI",
+    "notInUi": [
+     "(x)",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review, Additional Pathology Request",
+     "Cara membuat kasus patologi.",
+     "Cara mengunggah atau membuat laporan patologi.",
+     "Cara meninjau dan menyimpulkan pemeriksaan patologi.",
+     "Cara merujuk spesimen patologi ke imunokimia.",
+     "Cara petugas laboratorium memproses spesimen patologi.",
+     "Cases in progress",
+     "Casey",
+     "Gross Exam",
+     "ImmunoHistoChemistry",
+     "Microscopy Exam",
+     "Ready for Pathology",
+     "Ready for pathologists",
+     "Refer to",
+     "Roger  Rabbit",
+     "Roger Rabbit",
+     "Select Pathologist",
+     "Technique Used",
+     "grossing",
+     "processing",
+     "slicing for slides"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366490",
+    "frTitle": "Mencetak rencana kerja",
+    "tr": "1810366490",
+    "trTitle": "Mencetak rencana kerja",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Date of reception",
+     "Name of test",
+     "OpenELIS 3.3.0.",
+     "Sedang dalam pengerjaan.",
+     "Work plan:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366468",
+    "frTitle": "CARA MELAKUKAN PASCA-ANALISIS",
+    "tr": "1810366468",
+    "trTitle": "CARA MELAKUKAN PASCA-ANALISIS",
+    "notInUi": [
+     "Assign to Storage",
+     "Auto-Populate",
+     "In-Progress",
+     "Post Analysis",
+     "Retention Period",
+     "Storage Condition"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810333702",
+    "frTitle": "CARA MENGARSIPKAN SAMPEL",
+    "tr": "1810333702",
+    "trTitle": "CARA MENGARSIPKAN SAMPEL",
+    "notInUi": [
+     "Verify Traceability"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268260",
+    "frTitle": "Ekspor Data Kustom dan Antrian Laporan Saya",
+    "tr": "1810268260",
+    "trTitle": "Ekspor Data Kustom dan Antrian Laporan Saya",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Collection date",
+     "Date basis",
+     "Entered date",
+     "Next: Review & Submit",
+     "Non-conformance by location",
+     "OpenELIS 3.3.0.",
+     "Received date",
+     "Referrals by location",
+     "Review & Submit",
+     "Routine sample export",
+     "Sample & Testing",
+     "Sample rejections",
+     "Your CSV columns",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268238",
+    "frTitle": "Referensi Konfigurasi Umum",
+    "tr": "1810268238",
+    "trTitle": "Referensi Konfigurasi Umum",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "3.4.0-SNAPSHOT",
+     "A failed QC blocks validation",
+     "A technical rejection is ready to validate",
+     "Access and privacy",
+     "Add lab unit override",
+     "Alert when a result is outside the valid range",
+     "All results",
+     "Allow bulk signing and release of clear results",
+     "Allow result rejection (recorded as an NCE)",
+     "Autofill the technician name with the signed-in user",
+     "Baru di 3.3.0.",
+     "Block validating your own results",
+     "Critical result message",
+     "Default breakpoint authority (microbiology)",
+     "Default breakpoint version (microbiology)",
+     "Follows",
+     "Ini tidak berkaitan dengan validasi hasil.",
+     "Kosong pada instans referensi:",
+     "Lab-wide default",
+     "Level 1 role",
+     "Level 2 role",
+     "Mengubah antarmuka",
+     "Mengubah antarmuka.",
+     "Microbiology reference",
+     "Modification, rejection and retest",
+     "No review",
+     "Number of reviews",
+     "Only results that need review",
+     "Override",
+     "Override for",
+     "Pathology stage: Coverslipping & QC",
+     "Pathology stage: Decalcification",
+     "Pathology stage: Embedding",
+     "Pathology stage: Microtomy",
+     "Pathology stage: Processing",
+     "Pathology stage: Staining",
+     "Pathology stage: Under Pathologist Review",
+     "Pathology: barcode separator",
+     "Pathology: block designation pattern",
+     "Pathology: part designation",
+     "Pathology: scan verification of slide labels",
+     "Pathology: slide designation pattern",
+     "Release and display",
+     "Require a note when a result is modified",
+     "Require a note when sending a result for retest",
+     "Require a separate role to modify results",
+     "Require the technician name on results",
+     "Restrict free-text method entry",
+     "Result & Validation Configuration",
+     "Results that need review",
+     "Results the clearance rule clears",
+     "Reviews",
+     "Save override",
+     "Save policy",
+     "Sedang dalam pengerjaan.",
+     "Show an autofill box for the technician name",
+     "Show the validation-failure icon on the Results page",
+     "Siapa yang melakukan",
+     "Use the validation policy",
+     "Validation policy",
+     "Which results",
+     "Which results need review",
+     "validate all results"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268194",
+    "frTitle": "BAGIAN 7 B: MANAJEMEN ALAT ANALISIS",
+    "tr": "1810268194",
+    "trTitle": "BAGIAN 7 B: MANAJEMEN ALAT ANALISIS",
+    "notInUi": [
+     "ASTM Ref",
+     "Analyzer Information",
+     "Analyzer Unit",
+     "Archive Directory",
+     "Column Mappings",
+     "Configure File Import",
+     "Connection Logs",
+     "Conversion Factor",
+     "Delimiter",
+     "Error Directory",
+     "Field Name",
+     "File Format",
+     "File Pattern",
+     "Has Header Row",
+     "Import Directory",
+     "KPI halaman:",
+     "Konfigurasi khusus kolom Titik Leleh",
+     "Modal konfirmasi aktivasi",
+     "OpenELIS Unit",
+     "Perilaku jenis kolom Kustom",
+     "Pilihan filter pemetaan kolom",
+     "Plugin Missing",
+     "Port Number",
+     "Preview Mapping",
+     "Reject If Mismatch",
+     "Sample ASTM Message",
+     "Show detailed parsing steps",
+     "Subformulir pemetaan QC",
+     "Test Field Mappings",
+     "Test Units",
+     "Validate all mappings",
+     "dipastikan dan dikoreksi",
+     "pesan baru yang masuk"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268172",
+    "frTitle": "CARA MEMASUKKAN HASIL SECARA MANUAL",
+    "tr": "1810268172",
+    "trTitle": "CARA MEMASUKKAN HASIL SECARA MANUAL",
+    "notInUi": [
+     "Add Results Manually",
+     "Save Results"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810235425",
+    "frTitle": "Admin: Mengelola penyelenggara",
+    "tr": "1810235425",
+    "trTitle": "Admin: Mengelola penyelenggara",
+    "notInUi": [
+     "Primary phone",
+     "Search Provider Name",
+     "dinonaktifkan, bukan dihapus"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810235403",
+    "frTitle": "Admin: Mengonfigurasi pelaporan hasil ke sistem eksternal",
+    "tr": "1810235403",
+    "trTitle": "Admin: Mengonfigurasi pelaporan hasil ke sistem eksternal",
+    "notInUi": [
+     "Disabled",
+     "Malaria Case Report",
+     "Malaria Surveillance",
+     "Queue Size",
+     "URL"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202694",
+    "frTitle": "BAGIAN 9: IMUNOKIMIA",
+    "tr": "1810202694",
+    "trTitle": "BAGIAN 9: IMUNOKIMIA",
+    "notInUi": [
+     "(x)",
+     "- Report",
+     "AMACR(p 504 s)",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review, Additional Pathology Request",
+     "Breast Cancer Hormone Receptor Status Report",
+     "Cara membuka dan memproses pemeriksaan imunohistokimia.",
+     "Cara mengunggah atau membuat laporan imunohistokimia.",
+     "Cases in progress",
+     "Completed",
+     "Cray Cray",
+     "Current Results",
+     "Hide Report Parameters",
+     "John Doe",
+     "Nature of Specimen",
+     "Previous Surgery / Treatment",
+     "Procedure performed",
+     "Provisional Clinical Diagnosis",
+     "Ready for Pathology",
+     "Reason for referral",
+     "Sample info",
+     "Sampling performed for analysis",
+     "Save successful",
+     "Show Report Parameter",
+     "Show/Hide Report Parameters",
+     "Site Specimen",
+     "Site name",
+     "Submit",
+     "Test Date Analyzer Result",
+     "anti-CD 3",
+     "payment status",
+     "processing",
+     "ready for release",
+     "requester",
+     "select status",
+     "x)"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202672",
+    "frTitle": "Admin: Mengelola organisasi",
+    "tr": "1810202672",
+    "trTitle": "Admin: Mengelola organisasi",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Locations & Organizations",
+     "OpenELIS 3.3.0.",
+     "Pekerjaan dalam proses.",
+     "Referral laboratory · ISO 15189 6.8",
+     "Save 1 new ward / dept",
+     "referralLab"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202628",
+    "frTitle": "Tiga domain pemesanan",
+    "tr": "1810202628",
+    "trTitle": "Tiga domain pemesanan",
+    "notInUi": [
+     "Bilah langkah dan kartu pemesanan.",
+     "Collection Context",
+     "Dari halaman terverifikasi:",
+     "Diamati, tidak diuji:",
+     "Diperbarui 2026-11-17:",
+     "Ditulis ulang",
+     "Kontrak drift:",
+     "Label & Store",
+     "Sedang dikerjakan.",
+     "Tests & Panels",
+     "Tidak diperiksa ulang:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810169952",
+    "frTitle": "Menjalankan rencana kerja batch",
+    "tr": "1810169952",
+    "trTitle": "Menjalankan rencana kerja batch",
+    "notInUi": [
+     "Batch name (optional)",
+     "Batches",
+     "Bench (no analyzer)",
+     "Create batch",
+     "Generate workplan",
+     "Go back",
+     "Last QC",
+     "Last QC run",
+     "Needs setup",
+     "Next QC due",
+     "No control lot",
+     "Order date",
+     "Order date from",
+     "Order date to",
+     "Performed by",
+     "Print workplan",
+     "Proceed and create NCE",
+     "QC history",
+     "QC not current for batch",
+     "QC overdue",
+     "QC status",
+     "Reagent and QC",
+     "Reagent lot",
+     "Reason for releasing without passing QC",
+     "Run QC",
+     "Save reagent and lot",
+     "Tests in this batch"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810169930",
+    "frTitle": "Mengonfigurasi jenis sampel dan komponen hasil suatu pemeriksaan",
+    "tr": "1810169930",
+    "trTitle": "Mengonfigurasi jenis sampel dan komponen hasil suatu pemeriksaan",
+    "notInUi": [
+     "Admin Management",
+     "Sample & Results",
+     "Significant digits",
+     "Test Catalogue Editor",
+     "Test Catalogue Management"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810169908",
+    "frTitle": "Admin: Data referensi surveilans vektor",
+    "tr": "1810169908",
+    "trTitle": "Admin: Data referensi surveilans vektor",
+    "notInUi": [
+     "Locations & Organizations"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810169886",
+    "frTitle": "CARA MERUTEKAN SAMPEL KE PENYIMPANAN",
+    "tr": "1810169886",
+    "trTitle": "CARA MERUTEKAN SAMPEL KE PENYIMPANAN",
+    "notInUi": [
+     "Route Samples",
+     "Route to Storage"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810169864",
+    "frTitle": "CARA MENYIAPKAN SAMPEL YANG DIRUTEKAN UNTUK ANALISIS",
+    "tr": "1810169864",
+    "trTitle": "CARA MENYIAPKAN SAMPEL YANG DIRUTEKAN UNTUK ANALISIS",
+    "notInUi": [
+     "Mark Prepared"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810137111",
+    "frTitle": "Daftar periksa penerimaan sampel",
+    "tr": "1810137111",
+    "trTitle": "Daftar periksa penerimaan sampel",
+    "notInUi": [
+     "Checklist enforcement",
+     "Label & Store",
+     "Mandatory",
+     "Mulai dari seluruh laboratorium, lalu sesuaikan:",
+     "Order",
+     "Pass / Fail / N/A",
+     "administrator mengonfigurasi",
+     "bukan",
+     "dapat dikonfigurasi per domain",
+     "item seluruh laboratorium yang diwarisi",
+     "kriteria penerimaan",
+     "menjawabnya pada langkah Tinjauan QA",
+     "nonaktif sampai setiap item dijawab",
+     "per domain",
+     "per domain, bukan per instalasi lab",
+     "syarat untuk menerima sampel"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810104399",
+    "frTitle": "MENGAKSES MODUL ADMINISTRASI OpenELIS GLOBAL",
+    "tr": "1810104399",
+    "trTitle": "MENGAKSES MODUL ADMINISTRASI OpenELIS GLOBAL",
+    "notInUi": [
+     "Cara mengakses menu OpenELIS",
+     "Cara mengakses modul administrator OpenELIS"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810104377",
+    "frTitle": "BAGIAN 4: MEMASUKKAN PEMESANAN LABORATORIUM",
+    "tr": "1810104377",
+    "trTitle": "BAGIAN 4: MEMASUKKAN PEMESANAN LABORATORIUM",
+    "notInUi": [
+     "Cara membuat pemesanan pemeriksaan refleks.",
+     "Cara mengubah atau memperbarui pemesanan laboratorium",
+     "Choose Available test",
+     "Formulir Pemesanan Pemeriksaan",
+     "Histopathology",
+     "Histopathology Examination",
+     "Patient Infor",
+     "Refer test to a reference",
+     "Tab Cari Pasien",
+     "Tissue Antemortem",
+     "patho",
+     "select sample type"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810104355",
+    "frTitle": "Menyelesaikan pengecekan sampel untuk pemesanan lingkungan atau vektor",
+    "tr": "1810104355",
+    "trTitle": "Menyelesaikan pengecekan sampel untuk pemesanan lingkungan atau vektor",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Acceptable transit time / condition",
+     "Add Environmental Order",
+     "Cold chain maintained",
+     "Container intact / undamaged",
+     "Label legible and matches request",
+     "OpenELIS 3.3.0.",
+     "Required paperwork present and complete",
+     "Sample volume adequate",
+     "doc-verified",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810071596",
+    "frTitle": "Memvalidasi & merilis hasil",
+    "tr": "1810071596",
+    "trTitle": "Memvalidasi & merilis hasil",
+    "notInUi": [
+     "Validate & Release",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810071574",
+    "frTitle": "Persyaratan teknis server dan komputer kerja untuk penerapan",
+    "tr": "1810071574",
+    "trTitle": "Persyaratan teknis server dan komputer kerja untuk penerapan",
+    "notInUi": [
+     "Dikelola oleh:",
+     "Terakhir ditinjau:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810038834",
+    "frTitle": "Admin: Mengimpor dan mengekspor lokasi",
+    "tr": "1810038834",
+    "trTitle": "Admin: Mengimpor dan mengekspor lokasi",
+    "notInUi": [
+     "1. Files",
+     "2. Import mode",
+     "3.3.0-SNAPSHOT",
+     "Add & update",
+     "Download template · Facilities, wards & sites",
+     "Download template · Geographic areas",
+     "Download template · Geographic levels",
+     "Klik",
+     "OpenELIS 3.3.0.",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810038812",
+    "frTitle": "Menyusun katalog pemeriksaan dalam file CSV",
+    "tr": "1810038812",
+    "trTitle": "Menyusun katalog pemeriksaan dalam file CSV",
+    "notInUi": [
+     "Baris hilang tanpa pemberitahuan setelah dimulai ulang.",
+     "Contoh baris:",
+     "Contoh baris: tiga bentuk yang umum:",
+     "Daftar pilihan kamus kosong padahal CSV kamus memiliki entri.",
+     "Kode LOINC yang \"dicari\" oleh LLM ternyata palsu.",
+     "Langkah 1: pastikan instalasi lab sudah ada.",
+     "Langkah 2: pastikan jenis sampel sudah ada.",
+     "Langkah 3: pastikan kategori hasil sudah ada.",
+     "Langkah 4: tambahkan pemeriksaan di",
+     "Langkah 5: ikat bentuk hasil di",
+     "Langkah 6: mulai ulang container webapp.",
+     "Menambahkan baris",
+     "Mengganti nama kunci alami suatu baris",
+     "Menghapus baris",
+     "Menyunting baris",
+     "Pemeriksaan muncul tetapi tidak memiliki kolom hasil.",
+     "Perubahan tidak terbaca setelah dimulai ulang.",
+     "Referensi tipe hasil:",
+     "Sel lokalisasi menampilkan nama internal, bukan terjemahan.",
+     "Siapa yang melakukan",
+     "bentuk hasilnya",
+     "doc-verified",
+     "dua instalasi lab",
+     "dua jenis sampel",
+     "dua kategori kamus",
+     "empat pemeriksaan",
+     "hanya",
+     "satu pemeriksaan OpenELIS per jenis sampel",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810038790",
+    "frTitle": "Evaluasi kepatuhan",
+    "tr": "1810038790",
+    "trTitle": "Evaluasi kepatuhan",
+    "notInUi": [
+     "Laporan Hasil",
+     "PASS / FAIL",
+     "Sertifikat Hasil Uji",
+     "Status: Per Regulation",
+     "hanya untuk nilai numerik",
+     "setelah Anda menyimpan dan memuat ulang"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973332",
+    "frTitle": "Bagian hanya-baca & tautan silang",
+    "tr": "1809973332",
+    "trTitle": "Bagian hanya-baca & tautan silang",
+    "notInUi": [
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973310",
+    "frTitle": "Admin: Mengelola entri kamus",
+    "tr": "1809973310",
+    "trTitle": "Admin: Mengelola entri kamus",
+    "notInUi": [
+     "dinonaktifkan, bukan dihapus"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973288",
+    "frTitle": "CARA MERUTEKAN SAMPEL SECARA EKSTERNAL",
+    "tr": "1809973288",
+    "trTitle": "CARA MERUTEKAN SAMPEL SECARA EKSTERNAL",
+    "notInUi": [
+     "External Lab.",
+     "Route to External Lab"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907758",
+    "frTitle": "Admin: Menentukan aturan pemeriksaan refleks",
+    "tr": "1809907758",
+    "trTitle": "Admin: Menentukan aturan pemeriksaan refleks",
+    "notInUi": [
+     "Reflex Tests Management"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907736",
+    "frTitle": "CARA MERUTEKAN SAMPEL SECARA INTERNAL",
+    "tr": "1809907736",
+    "trTitle": "CARA MERUTEKAN SAMPEL SECARA INTERNAL",
+    "notInUi": [
+     "Add 24- Well +",
+     "Route Samples",
+     "Route to Internal Analysis"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809875014",
+    "frTitle": "Memasukkan hasil dan membaca evaluasi kepatuhan",
+    "tr": "1809875014",
+    "trTitle": "Memasukkan hasil dan membaca evaluasi kepatuhan",
+    "notInUi": [
+     "Status - Per Regulation",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809809517",
+    "frTitle": "Pemantauan OpenELIS",
+    "tr": "1809809517",
+    "trTitle": "Pemantauan OpenELIS",
+    "notInUi": [
+     "Apa itu grafana",
+     "Apa itu node exporter",
+     "Apa itu prometheus",
+     "Bagian Satu",
+     "Ikhtisar",
+     "Langkah 1: Instal Node Exporter",
+     "Langkah 2: Konfigurasikan Prometheus",
+     "Langkah 3: Dasbor",
+     "Memantau Sumber Daya Health Information Exchange"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809809495",
+    "frTitle": "Membuat sertifikat kepatuhan atau laporan hasil",
+    "tr": "1809809495",
+    "trTitle": "Membuat sertifikat kepatuhan atau laporan hasil",
+    "notInUi": [
+     "LAPORAN HASIL: CERTIFICATE OF TEST RESULTS",
+     "LAPORAN HASIL: TEST RESULTS REPORT",
+     "Results report (no standard)",
+     "Sedang dalam pengerjaan."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809743907",
+    "frTitle": "Mencari & memfilter pemeriksaan di katalog",
+    "tr": "1809743907",
+    "trTitle": "Mencari & memfilter pemeriksaan di katalog",
+    "notInUi": [
+     "Selanjutnya:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809711196",
+    "frTitle": "Menggabungkan data pasien",
+    "tr": "1809711196",
+    "trTitle": "Menggabungkan data pasien",
+    "notInUi": [
+     "doc-verified",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809711174",
+    "frTitle": "Mencatat indeks survei lapangan vektor",
+    "tr": "1809711174",
+    "trTitle": "Mencatat indeks survei lapangan vektor",
+    "notInUi": [
+     "ABJ",
+     "Add Vector Order",
+     "BI",
+     "CI",
+     "Enter Order",
+     "HI",
+     "PPI",
+     "Program = \"Vector Field Survey\"",
+     "Survei Kepompong - Mode D",
+     "Survei Larva - Mode C"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809711130",
+    "frTitle": "Penggabungan sampel (pooling) & dekonvolusi",
+    "tr": "1809711130",
+    "trTitle": "Penggabungan sampel (pooling) & dekonvolusi",
+    "notInUi": [
+     "sub-pool"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678367",
+    "frTitle": "BAGIAN 10: SITOLOGI",
+    "tr": "1809678367",
+    "trTitle": "BAGIAN 10: SITOLOGI",
+    "notInUi": [
+     "(x)",
+     "AMACR(p 504 s)",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review, Additional Pathology Request",
+     "Cara membuat pemesanan pemeriksaan sitologi.",
+     "Cara mengakses modul sitologi dan memproses pemeriksaan.",
+     "Cara mengunggah atau membuat laporan sitologi.",
+     "Cases in progress",
+     "Casey",
+     "Casey Test",
+     "Completed",
+     "Epithelial Cell Abnormality",
+     "Ready for Pathology",
+     "Ready for Release",
+     "Sampling performed for analysis",
+     "Save successful",
+     "Site name",
+     "Submit",
+     "Test Casey",
+     "Tissue Antemortem",
+     "Un Satisfactory for evaluation",
+     "anti-CD 3",
+     "cytology",
+     "lesi intraepitel atau keganasan",
+     "nature of specimen",
+     "payment status",
+     "preparing slides",
+     "previous surgery/treatment",
+     "procedure performed",
+     "provisional clinical diagnosis",
+     "requester",
+     "satisfactory for evaluation",
+     "select sample type",
+     "select status",
+     "site of specimen",
+     "start",
+     "x)"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678345",
+    "frTitle": "CARA MEMBUAT BUKU CATATAN LABORATORIUM",
+    "tr": "1809678345",
+    "trTitle": "CARA MEMBUAT BUKU CATATAN LABORATORIUM",
+    "notInUi": [
+     "+Tambah Laman",
+     "Draft.",
+     "Location/Organization",
+     "Menu",
+     "Objectives",
+     "allowed Roles"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809612852",
+    "frTitle": "Memetakan pemeriksaan ke kode terminologi",
+    "tr": "1809612852",
+    "trTitle": "Memetakan pemeriksaan ke kode terminologi",
+    "notInUi": [
+     "Jenis hubungan",
+     "Test Catalog"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809612830",
+    "frTitle": "Admin: Mengonfigurasi standar kepatuhan & masa simpan",
+    "tr": "1809612830",
+    "trTitle": "Admin: Mengonfigurasi standar kepatuhan & masa simpan",
+    "notInUi": [
+     "Effective Date melalui kalender",
+     "Modify tests"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809580068",
+    "frTitle": "BAGIAN 12: BANTUAN",
+    "tr": "1809580068",
+    "trTitle": "BAGIAN 12: BANTUAN",
+    "notInUi": [
+     "Cara mengakses dokumentasi proses.",
+     "Cara mengakses panduan pengguna"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809481792",
+    "frTitle": "Memperbarui versi OpenELIS 3.x dan 2.x",
+    "tr": "1809481792",
+    "trTitle": "Memperbarui versi OpenELIS 3.x dan 2.x",
+    "notInUi": [
+     "Halaman versi lama."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809481770",
+    "frTitle": "Mengelola preset label",
+    "tr": "1809481770",
+    "trTitle": "Mengelola preset label",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "CODE_128",
+     "DATAMATRIX",
+     "Print Scope & Quantities",
+     "QR",
+     "Specimen Label",
+     "Terkait:",
+     "doc-verified",
+     "per preset",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809481748",
+    "frTitle": "Admin: Mengonfigurasi informasi situs",
+    "tr": "1809481748",
+    "trTitle": "Admin: Mengonfigurasi informasi situs",
+    "notInUi": [
+     "Configurations.",
+     "TrainingInstallation"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809448994",
+    "frTitle": "Admin: Mendefinisikan pemeriksaan nilai terkalkulasi",
+    "tr": "1809448994",
+    "trTitle": "Admin: Mendefinisikan pemeriksaan nilai terkalkulasi",
+    "notInUi": [
+     "Active: false",
+     "Close Bracket",
+     "Minus",
+     "Multiplied By",
+     "Open Bracket",
+     "Search Numeric Test"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809416236",
+    "frTitle": "Menginstal OpenELIS Global",
+    "tr": "1809416236",
+    "trTitle": "Menginstal OpenELIS Global",
+    "notInUi": [
+     "2 inti CPU, memori 8 GB dan disk 40 GB",
+     "Analysers",
+     "Assets",
+     "Belum termasuk dalam pencadangan ini: Analyzer Bridge.",
+     "Cara kerjanya.",
+     "Could not get lock",
+     "Diperbarui 26 Oktober 2026",
+     "Diperbarui 29 Oktober 2026",
+     "Diperbarui 9 November 2026",
+     "Docker melewati firewall Ubuntu (ufw)",
+     "Instalasi offline",
+     "Instalasi offline (paket 3.3.0)",
+     "Instalasi online",
+     "Instalasi online mengikuti versi pengembangan.",
+     "Instalasi online:",
+     "Instalasi online: cadangkan juga kuncinya",
+     "Instalasi online: file pengaturan dan kata sandi",
+     "Install OpenSSH server",
+     "Jangan pernah mengubahnya setelah start pertama",
+     "Let's Encrypt",
+     "Memperbarui versi instalasi online",
+     "Menjauhkan port internal dari jaringan",
+     "Rilis terbaru",
+     "Segera ganti kata sandi admin",
+     "Sertifikat",
+     "Simpan file kunci bersama file basis data.",
+     "Simpan kedua file bersama-sama.",
+     "Stack lengkap",
+     "Stack ringan",
+     "Terakhir diuji 9 Oktober 2026",
+     "Ubuntu Server, rilis LTS terbaru",
+     "Yang Anda perlukan:",
+     "Zona waktu",
+     "bukan",
+     "logout dan login kembali",
+     "pengembangan",
+     "sebelum",
+     "sebelum Anda memulai OpenELIS untuk pertama kali",
+     "sertifikat Anda sendiri",
+     "sertifikat self-signed",
+     "stack lengkap",
+     "stack ringan",
+     "x86 64-bit (amd64)"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809416214",
+    "frTitle": "CARA MEMPROSES SAMPEL",
+    "tr": "1809416214",
+    "trTitle": "CARA MEMPROSES SAMPEL",
+    "notInUi": [
+     "Apply to Selected",
+     "Centrifuging.",
+     "In Progress.",
+     "Initial Processing",
+     "Initial Processing.",
+     "Mark Selected as Processed",
+     "completed"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809383523",
+    "frTitle": "Pemecahan masalah",
+    "tr": "1809383523",
+    "trTitle": "Pemecahan masalah",
+    "notInUi": [
+     "Dikelola oleh:",
+     "External connections",
+     "Terakhir ditinjau:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809383501",
+    "frTitle": "Memasukkan pemesanan vektor",
+    "tr": "1809383501",
+    "trTitle": "Memasukkan pemesanan vektor",
+    "notInUi": [
+     "Add Vector Order",
+     "Animal / Organism 1",
+     "Mengidentifikasi spesies vektor & mendekonvolusi pool",
+     "Save & Next"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809383457",
+    "frTitle": "CARA MENCATAT ASAI",
+    "tr": "1809383457",
+    "trTitle": "CARA MENCATAT ASAI",
+    "notInUi": [
+     "Additional Assays",
+     "Additional Assays.",
+     "Mark Complete",
+     "Record Assay Data"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809317943",
+    "frTitle": "Menetapkan rentang rujukan & nilai kritis",
+    "tr": "1809317943",
+    "trTitle": "Menetapkan rentang rujukan & nilai kritis",
+    "notInUi": [
+     "Selanjutnya:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809317921",
+    "frTitle": "Admin: Mengonfigurasi logging",
+    "tr": "1809317921",
+    "trTitle": "Admin: Mengonfigurasi logging",
+    "notInUi": [
+     "tidak bertahan setelah server dimulai ulang"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809285173",
+    "frTitle": "Praktik terbaik implementasi",
+    "tr": "1809285173",
+    "trTitle": "Praktik terbaik implementasi",
+    "notInUi": [
+     "Apa yang dimaksud dengan \"implementasi\"?",
+     "Dikelola oleh:",
+     "Dukungan teknis",
+     "Keterlibatan pimpinan",
+     "Pelatihan dan pendampingan",
+     "Penerapan",
+     "Terakhir ditinjau:"
+    ],
+    "newSinceBaseline": []
+   },
    {
     "fr": "1733984260",
     "frTitle": "Menyelesaikan pengecekan sampel untuk pemesanan klinis",
@@ -969,6 +3940,7 @@
     "trTitle": "Menjalankan laporan",
     "notInUi": [
      "By Site",
+     "Laporan WHONET",
      "by Order Number / Lab Number"
     ],
     "newSinceBaseline": []
@@ -1270,5 +4242,10 @@
    }
   ]
  },
- "actions": {}
+ "actions": {
+  "retranslate changed sections": 8,
+  "wait for English": 1,
+  "bump version only": 2,
+  "copy figures": 1
+ }
 }

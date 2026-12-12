@@ -1,14 +1,51 @@
 {
- "generatedAt": "2026-11-28T09:44:57Z",
+ "generatedAt": "2026-12-12T09:55:58Z",
  "lang": "fr",
  "pairs": 128,
- "current": 126,
- "stale": 2,
+ "current": 113,
+ "stale": 15,
  "orphan": 0,
  "unknown": 0,
- "missing": 0,
+ "missing": 2,
  "duplicates": 0,
  "staleRows": [
+  {
+   "en": "1707704440",
+   "enTitle": "Custom Data Export and My Report Queue",
+   "enVersion": 9,
+   "tr": "1792376865",
+   "trTitle": "Export de données personnalisé et Ma file de rapports",
+   "fr": "1792376865",
+   "frTitle": "Export de données personnalisé et Ma file de rapports",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-11-18",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-01",
+     "msg": "Ready-made reports, 3.4.0"
+    }
+   ],
+   "contract": "custom-data-export",
+   "jiraEpic": "",
+   "featureDoc": "OGC-479, OGC-481, OGC-483",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Ready-made reports (3.4.0)"
+    ],
+    "addedOrChanged": 6,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
   {
    "en": "1440907275",
    "enTitle": "Merge Patient Records",
@@ -40,6 +77,116 @@
     ],
     "addedOrChanged": 3,
     "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1661763585",
+   "enTitle": "Triage and release results",
+   "enVersion": 30,
+   "tr": "1703641250",
+   "trTitle": "Trier et libérer les résultats",
+   "fr": "1703641250",
+   "frTitle": "Trier et libérer les résultats",
+   "sourceVersion": 26,
+   "method": "claude",
+   "translatedAt": "2026-11-17",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
+   "contract": "validation-v4",
+   "jiraEpic": "OGC-817",
+   "featureDoc": "OGC-1229",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1439006727",
+   "enTitle": "Admin: Define programs and their questionnaires",
+   "enVersion": 10,
+   "tr": "1702232154",
+   "trTitle": "Admin : Définir les programmes et leurs questionnaires",
+   "fr": "1702232154",
+   "frTitle": "Admin : Définir les programmes et leurs questionnaires",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
+   "contract": "programs-v2",
+   "jiraEpic": "OGC-781",
+   "featureDoc": "OGC-1236",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
     "figuresChanged": false
    },
    "action": "retranslate changed sections"
@@ -81,10 +228,434 @@
     "figuresChanged": false
    },
    "action": "retranslate changed sections"
+  },
+  {
+   "en": "52560162",
+   "enTitle": "OpenELIS Global",
+   "enVersion": 34,
+   "tr": "1701970059",
+   "trTitle": "Accueil OpenELIS Global (français)",
+   "fr": "1701970059",
+   "frTitle": "Accueil OpenELIS Global (français)",
+   "sourceVersion": 32,
+   "method": "claude",
+   "translatedAt": "2026-11-18",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Other languages line: link to the Spanish home"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Other languages line: links to the French and Indonesian homes"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)"
+    ],
+    "addedOrChanged": 1,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1438842886",
+   "enTitle": "Admin: Define calculated value tests",
+   "enVersion": 10,
+   "tr": "1700266072",
+   "trTitle": "Admin : Définir des analyses calculées",
+   "fr": "1700266072",
+   "frTitle": "Admin : Définir des analyses calculées",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-11-18",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
+   "contract": "calculated-value-tests",
+   "jiraEpic": "OGC-1587",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "283967514",
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
+   "tr": "1643642895",
+   "trTitle": "PARTIE 12 : AIDE",
+   "fr": "1643642895",
+   "frTitle": "PARTIE 12 : AIDE",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
+  },
+  {
+   "en": "261259270",
+   "enTitle": "Quick Links",
+   "enVersion": 4,
+   "tr": "1643511890",
+   "trTitle": "PARTIE 3 : LIENS RAPIDES",
+   "fr": "1643511890",
+   "frTitle": "PARTIE 3 : LIENS RAPIDES",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "284688410",
+   "enTitle": "Logging  Out of OpenELIS",
+   "enVersion": 5,
+   "tr": "1643348000",
+   "trTitle": "PARTIE 13 : SE DÉCONNECTER D'OPENELIS",
+   "fr": "1643348000",
+   "frTitle": "PARTIE 13 : SE DÉCONNECTER D'OPENELIS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "260931593",
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
+   "tr": "1643053071",
+   "trTitle": "PARTIE 1 : NAVIGUER DANS OpenELIS GLOBAL",
+   "fr": "1643053071",
+   "frTitle": "PARTIE 1 : NAVIGUER DANS OpenELIS GLOBAL",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1427898372",
+   "enTitle": "Enter an environmental order",
+   "enVersion": 14,
+   "tr": "1642299440",
+   "trTitle": "Saisir une demande environnementale",
+   "fr": "1642299440",
+   "frTitle": "Saisir une demande environnementale",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
+   "contract": "environmental-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
+  },
+  {
+   "en": "261521410",
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
+   "tr": "1642135634",
+   "trTitle": "PARTIE 2 : DÉPANNAGE RAPIDE",
+   "fr": "1642135634",
+   "frTitle": "PARTIE 2 : DÉPANNAGE RAPIDE",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "261423127",
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
+   "tr": "1641873425",
+   "trTitle": "PARTIE 4 : SAISIE DES DEMANDES D'ANALYSE",
+   "fr": "1641873425",
+   "frTitle": "PARTIE 4 : SAISIE DES DEMANDES D'ANALYSE",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-10-09",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1326972929",
+   "enTitle": "📖 User Manual",
+   "enVersion": 37,
+   "tr": "1641447437",
+   "trTitle": "📖 Manuel de l'utilisateur",
+   "fr": "1641447437",
+   "frTitle": "📖 Manuel de l'utilisateur",
+   "sourceVersion": 32,
+   "method": "claude",
+   "translatedAt": "2026-11-27",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
+    {
+     "v": 35,
+     "when": "2026-12-02",
+     "msg": "Microbiology section and two admin rows (Microbiology v3 pages, in review)"
+    },
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Spanish manual section (En español) after the Indonesian section"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Indonesian manual section (Dalam Bahasa Indonesia) after the French section"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Dalam Bahasa Indonesia",
+     "En español",
+     "Inventory",
+     "Microbiology",
+     "Orders and samples",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 24,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   }
  ],
  "orphanRows": [],
- "missingRows": [],
+ "missingRows": [
+  {
+   "en": "1729134594",
+   "enTitle": "Manage inventory items, lots, counts and reorders",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-items"
+  },
+  {
+   "en": "1729167388",
+   "enTitle": "Receive stock and run inventory reports",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-receive-reports"
+  }
+ ],
  "rows": [
   {
    "en": "1787002882",
@@ -149,7 +720,7 @@
   {
    "en": "1707704440",
    "enTitle": "Custom Data Export and My Report Queue",
-   "enVersion": 8,
+   "enVersion": 9,
    "tr": "1792376865",
    "trTitle": "Export de données personnalisé et Ma file de rapports",
    "fr": "1792376865",
@@ -159,12 +730,29 @@
    "translatedAt": "2026-11-18",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-01",
+     "msg": "Ready-made reports, 3.4.0"
+    }
+   ],
    "contract": "custom-data-export",
    "jiraEpic": "",
    "featureDoc": "OGC-479, OGC-481, OGC-483",
    "scope": "manual",
-   "englishDrift": "review"
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Ready-made reports (3.4.0)"
+    ],
+    "addedOrChanged": 6,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1440907275",
@@ -1094,12 +1682,12 @@
    "jiraEpic": "OGC-682",
    "featureDoc": null,
    "scope": "manual",
-   "englishDrift": "review"
+   "englishDrift": "drift"
   },
   {
    "en": "1661763585",
    "enTitle": "Triage and release results",
-   "enVersion": 26,
+   "enVersion": 30,
    "tr": "1703641250",
    "trTitle": "Trier et libérer les résultats",
    "fr": "1703641250",
@@ -1109,12 +1697,47 @@
    "translatedAt": "2026-11-17",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
    "contract": "validation-v4",
    "jiraEpic": "OGC-817",
    "featureDoc": "OGC-1229",
    "scope": "manual",
-   "englishDrift": "review"
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1530855471",
@@ -1348,8 +1971,8 @@
   },
   {
    "en": "1439006727",
-   "enTitle": "Admin — Define programs and their questionnaires",
-   "enVersion": 8,
+   "enTitle": "Admin: Define programs and their questionnaires",
+   "enVersion": 10,
    "tr": "1702232154",
    "trTitle": "Admin : Définir les programmes et leurs questionnaires",
    "fr": "1702232154",
@@ -1359,12 +1982,47 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
    "contract": "programs-v2",
    "jiraEpic": "OGC-781",
    "featureDoc": "OGC-1236",
    "scope": "manual",
-   "englishDrift": "review"
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1440350210",
@@ -1407,7 +2065,7 @@
   {
    "en": "52560162",
    "enTitle": "OpenELIS Global",
-   "enVersion": 32,
+   "enVersion": 34,
    "tr": "1701970059",
    "trTitle": "Accueil OpenELIS Global (français)",
    "fr": "1701970059",
@@ -1417,9 +2075,31 @@
    "translatedAt": "2026-11-18",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Other languages line: link to the Spanish home"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Other languages line: links to the French and Indonesian homes"
+    }
+   ],
    "scope": "landing",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)"
+    ],
+    "addedOrChanged": 1,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1427931149",
@@ -1662,7 +2342,7 @@
   {
    "en": "1438842886",
    "enTitle": "Admin: Define calculated value tests",
-   "enVersion": 8,
+   "enVersion": 10,
    "tr": "1700266072",
    "trTitle": "Admin : Définir des analyses calculées",
    "fr": "1700266072",
@@ -1672,12 +2352,34 @@
    "translatedAt": "2026-11-18",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
    "contract": "calculated-value-tests",
    "jiraEpic": "OGC-1587",
    "featureDoc": null,
    "scope": "manual",
-   "englishDrift": "ok"
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "239337475",
@@ -1942,8 +2644,8 @@
   },
   {
    "en": "283967514",
-   "enTitle": "PART 12: HELP",
-   "enVersion": 3,
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
    "tr": "1643642895",
    "trTitle": "PARTIE 12 : AIDE",
    "fr": "1643642895",
@@ -1953,9 +2655,24 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
   },
   {
    "en": "284393490",
@@ -1976,8 +2693,8 @@
   },
   {
    "en": "261259270",
-   "enTitle": "PART 3: QUICK LINKS",
-   "enVersion": 3,
+   "enTitle": "Quick Links",
+   "enVersion": 4,
    "tr": "1643511890",
    "trTitle": "PARTIE 3 : LIENS RAPIDES",
    "fr": "1643511890",
@@ -1987,9 +2704,24 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
   },
   {
    "en": "1431666693",
@@ -2095,8 +2827,8 @@
   },
   {
    "en": "284688410",
-   "enTitle": "PART 13: LOGGING OUT OF OPENELIS",
-   "enVersion": 3,
+   "enTitle": "Logging  Out of OpenELIS",
+   "enVersion": 5,
    "tr": "1643348000",
    "trTitle": "PARTIE 13 : SE DÉCONNECTER D'OPENELIS",
    "fr": "1643348000",
@@ -2106,9 +2838,31 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "279248897",
@@ -2146,8 +2900,8 @@
   },
   {
    "en": "260931593",
-   "enTitle": "PART 1: NAVIGATING OpenELIS GLOBAL",
-   "enVersion": 7,
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
    "tr": "1643053071",
    "trTitle": "PARTIE 1 : NAVIGUER DANS OpenELIS GLOBAL",
    "fr": "1643053071",
@@ -2157,9 +2911,31 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1432256516",
@@ -2252,7 +3028,7 @@
   {
    "en": "1427898372",
    "enTitle": "Enter an environmental order",
-   "enVersion": 10,
+   "enVersion": 14,
    "tr": "1642299440",
    "trTitle": "Saisir une demande environnementale",
    "fr": "1642299440",
@@ -2262,12 +3038,47 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
    "contract": "environmental-surveillance",
    "jiraEpic": null,
    "featureDoc": null,
    "scope": "manual",
-   "englishDrift": "error"
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
   },
   {
    "en": "1427898389",
@@ -2291,8 +3102,8 @@
   },
   {
    "en": "261521410",
-   "enTitle": "PART 2: QUICK TROUBLESHOOTING",
-   "enVersion": 2,
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
    "tr": "1642135634",
    "trTitle": "PARTIE 2 : DÉPANNAGE RAPIDE",
    "fr": "1642135634",
@@ -2302,9 +3113,24 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
   },
   {
    "en": "1428094999",
@@ -2325,8 +3151,8 @@
   },
   {
    "en": "261423127",
-   "enTitle": "PART 4: ENTERING LABORATORY ORDERS",
-   "enVersion": 8,
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
    "tr": "1641873425",
    "trTitle": "PARTIE 4 : SAISIE DES DEMANDES D'ANALYSE",
    "fr": "1641873425",
@@ -2336,9 +3162,31 @@
    "translatedAt": "2026-10-09",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
    "scope": "manual",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
   },
   {
    "en": "1427505177",
@@ -2400,7 +3248,7 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 32,
+   "enVersion": 37,
    "tr": "1641447437",
    "trTitle": "📖 Manuel de l'utilisateur",
    "fr": "1641447437",
@@ -2410,24 +3258,67 @@
    "translatedAt": "2026-11-27",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "current",
+   "status": "stale",
+   "changes": [
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
+    {
+     "v": 35,
+     "when": "2026-12-02",
+     "msg": "Microbiology section and two admin rows (Microbiology v3 pages, in review)"
+    },
+    {
+     "v": 34,
+     "when": "2026-12-02",
+     "msg": "Spanish manual section (En español) after the Indonesian section"
+    },
+    {
+     "v": 33,
+     "when": "2026-11-30",
+     "msg": "Indonesian manual section (Dalam Bahasa Indonesia) after the French section"
+    }
+   ],
    "scope": "landing",
-   "englishDrift": null
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Dalam Bahasa Indonesia",
+     "En español",
+     "Inventory",
+     "Microbiology",
+     "Orders and samples",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 24,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
   }
  ],
- "summary": "French: 128 pairs, 126 current, 2 stale, 0 orphan/unknown, 0 tracked pages with no French. 5 pages with French screenshots, 0 with French screenshots older than the English. Tree: 144 in place, 0 misplaced, 0 English parents with no French twin. Labels: 116 pages quote bold text that is not a French UI string (1 new since baseline).",
+ "summary": "French: 128 pairs, 113 current, 15 stale, 0 orphan/unknown, 2 tracked pages with no French. 5 pages with French screenshots, 0 with French screenshots older than the English. Tree: 144 in place, 0 misplaced, 0 English parents with no French twin. Labels: 117 pages quote bold text that is not a French UI string (24 new since baseline).",
  "frenchFigurePages": 5,
  "figuresStaleRows": [],
- "driftReportAt": "2026-11-28T09:42:03.322Z",
+ "driftReportAt": "2026-12-12T09:47:15.652Z",
  "tree": {
-  "checkedAt": "2026-11-28T09:43:30Z",
+  "checkedAt": "2026-12-12T09:52:08Z",
   "inPlace": 144,
   "misplaced": [],
   "unmappedParents": {}
  },
  "labels": {
-  "pagesWithUnknownLabels": 116,
-  "pagesWithNewUnknownLabels": 1,
+  "pagesWithUnknownLabels": 117,
+  "pagesWithNewUnknownLabels": 24,
   "baselineCreated": false,
   "rows": [
    {
@@ -2544,10 +3435,13 @@
      "3.3.0-SNAPSHOT",
      "OpenELIS 3.3.0.",
      "Passer le stockage pour les échantillons non assignés",
+     "Poste",
      "doc-verified",
      "verified-v3.4.0"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Poste"
+    ]
    },
    {
     "fr": "1791754279",
@@ -2658,10 +3552,13 @@
     "trTitle": "Gestion des patients",
     "notInUi": [
      "3.3.0-SNAPSHOT",
+     "Numéro laboratoire précédent",
      "doc-verified",
      "verified-v3.4.0"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire précédent"
+    ]
    },
    {
     "fr": "1715732501",
@@ -2890,11 +3787,16 @@
     "tr": "1704820829",
     "trTitle": "Suivre le stockage et l'élimination des échantillons",
     "notInUi": [
+     "Chambres",
      "Disposer de l'échantillon",
      "Historique des formulaires d'Audit pour le stockage",
-     "Main Menu"
+     "Main Menu",
+     "Numéro Laboratoire de l’échantillon"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Chambres",
+     "Numéro Laboratoire de l’échantillon"
+    ]
    },
    {
     "fr": "1704755215",
@@ -2956,13 +3858,16 @@
      "QA Menu Release",
      "Recherche et consultation des demandes",
      "Saisie des résultats par plage, par patient, par demande",
+     "Signatures électroniques",
      "Statut de vérification :",
      "Tableau de bord de surveillance des congélateurs",
      "Tableau de bord des règles de Westgard",
      "Tableau de bord et cartes d'indicateurs clés",
      "Événements non conformes : actions correctives"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Signatures électroniques"
+    ]
    },
    {
     "fr": "1704624217",
@@ -3000,9 +3905,12 @@
      "Recherche par ordonnance",
      "Rejeter tous les résultats",
      "Retester",
+     "Sélectionnez l'unité de test",
      "Valeurs normales"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Sélectionnez l'unité de test"
+    ]
    },
    {
     "fr": "1704558619",
@@ -3066,9 +3974,12 @@
      "Main Menu",
      "Recherche par ordonnance",
      "Saisie des résultat",
+     "Sélectionnez l'unité de test",
      "Valeurs normales"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Sélectionnez l'unité de test"
+    ]
    },
    {
     "fr": "1704460341",
@@ -3244,6 +4155,7 @@
      "Current Time",
      "Date actuelle, Current Time, Date de réception",
      "Demande anticipée",
+     "Demande d'examen",
      "Facility ID",
      "Form,",
      "Informations sur les patients",
@@ -3259,7 +4171,9 @@
      "Sex (Gender)",
      "Suivante"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Demande d'examen"
+    ]
    },
    {
     "fr": "1703936051",
@@ -3345,6 +4259,7 @@
      "Instance",
      "Level 1 of 2",
      "Level 2 of 2",
+     "Numéro laboratoire précédent",
      "Observé sans être testé :",
      "OpenELIS 3.3.0.",
      "Release all clear",
@@ -3362,7 +4277,9 @@
      "Vérifié par",
      "À vérifier : 1"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire précédent"
+    ]
    },
    {
     "fr": "1703411830",
@@ -3453,10 +4370,13 @@
      "Exportation Données Charge Viral",
      "Exporter Routine en Fichier CSV",
      "Main Menu",
+     "Rapport WHONET",
      "Rapport sur l'état du patient",
      "by Order Number / Lab Number"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Rapport WHONET"
+    ]
    },
    {
     "fr": "1703313492",
@@ -3512,6 +4432,18 @@
      "TrainingInstallation"
     ],
     "newSinceBaseline": []
+   },
+   {
+    "fr": "1703051362",
+    "frTitle": "Admin : Données de référence de la surveillance vectorielle",
+    "tr": "1703051362",
+    "trTitle": "Admin : Données de référence de la surveillance vectorielle",
+    "notInUi": [
+     "Espèces"
+    ],
+    "newSinceBaseline": [
+     "Espèces"
+    ]
    },
    {
     "fr": "1702821989",
@@ -3619,10 +4551,15 @@
      "Gender",
      "Main Menu",
      "Modifier une ordonnance",
+     "Numéro laboratoire précédent",
      "Ordonnance",
+     "Recherche par Patient",
      "laboratoire non"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire précédent",
+     "Recherche par Patient"
+    ]
    },
    {
     "fr": "1701970059",
@@ -3741,42 +4678,73 @@
     "tr": "1701806179",
     "trTitle": "PARTIE 7 B : GESTION DES ANALYSEURS",
     "notInUi": [
+     "A une ligne d'en-tête",
      "Acknowledge",
+     "Afficher les étapes détaillées de l'analyse syntaxique",
      "Ajouter un Automate",
      "Analyzer Unit",
      "Archive Directory",
      "Comportement du type de champ Personnalisé",
      "Configuration propre aux champs Point de fusion",
      "Configure File Import",
+     "Délimiteur",
      "Error Directory",
+     "Facteur de conversion",
      "Fenêtre de confirmation d'activation",
+     "Format de fichier",
      "Indicateurs clés de la page :",
+     "Informations sur l’analyseur",
+     "Journaux de connexion",
+     "Mappages de colonnes",
      "Message ASTM d’échantillon",
+     "Nom du champ",
      "Non reconnue",
+     "Numéro de port",
      "OpenELIS Unit",
      "Options de filtre des correspondances de champs",
      "Pending Codes",
      "Pending Unmapped Codes :",
      "Plugin Configuration Snapshot :",
      "Plugin Loaded",
+     "Plugin manquant",
      "Progrès",
      "Reject If Mismatch",
      "Required Mappings",
      "Retire Mapping",
+     "Référence ASTM",
+     "Répertoire d'import",
      "Save and Activate",
      "Soumettre un message d'exemple",
      "Sous-formulaire de correspondance CQ",
      "Test Mapping",
      "Test de contrôle",
+     "Tester le mappage",
      "Total Mappings",
      "Tout reconnaître",
      "Unités de test",
      "Unmapped Fields",
+     "Valider toutes les correspondances",
      "View Details",
      "confirmés et corrigés",
      "nouveaux messages entrants"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "A une ligne d'en-tête",
+     "Afficher les étapes détaillées de l'analyse syntaxique",
+     "Délimiteur",
+     "Facteur de conversion",
+     "Format de fichier",
+     "Informations sur l’analyseur",
+     "Journaux de connexion",
+     "Mappages de colonnes",
+     "Nom du champ",
+     "Numéro de port",
+     "Plugin manquant",
+     "Référence ASTM",
+     "Répertoire d'import",
+     "Tester le mappage",
+     "Valider toutes les correspondances"
+    ]
    },
    {
     "fr": "1701773401",
@@ -3972,6 +4940,7 @@
      "Examen Microscopique",
      "Grossing",
      "Immuno-Histochimie",
+     "Numéro laboratoire",
      "Ready for Pathology",
      "Ready for pathologists",
      "Refer to",
@@ -3984,7 +4953,9 @@
      "slicing for slides",
      "un Rapport"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire"
+    ]
    },
    {
     "fr": "1643937795",
@@ -4045,9 +5016,12 @@
      "Recherche gamme par ordonnance",
      "Recherche par ordonnance",
      "Retest All Results",
-     "Search By Routine"
+     "Search By Routine",
+     "Sélectionnez l'unité de test"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Sélectionnez l'unité de test"
+    ]
    },
    {
     "fr": "1643806721",
@@ -4092,14 +5066,19 @@
      "Comment saisir les résultats par unité",
      "First Name.",
      "Notes.",
+     "Numéro laboratoire",
      "Par Date de Test",
      "Patiente",
      "Raison de référence",
      "Recherche par ordonnance",
+     "Sélectionnez l'unité de test",
      "Test Name, Test (Analysis)Statu",
      "drapeau rouge"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire",
+     "Sélectionnez l'unité de test"
+    ]
    },
    {
     "fr": "1643773978",
@@ -4107,16 +5086,21 @@
     "tr": "1643773978",
     "trTitle": "PARTIE 11 : ÉVÉNEMENTS NON CONFORMES",
     "notInUi": [
+     "Accéder au formulaire de signalement NCE",
      "Comment clôturer un ENC résolu",
      "Comment créer un plan d'actions correctives pour un ENC",
      "Comment signaler un événement non conforme (ENC)",
      "Comment suivre un plan d'actions correctives d'ENC",
      "Date of Discussion",
      "Non Conform",
+     "Numéro laboratoire",
      "Remarque : Turnaround Time",
      "Submit Resolved NCE"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Accéder au formulaire de signalement NCE",
+     "Numéro laboratoire"
+    ]
    },
    {
     "fr": "1643675738",
@@ -4154,6 +5138,7 @@
      "Ajouter une ordonnance clinique",
      "Checklist enforcement",
      "D'abord la liste commune, puis la spécialisation :",
+     "Demande d'examen",
      "Passer / ECHEC / N/A",
      "Saisir la demande d’examen",
      "Validation de l'admission",
@@ -4168,7 +5153,9 @@
      "y répond à l'étape Revue Assurance Qualité",
      "éléments hérités de la liste commune au laboratoire"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Demande d'examen"
+    ]
    },
    {
     "fr": "1643642895",
@@ -4224,6 +5211,7 @@
      "Completed.",
      "Epithelial Cell Abnormality",
      "Intraepithelial Lesion or Malignancy",
+     "Numéro laboratoire",
      "Négatif Pour Lésion ou Malignité Intraépithéliale",
      "Preparing slides",
      "Ready for Pathology",
@@ -4245,7 +5233,9 @@
      "site of specimen",
      "x)"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire"
+    ]
    },
    {
     "fr": "1643380801",
@@ -4253,9 +5243,12 @@
     "tr": "1643380801",
     "trTitle": "Associer une analyse à des codes terminologiques",
     "notInUi": [
+     "Ajouter un mappage",
      "types de relation"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Ajouter un mappage"
+    ]
    },
    {
     "fr": "1643380778",
@@ -4274,9 +5267,12 @@
     "trTitle": "Ajouter une analyse à des panels",
     "notInUi": [
      "Ajouter au panneau",
-     "Panneaux disponibles"
+     "Panneaux disponibles",
+     "Poste"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Poste"
+    ]
    },
    {
     "fr": "1643348000",
@@ -4310,12 +5306,14 @@
      "Immuno-Histochimie",
      "John Doe",
      "Nature of Specimen",
+     "Numéro laboratoire",
      "On",
      "Previous Surgery / Treatment",
      "Procedure performed",
      "Provisional Clinical Diagnosis",
      "Ready for Pathology",
      "Reason for referral",
+     "Référer le test à un laboratoire de référence",
      "Sampling performed for analysis",
      "Save successful",
      "Show Report Parameter",
@@ -4330,7 +5328,10 @@
      "demandeur",
      "x)"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Numéro laboratoire",
+     "Référer le test à un laboratoire de référence"
+    ]
    },
    {
     "fr": "1643053071",
@@ -4440,10 +5441,13 @@
     "trTitle": "Identifier les espèces vectorielles et déconvoluer un pool",
     "notInUi": [
      "Combien de piscines ?",
+     "Espèces",
      "Identify",
      "Pools de sauvegarde"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Espèces"
+    ]
    },
    {
     "fr": "1641873425",
@@ -4452,14 +5456,18 @@
     "trTitle": "PARTIE 4 : SAISIE DES DEMANDES D'ANALYSE",
     "notInUi": [
      "Ajouter une ordonnance",
+     "Choisissez le test disponible",
      "Comment créer une demande d'analyse pour un nouveau patient",
      "Comment créer une demande d'analyse pour un patient existant",
      "Comment créer une demande d'analyse réflexe.",
      "Comment modifier ou mettre à jour une demande d'analyse",
+     "Demande d'examen",
+     "Demande d'examen.",
      "Histopathology",
      "Histopathology Examination",
      "Imprimer les codes",
      "Modifier une ordonnance",
+     "Numéro laboratoire",
      "Patient Infor",
      "Patient Information.",
      "Refer test to a reference",
@@ -4469,7 +5477,12 @@
      "Tissue Antemortem",
      "patho"
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "Choisissez le test disponible",
+     "Demande d'examen",
+     "Demande d'examen.",
+     "Numéro laboratoire"
+    ]
    },
    {
     "fr": "1641840681",
@@ -4519,6 +5532,9 @@
   ]
  },
  "actions": {
-  "retranslate changed sections": 2
+  "retranslate changed sections": 11,
+  "copy figures": 1,
+  "bump version only": 2,
+  "wait for English": 1
  }
 }
