@@ -1,14 +1,62 @@
 {
- "generatedAt": "2026-12-12T10:02:31Z",
+ "generatedAt": "2026-12-19T09:46:58Z",
  "lang": "id",
- "pairs": 111,
+ "pairs": 112,
  "current": 99,
- "stale": 12,
+ "stale": 13,
  "orphan": 0,
  "unknown": 0,
  "missing": 2,
  "duplicates": 0,
  "staleRows": [
+  {
+   "en": "1846018061",
+   "enTitle": "Connect a GeneXpert through an Analyzer Bridge on the lab network",
+   "enVersion": 3,
+   "tr": "1849360401",
+   "trTitle": "Menghubungkan GeneXpert melalui Analyzer Bridge di jaringan laboratorium",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-17",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-18",
+     "msg": "Verified on the demo site on 18 December 2026 with the Bridge package and GeneXpert Dx; follows the review comments (OGC"
+    }
+   ],
+   "contract": "analyzer-genexpert-local-bridge",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)",
+     "At a glance",
+     "Provenance",
+     "Related",
+     "Step 1: Run the Bridge on the lab computer",
+     "Step 2: Pair OpenELIS with the lab's Bridge",
+     "Step 3: Point the GeneXpert at the Bridge",
+     "Step 4: Add the analyzer on the lab's Bridge",
+     "Step 5: Connect",
+     "Step 7: Verify and activate",
+     "Step 8: Accept the first result",
+     "Step 9: Fix held results",
+     "Troubleshooting",
+     "Why the Bridge runs on the lab network"
+    ],
+    "addedOrChanged": 60,
+    "removed": 36,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
   {
    "en": "284688410",
    "enTitle": "Logging  Out of OpenELIS",
@@ -449,7 +497,7 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 37,
+   "enVersion": 38,
    "tr": "1733492739",
    "trTitle": "📖 Panduan Pengguna",
    "sourceVersion": 35,
@@ -459,6 +507,11 @@
    "figuresCapturedAt": null,
    "status": "stale",
    "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
     {
      "v": 37,
      "when": "2026-12-09",
@@ -477,10 +530,11 @@
     "sections": [
      "Inventory",
      "Orders and samples",
+     "Result reporting and analyzers",
      "Results, validation and reports",
      "Test catalog"
     ],
-    "addedOrChanged": 8,
+    "addedOrChanged": 10,
     "removed": 2,
     "figuresChanged": false
    },
@@ -505,6 +559,54 @@
   }
  ],
  "rows": [
+  {
+   "en": "1846018061",
+   "enTitle": "Connect a GeneXpert through an Analyzer Bridge on the lab network",
+   "enVersion": 3,
+   "tr": "1849360401",
+   "trTitle": "Menghubungkan GeneXpert melalui Analyzer Bridge di jaringan laboratorium",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-17",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-18",
+     "msg": "Verified on the demo site on 18 December 2026 with the Bridge package and GeneXpert Dx; follows the review comments (OGC"
+    }
+   ],
+   "contract": "analyzer-genexpert-local-bridge",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "(top)",
+     "At a glance",
+     "Provenance",
+     "Related",
+     "Step 1: Run the Bridge on the lab computer",
+     "Step 2: Pair OpenELIS with the lab's Bridge",
+     "Step 3: Point the GeneXpert at the Bridge",
+     "Step 4: Add the analyzer on the lab's Bridge",
+     "Step 5: Connect",
+     "Step 7: Verify and activate",
+     "Step 8: Accept the first result",
+     "Step 9: Fix held results",
+     "Troubleshooting",
+     "Why the Bridge runs on the lab network"
+    ],
+    "addedOrChanged": 60,
+    "removed": 36,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
   {
    "en": "240320515",
    "enTitle": "Backup Configuration",
@@ -2325,7 +2427,7 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 37,
+   "enVersion": 38,
    "tr": "1733492739",
    "trTitle": "📖 Panduan Pengguna",
    "sourceVersion": 35,
@@ -2335,6 +2437,11 @@
    "figuresCapturedAt": null,
    "status": "stale",
    "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
     {
      "v": 37,
      "when": "2026-12-09",
@@ -2353,10 +2460,11 @@
     "sections": [
      "Inventory",
      "Orders and samples",
+     "Result reporting and analyzers",
      "Results, validation and reports",
      "Test catalog"
     ],
-    "addedOrChanged": 8,
+    "addedOrChanged": 10,
     "removed": 2,
     "figuresChanged": false
    },
@@ -2537,12 +2645,12 @@
    "englishDrift": null
   }
  ],
- "summary": "Indonesian: 111 pairs, 99 current, 12 stale, 0 orphan/unknown, 2 tracked pages with no Indonesian. 0 pages with Indonesian screenshots, 0 with Indonesian screenshots older than the English. Tree: 126 in place, 0 misplaced, 1 English parents with no Indonesian twin. Labels: 90 pages quote bold text that is not a Indonesian UI string (0 new since baseline).",
+ "summary": "Indonesian: 112 pairs, 99 current, 13 stale, 0 orphan/unknown, 2 tracked pages with no Indonesian. 0 pages with Indonesian screenshots, 0 with Indonesian screenshots older than the English. Tree: 126 in place, 0 misplaced, 1 English parents with no Indonesian twin. Labels: 91 pages quote bold text that is not a Indonesian UI string (1 new since baseline).",
  "frenchFigurePages": 0,
  "figuresStaleRows": [],
- "driftReportAt": "2026-12-12T09:47:15.652Z",
+ "driftReportAt": "2026-12-19T09:41:37.853Z",
  "tree": {
-  "checkedAt": "2026-12-12T09:59:07Z",
+  "checkedAt": "2026-12-19T09:45:35Z",
   "inPlace": 126,
   "misplaced": [],
   "unmappedParents": {
@@ -2560,10 +2668,60 @@
   }
  },
  "labels": {
-  "pagesWithUnknownLabels": 90,
-  "pagesWithNewUnknownLabels": 0,
+  "pagesWithUnknownLabels": 91,
+  "pagesWithNewUnknownLabels": 1,
   "baselineCreated": false,
   "rows": [
+   {
+    "fr": "1849360401",
+    "frTitle": "Menghubungkan GeneXpert melalui Analyzer Bridge di jaringan laboratorium",
+    "tr": "1849360401",
+    "trTitle": "Menghubungkan GeneXpert melalui Analyzer Bridge di jaringan laboratorium",
+    "notInUi": [
+     "Accept all",
+     "Add Bridge",
+     "Analyzer:",
+     "Bridge",
+     "Bridge HTTPS address",
+     "Bridge certificate fingerprint",
+     "Bridge name",
+     "Cepheid GeneXpert (ASTM Mode)",
+     "Certificate",
+     "Check for received senders",
+     "Host Communication Settings",
+     "Masih dikonfirmasi.",
+     "OpenELIS test",
+     "Sedang dikerjakan.",
+     "Set up",
+     "Setup",
+     "Step 1 of 4",
+     "System Configuration",
+     "Turn all off",
+     "Turn all on"
+    ],
+    "newSinceBaseline": [
+     "Accept all",
+     "Add Bridge",
+     "Analyzer:",
+     "Bridge",
+     "Bridge HTTPS address",
+     "Bridge certificate fingerprint",
+     "Bridge name",
+     "Cepheid GeneXpert (ASTM Mode)",
+     "Certificate",
+     "Check for received senders",
+     "Host Communication Settings",
+     "Masih dikonfirmasi.",
+     "OpenELIS test",
+     "Sedang dikerjakan.",
+     "Set up",
+     "Setup",
+     "Step 1 of 4",
+     "System Configuration",
+     "Turn all off",
+     "Turn all on"
+    ]
+   },
    {
     "fr": "1810726913",
     "frTitle": "Konfigurasi pencadangan",
@@ -4243,7 +4401,7 @@
   ]
  },
  "actions": {
-  "retranslate changed sections": 8,
+  "retranslate changed sections": 9,
   "wait for English": 1,
   "bump version only": 2,
   "copy figures": 1

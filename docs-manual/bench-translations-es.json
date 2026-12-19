@@ -1,0 +1,4242 @@
+{
+ "generatedAt": "2026-12-19T09:49:07Z",
+ "lang": "es",
+ "pairs": 111,
+ "current": 100,
+ "stale": 11,
+ "orphan": 0,
+ "unknown": 0,
+ "missing": 2,
+ "duplicates": 0,
+ "staleRows": [
+  {
+   "en": "1439006727",
+   "enTitle": "Admin: Define programs and their questionnaires",
+   "enVersion": 10,
+   "tr": "1810727087",
+   "trTitle": "Admin: Definir programas y sus cuestionarios",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
+   "contract": "programs-v2",
+   "jiraEpic": "OGC-781",
+   "featureDoc": "OGC-1236",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "261521410",
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
+   "tr": "1810694310",
+   "trTitle": "PARTE 2: SOLUCIÓN RÁPIDA DE PROBLEMAS",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1427898372",
+   "enTitle": "Enter an environmental order",
+   "enVersion": 14,
+   "tr": "1810596044",
+   "trTitle": "Ingresar una orden ambiental",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
+   "contract": "environmental-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
+  },
+  {
+   "en": "261259270",
+   "enTitle": "Quick Links",
+   "enVersion": 4,
+   "tr": "1810399514",
+   "trTitle": "PARTE 3: ENLACES RÁPIDOS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "283967514",
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
+   "tr": "1810366808",
+   "trTitle": "PARTE 12: AYUDA",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
+  },
+  {
+   "en": "260931593",
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
+   "tr": "1810366786",
+   "trTitle": "PARTE 1: NAVEGACIÓN EN OpenELIS GLOBAL",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "261423127",
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
+   "tr": "1810071774",
+   "trTitle": "PARTE 4: INGRESO DE ÓRDENES DE LABORATORIO",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "284688410",
+   "enTitle": "Logging  Out of OpenELIS",
+   "enVersion": 5,
+   "tr": "1810039069",
+   "trTitle": "PARTE 13: CERRAR SESIÓN EN OPENELIS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1438842886",
+   "enTitle": "Admin: Define calculated value tests",
+   "enVersion": 10,
+   "tr": "1809907932",
+   "trTitle": "Admin: Definir pruebas de valor calculado",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
+   "contract": "calculated-value-tests",
+   "jiraEpic": "OGC-1587",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1326972929",
+   "enTitle": "📖 User Manual",
+   "enVersion": 38,
+   "tr": "1809645732",
+   "trTitle": "📖 Manual del usuario",
+   "sourceVersion": 35,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Inventory",
+     "Orders and samples",
+     "Result reporting and analyzers",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 10,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1661763585",
+   "enTitle": "Triage and release results",
+   "enVersion": 30,
+   "tr": "1809285336",
+   "trTitle": "Realizar el triaje y liberar resultados",
+   "sourceVersion": 26,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
+   "contract": "validation-v4",
+   "jiraEpic": "OGC-817",
+   "featureDoc": "OGC-1229",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  }
+ ],
+ "orphanRows": [],
+ "missingRows": [
+  {
+   "en": "1729134594",
+   "enTitle": "Manage inventory items, lots, counts and reorders",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-items"
+  },
+  {
+   "en": "1729167388",
+   "enTitle": "Receive stock and run inventory reports",
+   "enVersion": 15,
+   "scope": "manual",
+   "contract": "inventory-receive-reports"
+  }
+ ],
+ "rows": [
+  {
+   "en": "1438973976",
+   "enTitle": "Admin — Manage dictionary entries",
+   "enVersion": 9,
+   "tr": "1810727109",
+   "trTitle": "Admin: Gestionar entradas del diccionario",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439006727",
+   "enTitle": "Admin: Define programs and their questionnaires",
+   "enVersion": 10,
+   "tr": "1810727087",
+   "trTitle": "Admin: Definir programas y sus cuestionarios",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Re-driven on 3.4.0: all figures recaptured, provenance updated, feedback line"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Re-checked on 3.4.0: Show on Microbiology case and Reporting track, Figure 2 recaptured, title and headings without em d"
+    }
+   ],
+   "contract": "programs-v2",
+   "jiraEpic": "OGC-781",
+   "featureDoc": "OGC-1236",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Deactivate or reactivate a program",
+     "Field reference",
+     "Not yet documented",
+     "Provenance",
+     "Step 1 — Open the Programs list",
+     "Step 1: Open the Programs list",
+     "Step 2 — Add the program's details",
+     "Step 2: Add the program's details",
+     "Step 3 — Build the order-entry questionnaire",
+     "Step 3: Build the order-entry questionnaire",
+     "Step 4 — Save",
+     "Step 4: Save",
+     "Tips",
+     "Working in JSON"
+    ],
+    "addedOrChanged": 21,
+    "removed": 14,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1440940035",
+   "enTitle": "Create aliquots from a sample",
+   "enVersion": 6,
+   "tr": "1810727065",
+   "trTitle": "Crear alícuotas a partir de una muestra",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1649082375",
+   "enTitle": "General Configurations reference",
+   "enVersion": 11,
+   "tr": "1810694332",
+   "trTitle": "Referencia de configuraciones generales",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "general-configurations",
+   "jiraEpic": "OGC-1364",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
+  },
+  {
+   "en": "261521410",
+   "enTitle": "Quick Troubleshooting",
+   "enVersion": 3,
+   "tr": "1810694310",
+   "trTitle": "PARTE 2: SOLUCIÓN RÁPIDA DE PROBLEMAS",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 3,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1439203334",
+   "enTitle": "Admin — Manage providers",
+   "enVersion": 7,
+   "tr": "1810694288",
+   "trTitle": "Admin: Gestionar proveedores",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1437892659",
+   "enTitle": "Admin: Manage organizations",
+   "enVersion": 14,
+   "tr": "1810694266",
+   "trTitle": "Admin: Gestionar organizaciones",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "organization-management-330",
+   "jiraEpic": "OGC-1363",
+   "featureDoc": "OGC-1414",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1440841760",
+   "enTitle": "Register a New Patient",
+   "enVersion": 10,
+   "tr": "1810661522",
+   "trTitle": "Registrar un paciente nuevo",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "register-new-patient",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1428258821",
+   "enTitle": "Record Vector Field Survey indices",
+   "enVersion": 7,
+   "tr": "1810596066",
+   "trTitle": "Registrar los índices de la encuesta de campo de vectores",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427898372",
+   "enTitle": "Enter an environmental order",
+   "enVersion": 14,
+   "tr": "1810596044",
+   "trTitle": "Ingresar una orden ambiental",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 14,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 13,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: section moved after Enter the order, WIP note, Ad-hoc default, step note scoped to Ad-hoc"
+    },
+    {
+     "v": 12,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 11,
+     "when": "2026-12-09",
+     "msg": "Section added: Regulation-driven or ad-hoc orders (3.4.0, OGC-768)"
+    }
+   ],
+   "contract": "environmental-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "error",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Add the samples the plan needs",
+     "Choose the standards for a regulation-driven order",
+     "Enter the order",
+     "Regulation-driven or ad-hoc orders"
+    ],
+    "addedOrChanged": 20,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "wait for English"
+  },
+  {
+   "en": "1433468931",
+   "enTitle": "Manage label presets",
+   "enVersion": 14,
+   "tr": "1810596022",
+   "trTitle": "Gestionar ajustes predefinidos de etiquetas",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "label-presets",
+   "jiraEpic": "",
+   "featureDoc": "OGC-1217, OGC-1218",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1653604361",
+   "enTitle": "Results Entry (legacy screen, before 3.3.0)",
+   "enVersion": 5,
+   "tr": "1810563389",
+   "trTitle": "Ingreso de resultados (pantalla de versión anterior, antes de 3.3.0)",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439072261",
+   "enTitle": "Admin — Configure test notifications",
+   "enVersion": 7,
+   "tr": "1810432191",
+   "trTitle": "Admin: Configurar las notificaciones de pruebas",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1706295354",
+   "enTitle": "Admin: Import and export locations",
+   "enVersion": 7,
+   "tr": "1810399536",
+   "trTitle": "Admin: Importar y exportar ubicaciones",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "locations-import-export",
+   "jiraEpic": "OGC-1363",
+   "featureDoc": "OGC-1414",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "261259270",
+   "enTitle": "Quick Links",
+   "enVersion": 4,
+   "tr": "1810399514",
+   "trTitle": "PARTE 3: ENLACES RÁPIDOS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "none",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": false
+   },
+   "action": "bump version only"
+  },
+  {
+   "en": "1431470085",
+   "enTitle": "Find & filter tests in the catalog",
+   "enVersion": 7,
+   "tr": "1810399492",
+   "trTitle": "Buscar y filtrar pruebas en el catálogo",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1160511506",
+   "enTitle": "OpenELIS Global Implementations",
+   "enVersion": 6,
+   "tr": "1810366852",
+   "trTitle": "Implementaciones de OpenELIS Global",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "240320515",
+   "enTitle": "Backup Configuration",
+   "enVersion": 7,
+   "tr": "1810366830",
+   "trTitle": "Configuración de copias de seguridad",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "283967514",
+   "enTitle": "Accessing The Help Menu",
+   "enVersion": 4,
+   "tr": "1810366808",
+   "trTitle": "PARTE 12: AYUDA",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "figures",
+    "sections": [],
+    "addedOrChanged": 0,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "copy figures"
+  },
+  {
+   "en": "260931593",
+   "enTitle": "Navigating OpenELIS Global 3.0",
+   "enVersion": 9,
+   "tr": "1810366786",
+   "trTitle": "PARTE 1: NAVEGACIÓN EN OpenELIS GLOBAL",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 9,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 8,
+     "when": "2026-12-07",
+     "msg": "2026-05-21 revamp: re-parented from End User Guide folder → For Lab Staff"
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to access the OpenELIS menu"
+    ],
+    "addedOrChanged": 0,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1429176321",
+   "enTitle": "Complete the sample check for an environmental or vector order",
+   "enVersion": 14,
+   "tr": "1810366764",
+   "trTitle": "Completar la verificación de muestras de una orden ambiental o de vectores",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "qa-review-shared",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1439432709",
+   "enTitle": "Admin: Configure site information",
+   "enVersion": 10,
+   "tr": "1810366742",
+   "trTitle": "Admin: Configurar la información del sitio",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440677908",
+   "enTitle": "Track sample storage and disposal",
+   "enVersion": 6,
+   "tr": "1810366720",
+   "trTitle": "Controlar el almacenamiento y el desecho de muestras",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1437466625",
+   "enTitle": "Environmental Surveillance — workflow overview",
+   "enVersion": 3,
+   "tr": "1810366698",
+   "trTitle": "Vigilancia ambiental: descripción general del flujo de trabajo",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427505177",
+   "enTitle": "Generate a compliance certificate or results report",
+   "enVersion": 10,
+   "tr": "1810333922",
+   "trTitle": "Generar un certificado de cumplimiento o un informe de resultados",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "laporan-hasil-report",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok"
+  },
+  {
+   "en": "1431371782",
+   "enTitle": "Edit a test's Basic Info (domain, AMR, status)",
+   "enVersion": 11,
+   "tr": "1810333900",
+   "trTitle": "Editar la información básica de una prueba (dominio, RAM, estado)",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "239927340",
+   "enTitle": "Implementation Best Practices",
+   "enVersion": 3,
+   "tr": "1810268477",
+   "trTitle": "Buenas prácticas de implementación",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "279248897",
+   "enTitle": "PART 9: IMMUNOCHEMISTRY",
+   "enVersion": 2,
+   "tr": "1810268455",
+   "trTitle": "PARTE 9: INMUNOQUÍMICA",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "273285123",
+   "enTitle": "PART 8: PATHOLOGY",
+   "enVersion": 4,
+   "tr": "1810268433",
+   "trTitle": "PARTE 8: PATOLOGÍA",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428881409",
+   "enTitle": "The three order domains",
+   "enVersion": 7,
+   "tr": "1810268411",
+   "trTitle": "Los tres dominios de órdenes",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "domains-concept",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
+  },
+  {
+   "en": "1047658526",
+   "enTitle": "HOW TO ROUTE SAMPLES TO STORAGE",
+   "enVersion": 1,
+   "tr": "1810235582",
+   "trTitle": "CÓMO ENRUTAR MUESTRAS AL ALMACENAMIENTO",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047330857",
+   "enTitle": "HOW TO CREATE CHILD SAMPLES",
+   "enVersion": 1,
+   "tr": "1810235560",
+   "trTitle": "CÓMO CREAR MUESTRAS HIJAS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1431666693",
+   "enTitle": "Set test display order within a sample type",
+   "enVersion": 6,
+   "tr": "1810202902",
+   "trTitle": "Establecer el orden de visualización de las pruebas dentro de un tipo de muestra",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1160282114",
+   "enTitle": "Admin — Configure the navigation menu",
+   "enVersion": 5,
+   "tr": "1810202880",
+   "trTitle": "Admin: Configurar el menú de navegación",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "menu-configuration",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1046118450",
+   "enTitle": "HOW TO ROUTE ROUTE SAMPLES EXTERNALLY",
+   "enVersion": 1,
+   "tr": "1810202858",
+   "trTitle": "CÓMO ENRUTAR MUESTRAS EXTERNAMENTE",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428684802",
+   "enTitle": "Label and store environmental and vector samples",
+   "enVersion": 16,
+   "tr": "1810170155",
+   "trTitle": "Etiquetar y almacenar muestras ambientales y de vectores",
+   "sourceVersion": 16,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "label-store-shared",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1439334404",
+   "enTitle": "Admin — Manage non-working days",
+   "enVersion": 7,
+   "tr": "1810170133",
+   "trTitle": "Admin: Gestionar días no laborables",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1186365449",
+   "enTitle": "PART 7 B: ANALYZER MANAGEMENT",
+   "enVersion": 5,
+   "tr": "1810170111",
+   "trTitle": "PARTE 7 B: GESTIÓN DE ANALIZADORES",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047986189",
+   "enTitle": "HOW TO ROUTE SAMPLES INTERNALLY",
+   "enVersion": 1,
+   "tr": "1810170089",
+   "trTitle": "CÓMO ENRUTAR MUESTRAS INTERNAMENTE",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047429176",
+   "enTitle": "HOW TO PREPARE ROUTED SAMPLES FOR ANALYSIS",
+   "enVersion": 1,
+   "tr": "1810170067",
+   "trTitle": "CÓMO PREPARAR LAS MUESTRAS ENRUTADAS PARA EL ANÁLISIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1787002882",
+   "enTitle": "View the Management Dashboard",
+   "enVersion": 3,
+   "tr": "1810137324",
+   "trTitle": "Ver el panel de gestión (Management Dashboard)",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "management-overview",
+   "jiraEpic": "OGC-897",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
+  },
+  {
+   "en": "1432649742",
+   "enTitle": "Read-only & cross-link sections",
+   "enVersion": 9,
+   "tr": "1810137302",
+   "trTitle": "Secciones de solo lectura y de enlaces cruzados",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1432256516",
+   "enTitle": "Configure sample storage & disposal",
+   "enVersion": 8,
+   "tr": "1810137280",
+   "trTitle": "Configurar el almacenamiento y el desecho de muestras",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047527493",
+   "enTitle": "HOW TO POST COMPILATION",
+   "enVersion": 2,
+   "tr": "1810137258",
+   "trTitle": "CÓMO PUBLICAR LA COMPILACIÓN",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "239632412",
+   "enTitle": "Server and Workstation Technical Requirements For Deployment",
+   "enVersion": 7,
+   "tr": "1810104622",
+   "trTitle": "Requisitos técnicos de servidores y estaciones de trabajo para el despliegue",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "256966691",
+   "enTitle": "NAVIGATING OpenELIS LIMS",
+   "enVersion": 5,
+   "tr": "1810104600",
+   "trTitle": "NAVEGAR EN OpenELIS LIMS",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439137808",
+   "enTitle": "Admin — Define reflex testing rules",
+   "enVersion": 7,
+   "tr": "1810104578",
+   "trTitle": "Admin: Definir reglas de pruebas reflejas",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1325793288",
+   "enTitle": "⚙️ For SysAdmins-Operators",
+   "enVersion": 7,
+   "tr": "1810071797",
+   "trTitle": "⚙️ Para administradores de sistemas y operadores",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "261423127",
+   "enTitle": "Entering Laboratory Orders",
+   "enVersion": 10,
+   "tr": "1810071774",
+   "trTitle": "PARTE 4: INGRESO DE ÓRDENES DE LABORATORIO",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 9,
+     "when": "2026-12-03",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to modify or update a laboratory order"
+    ],
+    "addedOrChanged": 2,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1440907275",
+   "enTitle": "Merge Patient Records",
+   "enVersion": 6,
+   "tr": "1810039113",
+   "trTitle": "Fusionar registros de pacientes",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1672249349",
+   "enTitle": "OpenELIS Monitoring",
+   "enVersion": 1,
+   "tr": "1810039091",
+   "trTitle": "Monitoreo de OpenELIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "284688410",
+   "enTitle": "Logging  Out of OpenELIS",
+   "enVersion": 5,
+   "tr": "1810039069",
+   "trTitle": "PARTE 13: CERRAR SESIÓN EN OPENELIS",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 5,
+     "when": "2026-12-07",
+     "msg": ""
+    },
+    {
+     "v": 4,
+     "when": "2026-12-07",
+     "msg": ""
+    }
+   ],
+   "scope": "manual",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "How to logout of your OpenELIS session"
+    ],
+    "addedOrChanged": 1,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1433010177",
+   "enTitle": "Add a test to panels",
+   "enVersion": 7,
+   "tr": "1810039047",
+   "trTitle": "Agregar una prueba a paneles",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1441202177",
+   "enTitle": "Validate and release results",
+   "enVersion": 8,
+   "tr": "1810039025",
+   "trTitle": "Validar y liberar resultados",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439072277",
+   "enTitle": "Enter and save results",
+   "enVersion": 14,
+   "tr": "1810039003",
+   "trTitle": "Ingresar y guardar resultados",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "results-entry",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1707704440",
+   "enTitle": "Custom Data Export and My Report Queue",
+   "enVersion": 9,
+   "tr": "1809973573",
+   "trTitle": "Exportación personalizada de datos y Mi cola de informes",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "custom-data-export",
+   "jiraEpic": "",
+   "featureDoc": "OGC-479, OGC-481, OGC-483",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1435566088",
+   "enTitle": "Sample Acceptance Checklist",
+   "enVersion": 7,
+   "tr": "1809973540",
+   "trTitle": "Lista de comprobación para la aceptación de muestras",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1187840003",
+   "enTitle": "Admin — Manage user accounts",
+   "enVersion": 6,
+   "tr": "1809973518",
+   "trTitle": "Admin: Gestionar cuentas de usuario",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439170565",
+   "enTitle": "Admin — Choose the lab number format",
+   "enVersion": 8,
+   "tr": "1809973496",
+   "trTitle": "Admin: Elegir el formato del número de laboratorio",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1428946945",
+   "enTitle": "Compliance evaluation",
+   "enVersion": 6,
+   "tr": "1809973474",
+   "trTitle": "Evaluación de cumplimiento",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1441136648",
+   "enTitle": "Patient Management",
+   "enVersion": 8,
+   "tr": "1809908064",
+   "trTitle": "Gestión de pacientes",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "patient-management",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "257392644",
+   "enTitle": "INTRODUCTION",
+   "enVersion": 4,
+   "tr": "1809908042",
+   "trTitle": "INTRODUCCIÓN",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "257097754",
+   "enTitle": "ACCESSING THE OpenELIS GLOBAL ADMINISTRATION MODULE",
+   "enVersion": 4,
+   "tr": "1809908020",
+   "trTitle": "ACCESO AL MÓDULO DE ADMINISTRACIÓN DE OpenELIS GLOBAL",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "278560771",
+   "enTitle": "PART 10: CYTOLOGY",
+   "enVersion": 3,
+   "tr": "1809907998",
+   "trTitle": "PARTE 10: CITOLOGÍA",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1431928838",
+   "enTitle": "Link methods to a test",
+   "enVersion": 8,
+   "tr": "1809907976",
+   "trTitle": "Vincular métodos a una prueba",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1432584197",
+   "enTitle": "Configure a test's sample types & result components",
+   "enVersion": 8,
+   "tr": "1809907954",
+   "trTitle": "Configurar los tipos de muestra y los componentes de resultado de una prueba",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438842886",
+   "enTitle": "Admin: Define calculated value tests",
+   "enVersion": 10,
+   "tr": "1809907932",
+   "trTitle": "Admin: Definir pruebas de valor calculado",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 10,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 9,
+     "when": "2026-12-09",
+     "msg": "Section added: coded result from coded calls (OGC-1610)"
+    }
+   ],
+   "contract": "calculated-value-tests",
+   "jiraEpic": "OGC-1587",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "ok",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Calculate a coded result from coded calls"
+    ],
+    "addedOrChanged": 13,
+    "removed": 0,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1437532161",
+   "enTitle": "Vector Surveillance — workflow overview",
+   "enVersion": 3,
+   "tr": "1809907910",
+   "trTitle": "Vigilancia de vectores: descripción general del flujo de trabajo",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1440841744",
+   "enTitle": "Run reports",
+   "enVersion": 6,
+   "tr": "1809875155",
+   "trTitle": "Ejecutar informes",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1702821939",
+   "enTitle": "Complete the sample check for a clinical order",
+   "enVersion": 4,
+   "tr": "1809809725",
+   "trTitle": "Completar la verificación de muestras de una orden clínica",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "clinical-sample-check",
+   "jiraEpic": "OGC-1266",
+   "featureDoc": "OGC-1413",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1648787462",
+   "enTitle": "Enter a clinical order",
+   "enVersion": 26,
+   "tr": "1809809703",
+   "trTitle": "Ingresar una orden clínica",
+   "sourceVersion": 26,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "clinical-order-enter",
+   "jiraEpic": "OGC-1266",
+   "featureDoc": "OGC-1413",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1427439642",
+   "enTitle": "Validate & release results",
+   "enVersion": 14,
+   "tr": "1809744115",
+   "trTitle": "Validar y liberar resultados ambientales y de vectores",
+   "sourceVersion": 14,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427898389",
+   "enTitle": "Enter a vector order",
+   "enVersion": 10,
+   "tr": "1809744093",
+   "trTitle": "Ingresar una orden de vectores",
+   "sourceVersion": 10,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "vector-surveillance",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1438908431",
+   "enTitle": "Admin — Configure logging",
+   "enVersion": 8,
+   "tr": "1809744071",
+   "trTitle": "Admin: Configurar el registro",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "991821864",
+   "enTitle": "Laboratory Notebooks",
+   "enVersion": 7,
+   "tr": "1809744049",
+   "trTitle": "Cuadernos de laboratorio",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1438973960",
+   "enTitle": "Admin — Rebuild the search index",
+   "enVersion": 7,
+   "tr": "1809711380",
+   "trTitle": "Admin: Reconstruir el índice de búsqueda",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047527443",
+   "enTitle": "HOW TO RECORD ASSAYS",
+   "enVersion": 1,
+   "tr": "1809711358",
+   "trTitle": "CÓMO REGISTRAR ENSAYOS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1437270018",
+   "enTitle": "Test Catalog Management: workflow overview",
+   "enVersion": 8,
+   "tr": "1809678622",
+   "trTitle": "Gestión del catálogo de pruebas: descripción general del flujo de trabajo",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427144728",
+   "enTitle": "Admin — Vector Surveillance Reference Data",
+   "enVersion": 8,
+   "tr": "1809678600",
+   "trTitle": "Admin: Datos de referencia de vigilancia de vectores",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "admin-vector-reference-data",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1047560199",
+   "enTitle": "HOW TO PROCESS SAMPLE",
+   "enVersion": 1,
+   "tr": "1809678578",
+   "trTitle": "CÓMO PROCESAR LA MUESTRA",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1047363648",
+   "enTitle": "HOW TO CONDUCT POST ANALYSIS",
+   "enVersion": 1,
+   "tr": "1809678556",
+   "trTitle": "CÓMO REALIZAR EL POSTANÁLISIS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "52560162",
+   "enTitle": "OpenELIS Global",
+   "enVersion": 34,
+   "tr": "1809678526",
+   "trTitle": "Inicio OpenELIS Global (español)",
+   "sourceVersion": 34,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "239337475",
+   "enTitle": "About OpenELIS Global",
+   "enVersion": 6,
+   "tr": "1809645822",
+   "trTitle": "Acerca de OpenELIS Global",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "1047330908",
+   "enTitle": "HOW TO ARCHIVE SAMPLES",
+   "enVersion": 1,
+   "tr": "1809645800",
+   "trTitle": "CÓMO ARCHIVAR MUESTRAS",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1681260549",
+   "enTitle": "Report a non-conforming event",
+   "enVersion": 4,
+   "tr": "1809645778",
+   "trTitle": "Reportar un evento no conforme",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "nce-report",
+   "jiraEpic": "OGC-682",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "drift"
+  },
+  {
+   "en": "1440350210",
+   "enTitle": "Find an existing order",
+   "enVersion": 7,
+   "tr": "1809645756",
+   "trTitle": "Buscar una orden existente",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1326972929",
+   "enTitle": "📖 User Manual",
+   "enVersion": 38,
+   "tr": "1809645732",
+   "trTitle": "📖 Manual del usuario",
+   "sourceVersion": 35,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
+    {
+     "v": 37,
+     "when": "2026-12-09",
+     "msg": "Inventory pages cleared: In review removed"
+    },
+    {
+     "v": 36,
+     "when": "2026-12-02",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    }
+   ],
+   "scope": "landing",
+   "englishDrift": null,
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Inventory",
+     "Orders and samples",
+     "Result reporting and analyzers",
+     "Results, validation and reports",
+     "Test catalog"
+    ],
+    "addedOrChanged": 10,
+    "removed": 2,
+    "figuresChanged": false
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1326252042",
+   "enTitle": "🚀 For Implementers",
+   "enVersion": 9,
+   "tr": "1809613076",
+   "trTitle": "🚀 Para el equipo de implementación",
+   "sourceVersion": 9,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "1432059909",
+   "enTitle": "Map a test to terminology codes",
+   "enVersion": 6,
+   "tr": "1809613054",
+   "trTitle": "Asignar una prueba a códigos de terminología",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "240877572",
+   "enTitle": "Setup High Availability Fail Over",
+   "enVersion": 5,
+   "tr": "1809547514",
+   "trTitle": "Configurar la alta disponibilidad y la conmutación por error",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1432354821",
+   "enTitle": "Set reference & critical ranges",
+   "enVersion": 7,
+   "tr": "1809547492",
+   "trTitle": "Establecer rangos de referencia y críticos",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "272662541",
+   "enTitle": "PART 6: BATCH ORDER ENTRY",
+   "enVersion": 4,
+   "tr": "1809547470",
+   "trTitle": "PARTE 6: INGRESO DE ÓRDENES POR LOTES",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1429012481",
+   "enTitle": "Pooling & deconvolution",
+   "enVersion": 6,
+   "tr": "1809514663",
+   "trTitle": "Agrupación de muestras y deconvolución",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1325727762",
+   "enTitle": "🧩 Modules & Features",
+   "enVersion": 4,
+   "tr": "1809481984",
+   "trTitle": "🧩 Módulos y funciones",
+   "sourceVersion": 4,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "951156737",
+   "enTitle": "HOW TO CREATE A LAB NOTEBOOK",
+   "enVersion": 3,
+   "tr": "1809481962",
+   "trTitle": "CÓMO CREAR UN CUADERNO DE LABORATORIO",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1442414603",
+   "enTitle": "Author the test catalog in CSV files",
+   "enVersion": 6,
+   "tr": "1809449263",
+   "trTitle": "Crear el catálogo de pruebas en archivos CSV",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1427275807",
+   "enTitle": "Enter results & read the compliance evaluation",
+   "enVersion": 11,
+   "tr": "1809449241",
+   "trTitle": "Ingresar resultados y leer la evaluación de cumplimiento",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1242759175",
+   "enTitle": "Electronic Signatures",
+   "enVersion": 16,
+   "tr": "1809449219",
+   "trTitle": "Firmas electrónicas",
+   "sourceVersion": 16,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "electronic-signatures",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1428094999",
+   "enTitle": "Identify vector species & deconvolute a pool",
+   "enVersion": 8,
+   "tr": "1809449197",
+   "trTitle": "Identificar especies de vectores y realizar la deconvolución de un grupo",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1790115861",
+   "enTitle": "Run a batch workplan",
+   "enVersion": 3,
+   "tr": "1809416878",
+   "trTitle": "Ejecutar un plan de trabajo por lotes",
+   "sourceVersion": 3,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "batch-workplan",
+   "jiraEpic": "OGC-427",
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1047199822",
+   "enTitle": "HOW TO ENTER RESULTS MANUALLY",
+   "enVersion": 1,
+   "tr": "1809416856",
+   "trTitle": "CÓMO INGRESAR RESULTADOS MANUALMENTE",
+   "sourceVersion": 1,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "245366800",
+   "enTitle": "Troubleshooting",
+   "enVersion": 5,
+   "tr": "1809318151",
+   "trTitle": "Solución de problemas",
+   "sourceVersion": 5,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "1427931149",
+   "enTitle": "Admin — Configure compliance standards & holding times",
+   "enVersion": 8,
+   "tr": "1809318129",
+   "trTitle": "Admin: Configurar normas de cumplimiento y tiempos de conservación",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439367188",
+   "enTitle": "Admin — Edit application properties",
+   "enVersion": 7,
+   "tr": "1809318107",
+   "trTitle": "Admin: Editar las propiedades de la aplicación",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1439596548",
+   "enTitle": "Admin — Configure result reporting to external systems",
+   "enVersion": 7,
+   "tr": "1809318085",
+   "trTitle": "Admin: Configurar el reporte de resultados a sistemas externos",
+   "sourceVersion": 7,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "manual",
+   "englishDrift": null
+  },
+  {
+   "en": "1661763585",
+   "enTitle": "Triage and release results",
+   "enVersion": 30,
+   "tr": "1809285336",
+   "trTitle": "Realizar el triaje y liberar resultados",
+   "sourceVersion": 26,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "stale",
+   "changes": [
+    {
+     "v": 30,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 29,
+     "when": "2026-12-09",
+     "msg": "Review gate fixes: WIP note, provenance, recaption, stale Not yet verified bullet removed"
+    },
+    {
+     "v": 28,
+     "when": "2026-12-09",
+     "msg": "Figure alt text from captions"
+    },
+    {
+     "v": 27,
+     "when": "2026-12-09",
+     "msg": "Section added: Results released at entry (auto-validated), 3.4.0"
+    }
+   ],
+   "contract": "validation-v4",
+   "jiraEpic": "OGC-817",
+   "featureDoc": "OGC-1229",
+   "scope": "manual",
+   "englishDrift": "review",
+   "change": {
+    "kind": "text",
+    "sections": [
+     "Look up what was released without a validator",
+     "Not yet verified",
+     "Provenance",
+     "Results released at entry (auto-validated)"
+    ],
+    "addedOrChanged": 12,
+    "removed": 1,
+    "figuresChanged": true
+   },
+   "action": "retranslate changed sections"
+  },
+  {
+   "en": "1666547755",
+   "enTitle": "Import a test catalog from CSV",
+   "enVersion": 11,
+   "tr": "1809187058",
+   "trTitle": "Importar un catálogo de pruebas desde CSV",
+   "sourceVersion": 11,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "catalog-import-csv",
+   "jiraEpic": "OGC-1194",
+   "featureDoc": "OGC-1225",
+   "scope": "manual",
+   "englishDrift": "review"
+  },
+  {
+   "en": "1328185376",
+   "enTitle": "🆘 Get Help",
+   "enVersion": 2,
+   "tr": "1809187036",
+   "trTitle": "🆘 Obtener ayuda",
+   "sourceVersion": 2,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "landing",
+   "englishDrift": null
+  },
+  {
+   "en": "239730698",
+   "enTitle": "Upgrading OpenELIS 3.x and 2.x",
+   "enVersion": 6,
+   "tr": "1809187014",
+   "trTitle": "Actualización de OpenELIS 3.x y 2.x",
+   "sourceVersion": 6,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "239632402",
+   "enTitle": "Install OpenELIS Global",
+   "enVersion": 25,
+   "tr": "1809186992",
+   "trTitle": "Instalar OpenELIS Global",
+   "sourceVersion": 25,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "scope": "ops",
+   "englishDrift": null
+  },
+  {
+   "en": "272760837",
+   "enTitle": "Print a work plan",
+   "enVersion": 8,
+   "tr": "1809186970",
+   "trTitle": "Imprimir un plan de trabajo",
+   "sourceVersion": 8,
+   "method": "claude",
+   "translatedAt": "2026-12-02",
+   "frenchFigures": [],
+   "figuresCapturedAt": null,
+   "status": "current",
+   "contract": "workplans",
+   "jiraEpic": null,
+   "featureDoc": null,
+   "scope": "manual",
+   "englishDrift": "review"
+  }
+ ],
+ "summary": "Spanish: 111 pairs, 100 current, 11 stale, 0 orphan/unknown, 2 tracked pages with no Spanish. 0 pages with Spanish screenshots, 0 with Spanish screenshots older than the English. Tree: 126 in place, 0 misplaced, 1 English parents with no Spanish twin. Labels: 102 pages quote bold text that is not a Spanish UI string (0 new since baseline).",
+ "frenchFigurePages": 0,
+ "figuresStaleRows": [],
+ "driftReportAt": "2026-12-19T09:41:37.853Z",
+ "tree": {
+  "checkedAt": "2026-12-19T09:47:46Z",
+  "inPlace": 126,
+  "misplaced": [],
+  "unmappedParents": {
+   "1657864193": {
+    "title": "LEGACY Versions",
+    "kind": "folder",
+    "children": [
+     {
+      "en": "1653604361",
+      "title": "Results Entry (legacy screen, before 3.3.0)",
+      "frParent": "1810727061"
+     }
+    ]
+   }
+  }
+ },
+ "labels": {
+  "pagesWithUnknownLabels": 102,
+  "pagesWithNewUnknownLabels": 0,
+  "baselineCreated": false,
+  "rows": [
+   {
+    "fr": "1810727109",
+    "frTitle": "Admin: Gestionar entradas del diccionario",
+    "tr": "1810727109",
+    "trTitle": "Admin: Gestionar entradas del diccionario",
+    "notInUi": [
+     "Menú principal",
+     "desactivan, no se eliminan"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810727087",
+    "frTitle": "Admin: Definir programas y sus cuestionarios",
+    "tr": "1810727087",
+    "trTitle": "Admin: Definir programas y sus cuestionarios",
+    "notInUi": [
+     "JSON",
+     "Menú principal",
+     "Test Management"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810727065",
+    "frTitle": "Crear alícuotas a partir de una muestra",
+    "tr": "1810727065",
+    "trTitle": "Crear alícuotas a partir de una muestra",
+    "notInUi": [
+     "Menú principal."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810694332",
+    "frTitle": "Referencia de configuraciones generales",
+    "tr": "1810694332",
+    "trTitle": "Referencia de configuraciones generales",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "3.4.0-SNAPSHOT",
+     "Cambia la interfaz",
+     "Cambia la interfaz.",
+     "Level 1 role",
+     "Level 2 role",
+     "Microbiology reference",
+     "No se refiere a la validación de resultados.",
+     "Nuevo en 3.3.0.",
+     "Override for",
+     "Pathology stage: Coverslipping & QC",
+     "Propósito",
+     "Quién lo realiza",
+     "Result & Validation Configuration",
+     "Trabajo en curso.",
+     "Vacía en la instancia de referencia:",
+     "validate all results"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810694288",
+    "frTitle": "Admin: Gestionar proveedores",
+    "tr": "1810694288",
+    "trTitle": "Admin: Gestionar proveedores",
+    "notInUi": [
+     "Menú principal",
+     "Primary phone",
+     "Search Provider Name",
+     "desactivan, no se eliminan"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810694266",
+    "frTitle": "Admin: Gestionar organizaciones",
+    "tr": "1810694266",
+    "trTitle": "Admin: Gestionar organizaciones",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Locations & Organizations",
+     "Menú principal",
+     "OpenELIS 3.3.0.",
+     "Referral laboratory · ISO 15189 6.8",
+     "Save 1 new ward / dept",
+     "Trabajo en curso.",
+     "referralLab"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810661522",
+    "frTitle": "Registrar un paciente nuevo",
+    "tr": "1810661522",
+    "trTitle": "Registrar un paciente nuevo",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Menú principal",
+     "Patient ID / Clinic ID / UR number",
+     "Patient age required",
+     "Patient sex required",
+     "Primary phone",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810596066",
+    "frTitle": "Registrar los índices de la encuesta de campo de vectores",
+    "tr": "1810596066",
+    "trTitle": "Registrar los índices de la encuesta de campo de vectores",
+    "notInUi": [
+     "ABJ",
+     "BI",
+     "CI",
+     "Estudio de larvas: Modo C",
+     "Estudio sobre las pupas: Modo D",
+     "HI",
+     "PPI",
+     "Program = \"Vector Field Survey\""
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810596044",
+    "frTitle": "Ingresar una orden ambiental",
+    "tr": "1810596044",
+    "trTitle": "Ingresar una orden ambiental",
+    "notInUi": [
+     "Add Environmental Order",
+     "Generar un certificado de cumplimiento",
+     "Ingresar resultados y leer la evaluación de cumplimiento",
+     "Menú principal",
+     "Validar y liberar resultados"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810596022",
+    "frTitle": "Gestionar ajustes predefinidos de etiquetas",
+    "tr": "1810596022",
+    "trTitle": "Gestionar ajustes predefinidos de etiquetas",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "CODE_128",
+     "DATAMATRIX",
+     "Menú principal",
+     "Print Scope & Quantities",
+     "QR",
+     "Relacionado:",
+     "Specimen Label",
+     "ajuste predefinido de etiqueta",
+     "doc-verified",
+     "por ajuste predefinido",
+     "preimpresas",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810563389",
+    "frTitle": "Ingreso de resultados (pantalla de versión anterior, antes de 3.3.0)",
+    "tr": "1810563389",
+    "trTitle": "Ingreso de resultados (pantalla de versión anterior, antes de 3.3.0)",
+    "notInUi": [
+     "Menú principal",
+     "Página de versión anterior.",
+     "Select Test Unit",
+     "false",
+     "true"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810432191",
+    "frTitle": "Admin: Configurar las notificaciones de pruebas",
+    "tr": "1810432191",
+    "trTitle": "Admin: Configurar las notificaciones de pruebas",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810399536",
+    "frTitle": "Admin: Importar y exportar ubicaciones",
+    "tr": "1810399536",
+    "trTitle": "Admin: Importar y exportar ubicaciones",
+    "notInUi": [
+     "1. Files",
+     "2. Import mode",
+     "3.3.0-SNAPSHOT",
+     "Add & update",
+     "Download template · Facilities, wards & sites",
+     "Download template · Geographic areas",
+     "Download template · Geographic levels",
+     "Haga clic en",
+     "Menú principal",
+     "OpenELIS 3.3.0.",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810399492",
+    "frTitle": "Buscar y filtrar pruebas en el catálogo",
+    "tr": "1810399492",
+    "trTitle": "Buscar y filtrar pruebas en el catálogo",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366830",
+    "frTitle": "Configuración de copias de seguridad",
+    "tr": "1810366830",
+    "trTitle": "Configuración de copias de seguridad",
+    "notInUi": [
+     "Mantenido por:",
+     "Página de versión anterior.",
+     "Última revisión:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366808",
+    "frTitle": "PARTE 12: AYUDA",
+    "tr": "1810366808",
+    "trTitle": "PARTE 12: AYUDA",
+    "notInUi": [
+     "Cómo acceder a la documentación de procesos.",
+     "Cómo acceder al manual de usuario"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366786",
+    "frTitle": "PARTE 1: NAVEGACIÓN EN OpenELIS GLOBAL",
+    "tr": "1810366786",
+    "trTitle": "PARTE 1: NAVEGACIÓN EN OpenELIS GLOBAL",
+    "notInUi": [
+     "Aviso",
+     "Cómo acceder al menú de OpenELIS",
+     "Cómo cambiar el idioma en OpenELIS",
+     "Cómo iniciar sesión en OpenELIS",
+     "Introducción"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366764",
+    "frTitle": "Completar la verificación de muestras de una orden ambiental o de vectores",
+    "tr": "1810366764",
+    "trTitle": "Completar la verificación de muestras de una orden ambiental o de vectores",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "OpenELIS 3.3.0.",
+     "doc-verified",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366742",
+    "frTitle": "Admin: Configurar la información del sitio",
+    "tr": "1810366742",
+    "trTitle": "Admin: Configurar la información del sitio",
+    "notInUi": [
+     "Menú principal",
+     "TrainingInstallation"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810366720",
+    "frTitle": "Controlar el almacenamiento y el desecho de muestras",
+    "tr": "1810366720",
+    "trTitle": "Controlar el almacenamiento y el desecho de muestras",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810333922",
+    "frTitle": "Generar un certificado de cumplimiento o un informe de resultados",
+    "tr": "1810333922",
+    "trTitle": "Generar un certificado de cumplimiento o un informe de resultados",
+    "notInUi": [
+     "LAPORAN HASIL: CERTIFICATE OF TEST RESULTS",
+     "LAPORAN HASIL: TEST RESULTS REPORT",
+     "Menú principal",
+     "Trabajo en curso."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810333900",
+    "frTitle": "Editar la información básica de una prueba (dominio, RAM, estado)",
+    "tr": "1810333900",
+    "trTitle": "Editar la información básica de una prueba (dominio, RAM, estado)",
+    "notInUi": [
+     "Culture workflow"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268477",
+    "frTitle": "Buenas prácticas de implementación",
+    "tr": "1810268477",
+    "trTitle": "Buenas prácticas de implementación",
+    "notInUi": [
+     "Capacitación y acompañamiento",
+     "Compromiso del liderazgo",
+     "Despliegue",
+     "Mantenido por:",
+     "Soporte técnico",
+     "¿Qué entendemos por \"implementación\"?",
+     "Última revisión:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268455",
+    "frTitle": "PARTE 9: INMUNOQUÍMICA",
+    "tr": "1810268455",
+    "trTitle": "PARTE 9: INMUNOQUÍMICA",
+    "notInUi": [
+     "(x)",
+     "- Report",
+     "AMACR(p 504 s)",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review, Additional Pathology Request",
+     "Breast Cancer Hormone Receptor Status Report",
+     "Cases in progress",
+     "Completed",
+     "Cray Cray",
+     "Current Results",
+     "Cómo acceder a una prueba de inmunohistoquímica y procesarla.",
+     "Cómo cargar o generar un informe de inmunohistoquímica.",
+     "Hide Report Parameters",
+     "John Doe",
+     "Nature of Specimen",
+     "Previous Surgery / Treatment",
+     "Procedure performed",
+     "Provisional Clinical Diagnosis",
+     "Ready for Pathology",
+     "Reason for referral",
+     "Sample info",
+     "Sampling performed for analysis",
+     "Save successful",
+     "Show Report Parameter",
+     "Show/Hide Report Parameters",
+     "Site Specimen",
+     "Site name",
+     "Submit",
+     "Test Date Analyzer Result",
+     "anti-CD 3",
+     "estado de pago",
+     "processing",
+     "ready for release",
+     "select status",
+     "start",
+     "x)"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268433",
+    "frTitle": "PARTE 8: PATOLOGÍA",
+    "tr": "1810268433",
+    "trTitle": "PARTE 8: PATOLOGÍA",
+    "notInUi": [
+     "(x)",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review, Additional Pathology Request",
+     "Cases in progress",
+     "Casey",
+     "Cómo crear un caso de patología.",
+     "Cómo derivar un espécimen de patología a inmunohistoquímica.",
+     "Cómo revisar y concluir una prueba de patología.",
+     "Cómo subir o generar un informe de patología.",
+     "Gross Exam",
+     "ImmunoHistoChemistry",
+     "Microscopy Exam",
+     "Ready for Pathology",
+     "Ready for pathologists",
+     "Refer to",
+     "Roger  Rabbit",
+     "Roger Rabbit",
+     "Select Pathologis",
+     "Technique Used",
+     "grossing",
+     "processing",
+     "slicing for slides"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810268411",
+    "frTitle": "Los tres dominios de órdenes",
+    "tr": "1810268411",
+    "trTitle": "Los tres dominios de órdenes",
+    "notInUi": [
+     "Actualizado el 2026-11-17:",
+     "Barra de pasos y tarjeta de la orden.",
+     "Collection Context",
+     "Contrato de deriva:",
+     "De páginas verificadas:",
+     "Label & Store",
+     "No se volvió a verificar:",
+     "Observado, no probado:",
+     "Reescrito",
+     "Tests & Panels",
+     "Trabajo en curso."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810235582",
+    "frTitle": "CÓMO ENRUTAR MUESTRAS AL ALMACENAMIENTO",
+    "tr": "1810235582",
+    "trTitle": "CÓMO ENRUTAR MUESTRAS AL ALMACENAMIENTO",
+    "notInUi": [
+     "Route Samples",
+     "Route to Storage"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810235560",
+    "frTitle": "CÓMO CREAR MUESTRAS HIJAS",
+    "tr": "1810235560",
+    "trTitle": "CÓMO CREAR MUESTRAS HIJAS",
+    "notInUi": [
+     "Child Sample Creation",
+     "Child Sample Creation.",
+     "Create Children",
+     "Mark Aliqouting Complete"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202902",
+    "frTitle": "Establecer el orden de visualización de las pruebas dentro de un tipo de muestra",
+    "tr": "1810202902",
+    "trTitle": "Establecer el orden de visualización de las pruebas dentro de un tipo de muestra",
+    "notInUi": [
+     "Test Catalog"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202880",
+    "frTitle": "Admin: Configurar el menú de navegación",
+    "tr": "1810202880",
+    "trTitle": "Admin: Configurar el menú de navegación",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810202858",
+    "frTitle": "CÓMO ENRUTAR MUESTRAS EXTERNAMENTE",
+    "tr": "1810202858",
+    "trTitle": "CÓMO ENRUTAR MUESTRAS EXTERNAMENTE",
+    "notInUi": [
+     "External Lab.",
+     "Route to External Lab"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810170155",
+    "frTitle": "Etiquetar y almacenar muestras ambientales y de vectores",
+    "tr": "1810170155",
+    "trTitle": "Etiquetar y almacenar muestras ambientales y de vectores",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Label & Store",
+     "OpenELIS 3.3.0.",
+     "Referring Lab",
+     "Save & Next",
+     "Scan barcode or enter lab number",
+     "Skip storage for unassigned samples",
+     "Storage skipped",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810170133",
+    "frTitle": "Admin: Gestionar días no laborables",
+    "tr": "1810170133",
+    "trTitle": "Admin: Gestionar días no laborables",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810170111",
+    "frTitle": "PARTE 7 B: GESTIÓN DE ANALIZADORES",
+    "tr": "1810170111",
+    "trTitle": "PARTE 7 B: GESTIÓN DE ANALIZADORES",
+    "notInUi": [
+     "ASTM Ref",
+     "Analyzer Information",
+     "Analyzer Unit",
+     "Archive Directory",
+     "Column Mappings",
+     "Comportamiento del tipo de campo Personalizado",
+     "Configuración específica de los campos de punto de fusión",
+     "Configure File Import",
+     "Connection Logs:",
+     "Conversion Factor",
+     "Delimiter",
+     "Error Directory",
+     "Field Name",
+     "File Format",
+     "File Pattern",
+     "Has Header Row",
+     "Import Directory",
+     "KPI de la página:",
+     "Opciones del filtro de asignaciones de campos",
+     "OpenELIS Unit",
+     "Plugin Missing",
+     "Port Number",
+     "Preview Mapping",
+     "Reject If Mismatch",
+     "Sample ASTM Message",
+     "Show detailed parsing steps",
+     "Subformulario de asignación de CC",
+     "Test Field Mappings",
+     "Test Units",
+     "Validate all mappings",
+     "Ventana modal de confirmación de la activación",
+     "confirmado y corregido",
+     "mensajes entrantes nuevos"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810170089",
+    "frTitle": "CÓMO ENRUTAR MUESTRAS INTERNAMENTE",
+    "tr": "1810170089",
+    "trTitle": "CÓMO ENRUTAR MUESTRAS INTERNAMENTE",
+    "notInUi": [
+     "Add 24- Well +",
+     "Route Samples",
+     "Route to Internal Analysis"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810170067",
+    "frTitle": "CÓMO PREPARAR LAS MUESTRAS ENRUTADAS PARA EL ANÁLISIS",
+    "tr": "1810170067",
+    "trTitle": "CÓMO PREPARAR LAS MUESTRAS ENRUTADAS PARA EL ANÁLISIS",
+    "notInUi": [
+     "Mark Prepared"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810137324",
+    "frTitle": "Ver el panel de gestión (Management Dashboard)",
+    "tr": "1810137324",
+    "trTitle": "Ver el panel de gestión (Management Dashboard)",
+    "notInUi": [
+     "Antibiogram",
+     "Critical reagents",
+     "Edit weights",
+     "Management Dashboard",
+     "Menú principal",
+     "P90",
+     "Stock & inventory",
+     "TAT by section",
+     "Total",
+     "Trabajo en curso.",
+     "Workload & turnaround time",
+     "Workload by section"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810137302",
+    "frTitle": "Secciones de solo lectura y de enlaces cruzados",
+    "tr": "1810137302",
+    "trTitle": "Secciones de solo lectura y de enlaces cruzados",
+    "notInUi": [
+     "Reflex & Calc",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810137258",
+    "frTitle": "CÓMO PUBLICAR LA COMPILACIÓN",
+    "tr": "1810137258",
+    "trTitle": "CÓMO PUBLICAR LA COMPILACIÓN",
+    "notInUi": [
+     "Apply Status",
+     "Compilation.",
+     "Flag Selected"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810104622",
+    "frTitle": "Requisitos técnicos de servidores y estaciones de trabajo para el despliegue",
+    "tr": "1810104622",
+    "trTitle": "Requisitos técnicos de servidores y estaciones de trabajo para el despliegue",
+    "notInUi": [
+     "Mantenido por:",
+     "Última revisión:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810104578",
+    "frTitle": "Admin: Definir reglas de pruebas reflejas",
+    "tr": "1810104578",
+    "trTitle": "Admin: Definir reglas de pruebas reflejas",
+    "notInUi": [
+     "Menú principal",
+     "Reflex Tests Management"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810071797",
+    "frTitle": "⚙️ Para administradores de sistemas y operadores",
+    "tr": "1810071797",
+    "trTitle": "⚙️ Para administradores de sistemas y operadores",
+    "notInUi": [
+     "Actualizar OpenELIS 3.x y 2.x",
+     "Actualizar de 2.x a 2.7",
+     "Actualizar de OpenELIS Global 1.x a 2.x",
+     "Bóveda de 1Password",
+     "Configuración de copias de seguridad",
+     "GitHub Issues",
+     "Migración de contraseñas",
+     "Monitoreo de OpenELIS",
+     "OpenELIS Talk",
+     "Solución de problemas"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810071774",
+    "frTitle": "PARTE 4: INGRESO DE ÓRDENES DE LABORATORIO",
+    "tr": "1810071774",
+    "trTitle": "PARTE 4: INGRESO DE ÓRDENES DE LABORATORIO",
+    "notInUi": [
+     "Choose Available test",
+     "Cómo crear una orden de prueba refleja.",
+     "Cómo modificar o actualizar una orden de laboratorio",
+     "Histopathology",
+     "Histopathology Examination",
+     "Patient Information",
+     "Tissue Antemortem",
+     "formulario Solicitud de prueba",
+     "patho",
+     "select sample type"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039113",
+    "frTitle": "Fusionar registros de pacientes",
+    "tr": "1810039113",
+    "trTitle": "Fusionar registros de pacientes",
+    "notInUi": [
+     "Menú principal.",
+     "doc-verified",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039091",
+    "frTitle": "Monitoreo de OpenELIS",
+    "tr": "1810039091",
+    "trTitle": "Monitoreo de OpenELIS",
+    "notInUi": [
+     "Descripción general",
+     "Paso 1: instalar Node Exporter",
+     "Paso 2: configurar Prometheus",
+     "Paso 3: panel",
+     "Qué es Grafana",
+     "Qué es Node Exporter",
+     "Qué es Prometheus",
+     "Sección uno"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039069",
+    "frTitle": "PARTE 13: CERRAR SESIÓN EN OPENELIS",
+    "tr": "1810039069",
+    "trTitle": "PARTE 13: CERRAR SESIÓN EN OPENELIS",
+    "notInUi": [
+     "Cómo cerrar su sesión de OpenELIS"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039047",
+    "frTitle": "Agregar una prueba a paneles",
+    "tr": "1810039047",
+    "trTitle": "Agregar una prueba a paneles",
+    "notInUi": [
+     "Test Catalog"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039025",
+    "frTitle": "Validar y liberar resultados",
+    "tr": "1810039025",
+    "trTitle": "Validar y liberar resultados",
+    "notInUi": [
+     "Menú principal",
+     "Select Test Unit"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1810039003",
+    "frTitle": "Ingresar y guardar resultados",
+    "tr": "1810039003",
+    "trTitle": "Ingresar y guardar resultados",
+    "notInUi": [
+     "Agregue detalles si lo necesita.",
+     "Analyser",
+     "Busque las pruebas a las que debe ingresar resultados.",
+     "Complete lo que falta.",
+     "Corrija un valor guardado, si es necesario.",
+     "Esta página describe OpenELIS 3.3.0.",
+     "Guarde la fila y firme si se le solicita.",
+     "Ingrese el resultado.",
+     "Lea la fila.",
+     "Por unidad del laboratorio.",
+     "Reagents, QC & Controls",
+     "Reference & Context",
+     "Signature Meaning"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973573",
+    "frTitle": "Exportación personalizada de datos y Mi cola de informes",
+    "tr": "1809973573",
+    "trTitle": "Exportación personalizada de datos y Mi cola de informes",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Collection date",
+     "Date basis",
+     "Entered date",
+     "Menú principal",
+     "Next: Review & Submit",
+     "No conformidades",
+     "Non-conformance by location",
+     "OpenELIS 3.3.0.",
+     "Received date",
+     "Referrals by location",
+     "Review & Submit",
+     "Routine sample export",
+     "Sample & Testing",
+     "Sample rejections",
+     "Your CSV columns",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973540",
+    "frTitle": "Lista de comprobación para la aceptación de muestras",
+    "tr": "1809973540",
+    "trTitle": "Lista de comprobación para la aceptación de muestras",
+    "notInUi": [
+     "Acepte la muestra.",
+     "Add Clinical Order",
+     "Checklist enforcement",
+     "Label & Store",
+     "Mandatory",
+     "Pass / Fail / N/A",
+     "Primero lo general del laboratorio, luego lo específico:",
+     "administradores configuran",
+     "condición para aceptar la muestra",
+     "configurable por dominio",
+     "criterios de aceptación",
+     "deshabilitado hasta que se responden todos los elementos",
+     "elementos generales del laboratorio heredados",
+     "la responde en el paso Revisión de calidad",
+     "por dominio",
+     "por dominio, no por unidad del laboratorio"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973518",
+    "frTitle": "Admin: Gestionar cuentas de usuario",
+    "tr": "1809973518",
+    "trTitle": "Admin: Gestionar cuentas de usuario",
+    "notInUi": [
+     "Copy Permissions From User",
+     "Menú principal",
+     "desactivan, no se eliminan"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973496",
+    "frTitle": "Admin: Elegir el formato del número de laboratorio",
+    "tr": "1809973496",
+    "trTitle": "Admin: Elegir el formato del número de laboratorio",
+    "notInUi": [
+     "Menú principal",
+     "generados después del cambio"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809973474",
+    "frTitle": "Evaluación de cumplimiento",
+    "tr": "1809973474",
+    "trTitle": "Evaluación de cumplimiento",
+    "notInUi": [
+     "Laporan Hasil",
+     "PASS / FAIL",
+     "Sertifikat Hasil Uji",
+     "Status - Per Regulation",
+     "después de guardar y recargar",
+     "solo numérica"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809908064",
+    "frTitle": "Gestión de pacientes",
+    "tr": "1809908064",
+    "trTitle": "Gestión de pacientes",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Menú principal",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809908042",
+    "frTitle": "INTRODUCCIÓN",
+    "tr": "1809908042",
+    "trTitle": "INTRODUCCIÓN",
+    "notInUi": [
+     "Descripción general",
+     "Público destinatario"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809908020",
+    "frTitle": "ACCESO AL MÓDULO DE ADMINISTRACIÓN DE OpenELIS GLOBAL",
+    "tr": "1809908020",
+    "trTitle": "ACCESO AL MÓDULO DE ADMINISTRACIÓN DE OpenELIS GLOBAL",
+    "notInUi": [
+     "Cómo acceder al menú de OpenELIS",
+     "Cómo acceder al módulo de administración de OpenELIS"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907998",
+    "frTitle": "PARTE 10: CITOLOGÍA",
+    "tr": "1809907998",
+    "trTitle": "PARTE 10: CITOLOGÍA",
+    "notInUi": [
+     "AMACR(p 504 s)",
+     "Additional Pathology Request",
+     "Assigned Pathologist",
+     "Assigned Technician",
+     "Awaiting Pathology Review",
+     "Cases in progress",
+     "Casey",
+     "Casey Test",
+     "Completed",
+     "Cómo acceder al módulo de citología y procesar una prueba.",
+     "Cómo crear una orden de prueba de citología.",
+     "Cómo subir o generar un informe de citología.",
+     "Epithelial Cell Abnormality",
+     "Ready for Pathology",
+     "Ready for Release",
+     "Sampling performed for analysis",
+     "Save successful",
+     "Site name",
+     "Submit",
+     "Test Casey",
+     "Tissue Antemortem",
+     "Un Satisfactory for evaluation",
+     "anti-CD 3",
+     "cytology",
+     "lesión intraepitelial o malignidad",
+     "nature of specimen",
+     "payment status",
+     "preparing slides",
+     "previous surgery/treatment",
+     "procedure performed",
+     "provisional clinical diagnosis",
+     "requester",
+     "satisfactory for evaluation",
+     "select sample type",
+     "select status",
+     "site of specimen",
+     "start"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907976",
+    "frTitle": "Vincular métodos a una prueba",
+    "tr": "1809907976",
+    "trTitle": "Vincular métodos a una prueba",
+    "notInUi": [
+     "obligatoria"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907954",
+    "frTitle": "Configurar los tipos de muestra y los componentes de resultado de una prueba",
+    "tr": "1809907954",
+    "trTitle": "Configurar los tipos de muestra y los componentes de resultado de una prueba",
+    "notInUi": [
+     "Significant digits",
+     "Siguientes pasos:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809907932",
+    "frTitle": "Admin: Definir pruebas de valor calculado",
+    "tr": "1809907932",
+    "trTitle": "Admin: Definir pruebas de valor calculado",
+    "notInUi": [
+     "Active: false",
+     "Close Bracket",
+     "Menú principal",
+     "Minus",
+     "Multiplied By",
+     "Open Bracket",
+     "Search Numeric Test",
+     "Trabajo en curso."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809875155",
+    "frTitle": "Ejecutar informes",
+    "tr": "1809875155",
+    "trTitle": "Ejecutar informes",
+    "notInUi": [
+     "By Site",
+     "Menú principal.",
+     "WHONET Report",
+     "by Order Number / Lab Number"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809809725",
+    "frTitle": "Completar la verificación de muestras de una orden clínica",
+    "tr": "1809809725",
+    "trTitle": "Completar la verificación de muestras de una orden clínica",
+    "notInUi": [
+     "Abra la orden.",
+     "Estado: borrador para revisión.",
+     "Libere la orden.",
+     "Revise la aceptación en la admisión de cada muestra.",
+     "Revise los resúmenes.",
+     "Trabajo en curso."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809809703",
+    "frTitle": "Ingresar una orden clínica",
+    "tr": "1809809703",
+    "trTitle": "Ingresar una orden clínica",
+    "notInUi": [
+     "+ Add new organization \"…\"",
+     "+ Add new provider \"…\"",
+     "Admin",
+     "Agregue información clínica (opcional).",
+     "Busque al paciente.",
+     "Elija un programa, si su sitio los usa.",
+     "Esta página describe OpenELIS 3.3.0.",
+     "General Configurations",
+     "Guarde.",
+     "Identifique al médico solicitante.",
+     "Identifique el sitio solicitante.",
+     "Indique el manejo de la muestra, si corresponde.",
+     "Menú principal",
+     "O registre un paciente nuevo.",
+     "Order Entry Configuration",
+     "Revise las posibles coincidencias.",
+     "Scan barcode or enter lab number",
+     "To continue to Prepare Samples",
+     "Trabajo en curso.",
+     "Verifique el número de laboratorio."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809744115",
+    "frTitle": "Validar y liberar resultados ambientales y de vectores",
+    "tr": "1809744115",
+    "trTitle": "Validar y liberar resultados ambientales y de vectores",
+    "notInUi": [
+     "Validate & Release",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809744093",
+    "frTitle": "Ingresar una orden de vectores",
+    "tr": "1809744093",
+    "trTitle": "Ingresar una orden de vectores",
+    "notInUi": [
+     "Add Vector Order",
+     "Animal / Organism 1",
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809744071",
+    "frTitle": "Admin: Configurar el registro",
+    "tr": "1809744071",
+    "trTitle": "Admin: Configurar el registro",
+    "notInUi": [
+     "Menú principal",
+     "no se conservan tras reiniciar el servidor"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809711380",
+    "frTitle": "Admin: Reconstruir el índice de búsqueda",
+    "tr": "1809711380",
+    "trTitle": "Admin: Reconstruir el índice de búsqueda",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809711358",
+    "frTitle": "CÓMO REGISTRAR ENSAYOS",
+    "tr": "1809711358",
+    "trTitle": "CÓMO REGISTRAR ENSAYOS",
+    "notInUi": [
+     "Additional Assays",
+     "Additional Assays.",
+     "Mark Complete",
+     "Record Assay Data"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678600",
+    "frTitle": "Admin: Datos de referencia de vigilancia de vectores",
+    "tr": "1809678600",
+    "trTitle": "Admin: Datos de referencia de vigilancia de vectores",
+    "notInUi": [
+     "Locations & Organizations",
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678578",
+    "frTitle": "CÓMO PROCESAR LA MUESTRA",
+    "tr": "1809678578",
+    "trTitle": "CÓMO PROCESAR LA MUESTRA",
+    "notInUi": [
+     "Apply to Selected",
+     "Centrifuging.",
+     "In Progress.",
+     "Initial Processing",
+     "Initial Processing.",
+     "Mark Selected as Processed",
+     "completed"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678556",
+    "frTitle": "CÓMO REALIZAR EL POSTANÁLISIS",
+    "tr": "1809678556",
+    "trTitle": "CÓMO REALIZAR EL POSTANÁLISIS",
+    "notInUi": [
+     "Assign to Storage",
+     "Auto-Populate",
+     "In-Progress",
+     "Post Analysis",
+     "Retention Period",
+     "Storage Condition"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809678526",
+    "frTitle": "Inicio OpenELIS Global (español)",
+    "tr": "1809678526",
+    "trTitle": "Inicio OpenELIS Global (español)",
+    "notInUi": [
+     "DIGI-UW/OpenELIS-Global-2",
+     "Navegación por el producto OpenELIS",
+     "Navegación: elija su ruta",
+     "Obtener ayuda",
+     "Obtener ayuda y mantenerse al día",
+     "Otros idiomas",
+     "Seguir y mantenerse al día",
+     "Siga esta página",
+     "talk.openelis-global.org"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809645822",
+    "frTitle": "Acerca de OpenELIS Global",
+    "tr": "1809645822",
+    "trTitle": "Acerca de OpenELIS Global",
+    "notInUi": [
+     "\"modelo de reloj de arena\"",
+     "1,000 laboratorios",
+     "15 años de impacto comprobado",
+     "18.7 millones de pacientes",
+     "Amplia integración de analizadores",
+     "Custodia e impacto comprobado",
+     "Flujos de trabajo adaptables",
+     "HL7 FHIR R4",
+     "Interoperabilidad semántica",
+     "Mantenido por:",
+     "OpenELIS Global",
+     "Seguridad empresarial",
+     "Un estándar escalable para la informática de laboratorio",
+     "bien público digital",
+     "Última revisión:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809645800",
+    "frTitle": "CÓMO ARCHIVAR MUESTRAS",
+    "tr": "1809645800",
+    "trTitle": "CÓMO ARCHIVAR MUESTRAS",
+    "notInUi": [
+     "Verify Traceability"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809645778",
+    "frTitle": "Reportar un evento no conforme",
+    "tr": "1809645778",
+    "trTitle": "Reportar un evento no conforme",
+    "notInUi": [
+     "01 Reporter & Event Context",
+     "03 Detalles",
+     "04 Archivos adjuntos",
+     "05 Link to Samples / Results",
+     "Instancia",
+     "Link to Samples / Results",
+     "Menú principal",
+     "QMS & Improvement",
+     "Reporter & Event Context",
+     "Verificado por",
+     "Versión de OpenELIS"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809645756",
+    "frTitle": "Buscar una orden existente",
+    "tr": "1809645756",
+    "trTitle": "Buscar una orden existente",
+    "notInUi": [
+     "Menú principal"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809645732",
+    "frTitle": "📖 Manual del usuario",
+    "tr": "1809645732",
+    "trTitle": "📖 Manual del usuario",
+    "notInUi": [
+     "Comentarios sobre la documentación",
+     "Empiece aquí",
+     "En su laboratorio",
+     "OpenELIS Talk"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809613076",
+    "frTitle": "🚀 Para el equipo de implementación",
+    "tr": "1809613076",
+    "trTitle": "🚀 Para el equipo de implementación",
+    "notInUi": [
+     "AHRI: Etiopía",
+     "Actualizar OpenELIS 3.x y 2.x",
+     "Actualizar de 2.x a 2.7",
+     "Actualizar de OpenELIS Global 1.x a 2.x",
+     "Buenas prácticas de implementación",
+     "Configuración de copias de seguridad",
+     "Configurar la alta disponibilidad y la conmutación por error",
+     "Cómo traducir OpenELIS",
+     "DIGI-UW/OpenELIS-Global-2 GitHub",
+     "Derivaciones externas (de OpenELIS a OpenELIS)",
+     "Guía de implementación de FHIR",
+     "Importación de la lista de establecimientos (GOFR / FHIR)",
+     "Inicializador de configuración",
+     "Inicio de sesión único (Keycloak)",
+     "Inscripción en el registro de establecimientos (GOFR)",
+     "Instalar OpenELIS Global",
+     "Integraciones externas",
+     "Llamada de equipos de implementación de OpenELIS",
+     "Madagascar",
+     "Migración de contraseñas",
+     "Notificaciones por SMTP, correo electrónico y SMS",
+     "Odoo – OpenELIS",
+     "OpenELIS Global: referencia completa de permisos",
+     "OpenMRS – OpenELIS",
+     "Para el personal del laboratorio",
+     "Problemas operativos después de la puesta en marcha",
+     "Registro de clientes (OpenCR / FHIR)",
+     "Registro de proveedores (FHIR)",
+     "Requisitos técnicos de servidores y estaciones de trabajo",
+     "SILNAS: Indonesia",
+     "Servidor consolidado de OpenELIS",
+     "talk.openelis-global.org"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809613054",
+    "frTitle": "Asignar una prueba a códigos de terminología",
+    "tr": "1809613054",
+    "trTitle": "Asignar una prueba a códigos de terminología",
+    "notInUi": [
+     "tipos de relación"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809547514",
+    "frTitle": "Configurar la alta disponibilidad y la conmutación por error",
+    "tr": "1809547514",
+    "trTitle": "Configurar la alta disponibilidad y la conmutación por error",
+    "notInUi": [
+     "Cada servidor en espera",
+     "Dimensionamiento",
+     "HTTPS en servidores sin un puerto 80 público.",
+     "Notificaciones en el snapshot",
+     "Quién vigila las alertas",
+     "Servidor actual",
+     "Servidor anterior",
+     "Servidor en espera (standby)",
+     "Servidor nuevo",
+     "Servidor principal",
+     "UDP 51820",
+     "aislar",
+     "copia snapshot",
+     "en el servidor que sea el principal en ese momento",
+     "hacia fuera",
+     "idéntico en todos los servidores",
+     "misma etiqueta de versión de la distribución",
+     "no es una copia de seguridad (backup)",
+     "promoverlo",
+     "servidor en espera externo",
+     "servidor en espera local",
+     "solo la base de datos"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809547492",
+    "frTitle": "Establecer rangos de referencia y críticos",
+    "tr": "1809547492",
+    "trTitle": "Establecer rangos de referencia y críticos",
+    "notInUi": [
+     "Test Catalog"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809547470",
+    "frTitle": "PARTE 6: INGRESO DE ÓRDENES POR LOTES",
+    "tr": "1809547470",
+    "trTitle": "PARTE 6: INGRESO DE ÓRDENES POR LOTES",
+    "notInUi": [
+     "Age,",
+     "Barcode Method",
+     "Current Accession Number",
+     "Current Time",
+     "Cómo imprimir etiquetas de código de barras",
+     "Facility ID",
+     "Fecha actual, Current Time, Fecha de recepción",
+     "Form",
+     "Pre-Print Label",
+     "Previous Accession Numbers",
+     "Reception Time",
+     "Routine Testing",
+     "Sample Specific Fields",
+     "Save & Print",
+     "Search",
+     "Sex (Gender)"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809514663",
+    "frTitle": "Agrupación de muestras y deconvolución",
+    "tr": "1809514663",
+    "trTitle": "Agrupación de muestras y deconvolución",
+    "notInUi": [
+     "subgrupos"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809481984",
+    "frTitle": "🧩 Módulos y funciones",
+    "tr": "1809481984",
+    "trTitle": "🧩 Módulos y funciones",
+    "notInUi": [
+     "Admin: Configuración de idioma, traducciones y menús",
+     "Admin: Gestión de organizaciones",
+     "Admin: Gestión de proveedores y plugins",
+     "Admin: Pruebas reflejas y pruebas de valor calculado",
+     "Búsqueda y consulta de órdenes",
+     "Cambio de idioma y gestión de sesiones",
+     "Control de acceso basado en roles (RBAC)",
+     "Cuaderno de laboratorio electrónico",
+     "Derivación: envío de muestras a laboratorios externos",
+     "Estado de verificación:",
+     "Eventos no conformes: acciones correctivas",
+     "Exportación de datos: CSV, PDF y WHONET",
+     "Firmas electrónicas",
+     "Generación de informes (guía paso a paso)",
+     "Gestión de alícuotas",
+     "Gestión de envíos y derivaciones de muestras",
+     "Gestión de pacientes: buscar, crear, editar y fusionar",
+     "Gestión de reactivos y consumibles",
+     "Ingreso de resultados: por rango, por paciente, por orden",
+     "Modos de validación: por orden, por rango, por fecha",
+     "Módulo de evaluación externa de la calidad (ECA)",
+     "Panel de monitoreo de congeladores",
+     "Panel de reglas de Westgard",
+     "Panel y tarjetas de KPI",
+     "Pruebas de valor calculado: guía del usuario",
+     "Pruebas reflejas: guía del usuario",
+     "QA Menu Release"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809481962",
+    "frTitle": "CÓMO CREAR UN CUADERNO DE LABORATORIO",
+    "tr": "1809481962",
+    "trTitle": "CÓMO CREAR UN CUADERNO DE LABORATORIO",
+    "notInUi": [
+     "+Agregar página",
+     "Draft",
+     "Location/Organization",
+     "Menu",
+     "Objectives",
+     "allowed Roles"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809449263",
+    "frTitle": "Crear el catálogo de pruebas en archivos CSV",
+    "tr": "1809449263",
+    "trTitle": "Crear el catálogo de pruebas en archivos CSV",
+    "notInUi": [
+     "Agregar una fila",
+     "Cambiar el nombre de la clave natural de una fila",
+     "Editar una fila",
+     "Eliminar una fila",
+     "Fila de ejemplo:",
+     "Filas de ejemplo:",
+     "Filas de ejemplo: tres formas comunes:",
+     "La prueba aparece, pero no tiene campo de resultado.",
+     "Los cambios no se aplican después de reiniciar.",
+     "Paso 1: confirme que la unidad del laboratorio existe.",
+     "Paso 2: confirme que el tipo de muestra existe.",
+     "Paso 3: asegúrese de que la categoría de resultados existe.",
+     "Paso 4: agregue la prueba en",
+     "Paso 5: vincule la forma del resultado en",
+     "Paso 6: reinicie el contenedor de la aplicación web.",
+     "Propósito",
+     "Quién lo realiza",
+     "Referencia de tipos de resultado:",
+     "Un código LOINC \"buscado\" por un LLM resulta ser falso.",
+     "Una fila desaparece sin aviso al reiniciar.",
+     "cuatro pruebas",
+     "cómo es el resultado",
+     "doc-verified",
+     "dos categorías de diccionario",
+     "dos tipos de muestra",
+     "dos unidades del laboratorio",
+     "solo",
+     "tipo(s) de muestra",
+     "una prueba de OpenELIS por tipo de muestra",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809449241",
+    "frTitle": "Ingresar resultados y leer la evaluación de cumplimiento",
+    "tr": "1809449241",
+    "trTitle": "Ingresar resultados y leer la evaluación de cumplimiento",
+    "notInUi": [
+     "Status - Per Regulation",
+     "doc-verified",
+     "verified-v3.4.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809449219",
+    "frTitle": "Firmas electrónicas",
+    "tr": "1809449219",
+    "trTitle": "Firmas electrónicas",
+    "notInUi": [
+     "(To)",
+     "3.3.0-SNAPSHOT",
+     "Accepted by technician",
+     "Certify & Continue",
+     "Esta página describe OpenELIS 3.3.0.",
+     "Menú principal",
+     "QMS & Improvement",
+     "Signature Meaning",
+     "Signing as",
+     "electronicSignatureEnabled",
+     "esigSessionTimeoutMinutes"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809449197",
+    "frTitle": "Identificar especies de vectores y realizar la deconvolución de un grupo",
+    "tr": "1809449197",
+    "trTitle": "Identificar especies de vectores y realizar la deconvolución de un grupo",
+    "notInUi": [
+     "Identify"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809416878",
+    "frTitle": "Ejecutar un plan de trabajo por lotes",
+    "tr": "1809416878",
+    "trTitle": "Ejecutar un plan de trabajo por lotes",
+    "notInUi": [
+     "Batches",
+     "Create batch",
+     "Menú principal",
+     "Tests in this batch",
+     "Trabajo en curso."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809416856",
+    "frTitle": "CÓMO INGRESAR RESULTADOS MANUALMENTE",
+    "tr": "1809416856",
+    "trTitle": "CÓMO INGRESAR RESULTADOS MANUALMENTE",
+    "notInUi": [
+     "Add Results Manually",
+     "Save Results"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809318151",
+    "frTitle": "Solución de problemas",
+    "tr": "1809318151",
+    "trTitle": "Solución de problemas",
+    "notInUi": [
+     "External connections",
+     "Mantenido por:",
+     "Última revisión:"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809318129",
+    "frTitle": "Admin: Configurar normas de cumplimiento y tiempos de conservación",
+    "tr": "1809318129",
+    "trTitle": "Admin: Configurar normas de cumplimiento y tiempos de conservación",
+    "notInUi": [
+     "Effective Date con el calendario",
+     "Modify tests"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809318107",
+    "frTitle": "Admin: Editar las propiedades de la aplicación",
+    "tr": "1809318107",
+    "trTitle": "Admin: Editar las propiedades de la aplicación",
+    "notInUi": [
+     "Haga clic en",
+     "Menú principal",
+     "facility.*",
+     "fhir.* / fhirstore.*",
+     "freezermonitoring.*",
+     "mail.* / notification.*",
+     "odoo.*",
+     "paging.*",
+     "remote.*",
+     "todo el sistema"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809318085",
+    "frTitle": "Admin: Configurar el reporte de resultados a sistemas externos",
+    "tr": "1809318085",
+    "trTitle": "Admin: Configurar el reporte de resultados a sistemas externos",
+    "notInUi": [
+     "Disabled",
+     "Malaria Case Report",
+     "Malaria Surveillance",
+     "Menú principal",
+     "Queue Size",
+     "URL"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809285336",
+    "frTitle": "Realizar el triaje y liberar resultados",
+    "tr": "1809285336",
+    "trTitle": "Realizar el triaje y liberar resultados",
+    "notInUi": [
+     "Agregado 2026-11-17 en testing (3.4.0-SNAPSHOT):",
+     "Analyser",
+     "Auto-validated results",
+     "BY",
+     "DETAIL",
+     "EVENT",
+     "Instancia",
+     "Level 1 of 2",
+     "Level 2 of 2",
+     "Liberar todos sin hallazgos",
+     "Liberar todos sin hallazgos (0)",
+     "Liberar todos sin hallazgos (3)",
+     "Menú principal",
+     "Observado pero no probado:",
+     "OpenELIS 3.3.0.",
+     "Probado en vivo en testing (3.3.0-SNAPSHOT, 2026-10-09):",
+     "REFERENCE",
+     "Requiere revisión: 1",
+     "Resultados validados automáticamente.",
+     "Show results waiting for others",
+     "Sign level 1 for all clear",
+     "Sign level 1 of 2",
+     "Signature Meaning",
+     "Sin hallazgos: 3",
+     "Trabajo en curso.",
+     "Validate & release",
+     "Verificado por",
+     "Versión de OpenELIS",
+     "WHEN"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809187058",
+    "frTitle": "Importar un catálogo de pruebas desde CSV",
+    "tr": "1809187058",
+    "trTitle": "Importar un catálogo de pruebas desde CSV",
+    "notInUi": [
+     "Aplicar de nuevo los mismos archivos es seguro.",
+     "El área se lee a partir del inicio del nombre del archivo.",
+     "Guarde en UTF-8 sin marca de orden de bytes.",
+     "Los nombres de panel tienen un límite de 20 caracteres",
+     "Nombre los archivos según su área.",
+     "Obtenga la vista previa antes de aplicar.",
+     "Una importación nunca elimina nada.",
+     "doc-verified",
+     "sin",
+     "verified-v3.3.0"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809187036",
+    "frTitle": "🆘 Obtener ayuda",
+    "tr": "1809187036",
+    "trTitle": "🆘 Obtener ayuda",
+    "notInUi": [
+     "Actualice los hilos cuando encuentre la respuesta.",
+     "Busque antes de preguntar.",
+     "Comunidad",
+     "Incluya su versión.",
+     "La comunidad es voluntaria.",
+     "Lo más rápido:",
+     "Muestre lo que intentó.",
+     "OpenELIS Community Slack",
+     "Sea específico.",
+     "Seguimiento y actualizaciones",
+     "Si no puede editar pero quiere avisar de forma general:",
+     "Si puede editar:",
+     "no cree una incidencia pública en GitHub."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809187014",
+    "frTitle": "Actualización de OpenELIS 3.x y 2.x",
+    "tr": "1809187014",
+    "trTitle": "Actualización de OpenELIS 3.x y 2.x",
+    "notInUi": [
+     "Página de versión anterior."
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809186992",
+    "frTitle": "Instalar OpenELIS Global",
+    "tr": "1809186992",
+    "trTitle": "Instalar OpenELIS Global",
+    "notInUi": [
+     "2 núcleos de CPU, 8 GB de memoria y 40 GB de disco",
+     "Actualizado el 26 de octubre de 2026",
+     "Actualizado el 29 de octubre de 2026",
+     "Actualizado el 9 de noviembre de 2026",
+     "Actualizar una instalación en línea",
+     "Analysers",
+     "Assets",
+     "Aún no incluido en esta copia de seguridad: Analyzer Bridge.",
+     "Certificado",
+     "Could not get lock",
+     "Cómo funciona.",
+     "Docker omite el firewall de Ubuntu (ufw)",
+     "Guarde los dos archivos juntos.",
+     "Instalación en línea",
+     "Instalación en línea:",
+     "Instalación en línea: archivo de configuración y contraseñas",
+     "Instalación sin conexión",
+     "Instalación sin conexión (paquete 3.3.0)",
+     "Install OpenSSH server",
+     "Las instalaciones en línea siguen el desarrollo.",
+     "Let's Encrypt",
+     "Mantener los puertos internos fuera de la red",
+     "Necesita:",
+     "Nunca asigne un valor nuevo a un servidor existente",
+     "Nunca lo cambie después del primer inicio",
+     "Pila completa",
+     "Pila ligera",
+     "Ubuntu Server, última versión LTS",
+     "Zona horaria",
+     "antes",
+     "antes de iniciar OpenELIS por primera vez",
+     "cambie la contraseña de admin de inmediato",
+     "certificado autofirmado",
+     "cierre la sesión y vuelva a iniciarla",
+     "desarrollo",
+     "pila completa",
+     "pila ligera",
+     "su propio certificado",
+     "x86 de 64 bits (amd64)",
+     "Última prueba: 9 de octubre de 2026",
+     "última versión"
+    ],
+    "newSinceBaseline": []
+   },
+   {
+    "fr": "1809186970",
+    "frTitle": "Imprimir un plan de trabajo",
+    "tr": "1809186970",
+    "trTitle": "Imprimir un plan de trabajo",
+    "notInUi": [
+     "3.3.0-SNAPSHOT",
+     "Date of reception",
+     "Menú principal",
+     "Name of test",
+     "OpenELIS 3.3.0.",
+     "Trabajo en curso.",
+     "Work plan:"
+    ],
+    "newSinceBaseline": []
+   }
+  ]
+ },
+ "actions": {
+  "retranslate changed sections": 7,
+  "bump version only": 2,
+  "wait for English": 1,
+  "copy figures": 1
+ }
+}

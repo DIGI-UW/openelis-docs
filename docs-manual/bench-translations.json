@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T09:55:58Z",
+ "generatedAt": "2026-12-19T09:44:45Z",
  "lang": "fr",
  "pairs": 128,
- "current": 113,
- "stale": 15,
+ "current": 114,
+ "stale": 14,
  "orphan": 0,
  "unknown": 0,
  "missing": 2,
@@ -265,48 +265,6 @@
     "addedOrChanged": 1,
     "removed": 0,
     "figuresChanged": false
-   },
-   "action": "retranslate changed sections"
-  },
-  {
-   "en": "1438842886",
-   "enTitle": "Admin: Define calculated value tests",
-   "enVersion": 10,
-   "tr": "1700266072",
-   "trTitle": "Admin : Définir des analyses calculées",
-   "fr": "1700266072",
-   "frTitle": "Admin : Définir des analyses calculées",
-   "sourceVersion": 8,
-   "method": "claude",
-   "translatedAt": "2026-11-18",
-   "frenchFigures": [],
-   "figuresCapturedAt": null,
-   "status": "stale",
-   "changes": [
-    {
-     "v": 10,
-     "when": "2026-12-09",
-     "msg": "Figure alt text from captions"
-    },
-    {
-     "v": 9,
-     "when": "2026-12-09",
-     "msg": "Section added: coded result from coded calls (OGC-1610)"
-    }
-   ],
-   "contract": "calculated-value-tests",
-   "jiraEpic": "OGC-1587",
-   "featureDoc": null,
-   "scope": "manual",
-   "englishDrift": "ok",
-   "change": {
-    "kind": "text",
-    "sections": [
-     "Calculate a coded result from coded calls"
-    ],
-    "addedOrChanged": 13,
-    "removed": 0,
-    "figuresChanged": true
    },
    "action": "retranslate changed sections"
   },
@@ -581,7 +539,7 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 37,
+   "enVersion": 38,
    "tr": "1641447437",
    "trTitle": "📖 Manuel de l'utilisateur",
    "fr": "1641447437",
@@ -593,6 +551,11 @@
    "figuresCapturedAt": null,
    "status": "stale",
    "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
     {
      "v": 37,
      "when": "2026-12-09",
@@ -629,10 +592,11 @@
      "Inventory",
      "Microbiology",
      "Orders and samples",
+     "Result reporting and analyzers",
      "Results, validation and reports",
      "Test catalog"
     ],
-    "addedOrChanged": 24,
+    "addedOrChanged": 26,
     "removed": 2,
     "figuresChanged": false
    },
@@ -2347,39 +2311,17 @@
    "trTitle": "Admin : Définir des analyses calculées",
    "fr": "1700266072",
    "frTitle": "Admin : Définir des analyses calculées",
-   "sourceVersion": 8,
+   "sourceVersion": 10,
    "method": "claude",
-   "translatedAt": "2026-11-18",
+   "translatedAt": "2026-12-17",
    "frenchFigures": [],
    "figuresCapturedAt": null,
-   "status": "stale",
-   "changes": [
-    {
-     "v": 10,
-     "when": "2026-12-09",
-     "msg": "Figure alt text from captions"
-    },
-    {
-     "v": 9,
-     "when": "2026-12-09",
-     "msg": "Section added: coded result from coded calls (OGC-1610)"
-    }
-   ],
+   "status": "current",
    "contract": "calculated-value-tests",
    "jiraEpic": "OGC-1587",
    "featureDoc": null,
    "scope": "manual",
-   "englishDrift": "ok",
-   "change": {
-    "kind": "text",
-    "sections": [
-     "Calculate a coded result from coded calls"
-    ],
-    "addedOrChanged": 13,
-    "removed": 0,
-    "figuresChanged": true
-   },
-   "action": "retranslate changed sections"
+   "englishDrift": "ok"
   },
   {
    "en": "239337475",
@@ -3248,7 +3190,7 @@
   {
    "en": "1326972929",
    "enTitle": "📖 User Manual",
-   "enVersion": 37,
+   "enVersion": 38,
    "tr": "1641447437",
    "trTitle": "📖 Manuel de l'utilisateur",
    "fr": "1641447437",
@@ -3260,6 +3202,11 @@
    "figuresCapturedAt": null,
    "status": "stale",
    "changes": [
+    {
+     "v": 38,
+     "when": "2026-12-17",
+     "msg": "Landing rows: QC runs, container types, order dashboards (In review)"
+    },
     {
      "v": 37,
      "when": "2026-12-09",
@@ -3296,29 +3243,30 @@
      "Inventory",
      "Microbiology",
      "Orders and samples",
+     "Result reporting and analyzers",
      "Results, validation and reports",
      "Test catalog"
     ],
-    "addedOrChanged": 24,
+    "addedOrChanged": 26,
     "removed": 2,
     "figuresChanged": false
    },
    "action": "retranslate changed sections"
   }
  ],
- "summary": "French: 128 pairs, 113 current, 15 stale, 0 orphan/unknown, 2 tracked pages with no French. 5 pages with French screenshots, 0 with French screenshots older than the English. Tree: 144 in place, 0 misplaced, 0 English parents with no French twin. Labels: 117 pages quote bold text that is not a French UI string (24 new since baseline).",
+ "summary": "French: 128 pairs, 114 current, 14 stale, 0 orphan/unknown, 2 tracked pages with no French. 5 pages with French screenshots, 0 with French screenshots older than the English. Tree: 144 in place, 0 misplaced, 0 English parents with no French twin. Labels: 117 pages quote bold text that is not a French UI string (25 new since baseline).",
  "frenchFigurePages": 5,
  "figuresStaleRows": [],
- "driftReportAt": "2026-12-12T09:47:15.652Z",
+ "driftReportAt": "2026-12-19T09:41:37.853Z",
  "tree": {
-  "checkedAt": "2026-12-12T09:52:08Z",
+  "checkedAt": "2026-12-19T09:43:16Z",
   "inPlace": 144,
   "misplaced": [],
   "unmappedParents": {}
  },
  "labels": {
   "pagesWithUnknownLabels": 117,
-  "pagesWithNewUnknownLabels": 24,
+  "pagesWithNewUnknownLabels": 25,
   "baselineCreated": false,
   "rows": [
    {
@@ -4888,14 +4836,27 @@
     "trTitle": "Admin : Définir des analyses calculées",
     "notInUi": [
      "Active: false",
+     "And",
      "Close Bracket",
+     "Detected",
+     "Ebola",
+     "Internal control",
      "Minus",
      "Multiplied By",
+     "Not detected",
      "Open Bracket",
+     "Result",
      "Search Numeric Test",
      "Travail en cours."
     ],
-    "newSinceBaseline": []
+    "newSinceBaseline": [
+     "And",
+     "Detected",
+     "Ebola",
+     "Internal control",
+     "Not detected",
+     "Result"
+    ]
    },
    {
     "fr": "1699577950",
@@ -5532,7 +5493,7 @@
   ]
  },
  "actions": {
-  "retranslate changed sections": 11,
+  "retranslate changed sections": 10,
   "copy figures": 1,
   "bump version only": 2,
   "wait for English": 1
